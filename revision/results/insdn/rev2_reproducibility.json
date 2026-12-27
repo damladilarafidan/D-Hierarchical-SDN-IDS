@@ -1,0 +1,268 @@
+{
+  "versions": {
+    "python": "3.13.16",
+    "torch": "2.11.0+cu130",
+    "cuda": "13.0",
+    "torch_geometric": "2.8.1",
+    "sklearn": "1.6.1",
+    "numpy": "2.1.3",
+    "pandas": "2.3.3",
+    "scipy": "1.16.3",
+    "lightgbm": "4.6.0",
+    "imbalanced_learn": "0.14.2"
+  },
+  "gpu": "Tesla T4",
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "extra_seeds": [
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "quick": false,
+  "rare_classes": "classes with fewer than 200 flows in total",
+  "training": {
+    "hidden": 128,
+    "epochs": 30,
+    "patience": 8,
+    "lr": 0.001,
+    "optimizer": "Adam",
+    "scheduler": "CosineAnnealingLR(T_max=30, eta_min=1e-05)",
+    "batch_flows": 512,
+    "batching": "random 512-flow subgraphs; endpoints of the batch flows become the nodes",
+    "early_stopping": "validation Macro-F1, patience 8, best epoch restored"
+  },
+  "split": "flow-stratified 64/16/20 (train_test_split, stratified, random_state = seed)",
+  "node_dims": {
+    "node_features": 80,
+    "edge_features": 30
+  },
+  "param_counts": {
+    "V1": 353480,
+    "V2": 368840,
+    "V3": 420168,
+    "V4": 435528,
+    "V5": 435784,
+    "V6": 369096,
+    "V7": 270408,
+    "EGS": 30216
+  },
+  "lightgbm": {
+    "n_estimators": 600,
+    "learning_rate": 0.05,
+    "num_leaves": 63,
+    "min_child_samples": 10,
+    "subsample": 0.8,
+    "subsample_freq": 1,
+    "colsample_bytree": 0.8,
+    "reg_lambda": 1.0,
+    "early_stopping_rounds_on_val": 50
+  },
+  "random_forest": {
+    "n_estimators": 200,
+    "other": "sklearn defaults"
+  },
+  "calibration": {
+    "method": "per-class additive log-probability offset, coordinate ascent",
+    "grid": [
+      -4.0,
+      4.0,
+      0.25
+    ],
+    "rounds": 3,
+    "fitted_on": "validation split only"
+  },
+  "baselines": {
+    "MLP": "30-256-128-C, dropout 0.2",
+    "CNN1D": "conv(32,k3)-conv(64,k3)-maxpool-fc",
+    "LSTM": "features as a length-30 sequence, LSTM(64)",
+    "SVM": "LinearSVC C=1, softmax of scores",
+    "SMOTE": "k=min(5, smallest class-1), all classes to majority size, then LightGBM",
+    "EGraphSAGE": "2 layers, mean of incident edge features, hidden 128, dropout 0.2"
+  },
+  "imbalance": {
+    "wce": "CE with inverse-sqrt class weights (mean 1)",
+    "focal": "gamma 2, same alpha",
+    "sqrt_sampling": "training flows drawn with p ~ 1/sqrt(class count), with replacement"
+  },
+  "checkpoints": "rev2_checkpoints/*.pt (best state_dict of the S2 models)",
+  "measured": [
+    {
+      "variant": "EGS",
+      "key": "ip",
+      "n_params": 30216.0,
+      "train_s": 16.94,
+      "s_per_epoch": 1.18,
+      "epochs_run": 14.4,
+      "infer_ms_per_1k_flows": 1.68,
+      "peak_gpu_mem_mb": 79.86
+    },
+    {
+      "variant": "EGS",
+      "key": "paper",
+      "n_params": 30216.0,
+      "train_s": 29.7,
+      "s_per_epoch": 1.17,
+      "epochs_run": 25.4,
+      "infer_ms_per_1k_flows": 1.66,
+      "peak_gpu_mem_mb": 114.98
+    },
+    {
+      "variant": "V1",
+      "key": "ip",
+      "n_params": 353480.0,
+      "train_s": 58.98,
+      "s_per_epoch": 3.48,
+      "epochs_run": 17.0,
+      "infer_ms_per_1k_flows": 5.47,
+      "peak_gpu_mem_mb": 101.66
+    },
+    {
+      "variant": "V1",
+      "key": "paper",
+      "n_params": 353480.0,
+      "train_s": 57.08,
+      "s_per_epoch": 3.49,
+      "epochs_run": 16.4,
+      "infer_ms_per_1k_flows": 5.63,
+      "peak_gpu_mem_mb": 142.04
+    },
+    {
+      "variant": "V2",
+      "key": "ip",
+      "n_params": 368840.0,
+      "train_s": 95.86,
+      "s_per_epoch": 3.96,
+      "epochs_run": 24.2,
+      "infer_ms_per_1k_flows": 6.24,
+      "peak_gpu_mem_mb": 103.44
+    },
+    {
+      "variant": "V2",
+      "key": "paper",
+      "n_params": 368840.0,
+      "train_s": 68.02,
+      "s_per_epoch": 3.94,
+      "epochs_run": 17.2,
+      "infer_ms_per_1k_flows": 6.19,
+      "peak_gpu_mem_mb": 144.44
+    },
+    {
+      "variant": "V3",
+      "key": "ip",
+      "n_params": 420168.0,
+      "train_s": 75.28,
+      "s_per_epoch": 4.18,
+      "epochs_run": 18.0,
+      "infer_ms_per_1k_flows": 6.5,
+      "peak_gpu_mem_mb": 104.32
+    },
+    {
+      "variant": "V3",
+      "key": "paper",
+      "n_params": 420168.0,
+      "train_s": 130.96,
+      "s_per_epoch": 6.97,
+      "epochs_run": 18.8,
+      "infer_ms_per_1k_flows": 12.11,
+      "peak_gpu_mem_mb": 396.6
+    },
+    {
+      "variant": "V4",
+      "key": "ip",
+      "n_params": 435528.0,
+      "train_s": 107.06,
+      "s_per_epoch": 4.61,
+      "epochs_run": 23.2,
+      "infer_ms_per_1k_flows": 7.1,
+      "peak_gpu_mem_mb": 106.04
+    },
+    {
+      "variant": "V4",
+      "key": "paper",
+      "n_params": 435528.0,
+      "train_s": 115.16,
+      "s_per_epoch": 7.11,
+      "epochs_run": 16.2,
+      "infer_ms_per_1k_flows": 12.21,
+      "peak_gpu_mem_mb": 397.66
+    },
+    {
+      "variant": "V5",
+      "key": "ip",
+      "n_params": 435210.21,
+      "train_s": 102.41,
+      "s_per_epoch": 4.82,
+      "epochs_run": 21.31,
+      "infer_ms_per_1k_flows": 7.4,
+      "peak_gpu_mem_mb": 104.91
+    },
+    {
+      "variant": "V5",
+      "key": "noip",
+      "n_params": 435784.0,
+      "train_s": 95.14,
+      "s_per_epoch": 4.63,
+      "epochs_run": 19.6,
+      "infer_ms_per_1k_flows": 7.32,
+      "peak_gpu_mem_mb": 100.87
+    },
+    {
+      "variant": "V5",
+      "key": "paper",
+      "n_params": 434394.07,
+      "train_s": 128.46,
+      "s_per_epoch": 7.52,
+      "epochs_run": 16.46,
+      "infer_ms_per_1k_flows": 11.24,
+      "peak_gpu_mem_mb": 364.56
+    },
+    {
+      "variant": "V6",
+      "key": "ip",
+      "n_params": 369096.0,
+      "train_s": 93.24,
+      "s_per_epoch": 4.1,
+      "epochs_run": 22.7,
+      "infer_ms_per_1k_flows": 6.23,
+      "peak_gpu_mem_mb": 103.51
+    },
+    {
+      "variant": "V6",
+      "key": "paper",
+      "n_params": 369096.0,
+      "train_s": 65.23,
+      "s_per_epoch": 4.07,
+      "epochs_run": 16.0,
+      "infer_ms_per_1k_flows": 6.28,
+      "peak_gpu_mem_mb": 144.42
+    },
+    {
+      "variant": "V7",
+      "key": "ip",
+      "n_params": 270408.0,
+      "train_s": 93.92,
+      "s_per_epoch": 3.82,
+      "epochs_run": 24.6,
+      "infer_ms_per_1k_flows": 5.41,
+      "peak_gpu_mem_mb": 90.8
+    },
+    {
+      "variant": "V7",
+      "key": "paper",
+      "n_params": 270408.0,
+      "train_s": 117.1,
+      "s_per_epoch": 6.1,
+      "epochs_run": 19.2,
+      "infer_ms_per_1k_flows": 10.74,
+      "peak_gpu_mem_mb": 394.52
+    }
+  ]
+}

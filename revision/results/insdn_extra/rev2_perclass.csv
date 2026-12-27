@@ -1,0 +1,961 @@
+run_id,model,calib,dataset,exp,variant,key,split_type,seed,loss,drop,shufsub,remap,mode,cls,f1,support_test,support_train
+InSDN|resnorm_split|V2r|paper|flow|0|ce|none|0|0,GCT+Residual | IP+Proto+Port key,raw,InSDN,resnorm_split,V2r,paper,flow,0,ce,none,0,0,std,BFA,0.5677603423680456,281,899
+InSDN|resnorm_split|V2r|paper|flow|0|ce|none|0|0,GCT+Residual | IP+Proto+Port key,raw,InSDN,resnorm_split,V2r,paper,flow,0,ce,none,0,0,std,BOTNET,0.4166666666666667,33,105
+InSDN|resnorm_split|V2r|paper|flow|0|ce|none|0|0,GCT+Residual | IP+Proto+Port key,raw,InSDN,resnorm_split,V2r,paper,flow,0,ce,none,0,0,std,DDoS,0.998399737392803,24408,78043
+InSDN|resnorm_split|V2r|paper|flow|0|ce|none|0|0,GCT+Residual | IP+Proto+Port key,raw,InSDN,resnorm_split,V2r,paper,flow,0,ce,none,0,0,std,DoS,0.9302499765939519,10732,34314
+InSDN|resnorm_split|V2r|paper|flow|0|ce|none|0|0,GCT+Residual | IP+Proto+Port key,raw,InSDN,resnorm_split,V2r,paper,flow,0,ce,none,0,0,std,Normal,0.971415876777251,13696,43791
+InSDN|resnorm_split|V2r|paper|flow|0|ce|none|0|0,GCT+Residual | IP+Proto+Port key,raw,InSDN,resnorm_split,V2r,paper,flow,0,ce,none,0,0,std,Probe,0.956427290408952,19642,62802
+InSDN|resnorm_split|V2r|paper|flow|0|ce|none|0|0,GCT+Residual | IP+Proto+Port key,raw,InSDN,resnorm_split,V2r,paper,flow,0,ce,none,0,0,std,U2R,0.0,3,11
+InSDN|resnorm_split|V2r|paper|flow|0|ce|none|0|0,GCT+Residual | IP+Proto+Port key,raw,InSDN,resnorm_split,V2r,paper,flow,0,ce,none,0,0,std,Web-Attack,0.40298507462686567,39,123
+InSDN|resnorm_split|V2r|paper|flow|0|ce|none|0|0,GCT+Residual | IP+Proto+Port key,cal,InSDN,resnorm_split,V2r,paper,flow,0,ce,none,0,0,std,BFA,0.7374749498997997,281,899
+InSDN|resnorm_split|V2r|paper|flow|0|ce|none|0|0,GCT+Residual | IP+Proto+Port key,cal,InSDN,resnorm_split,V2r,paper,flow,0,ce,none,0,0,std,BOTNET,0.653061224489796,33,105
+InSDN|resnorm_split|V2r|paper|flow|0|ce|none|0|0,GCT+Residual | IP+Proto+Port key,cal,InSDN,resnorm_split,V2r,paper,flow,0,ce,none,0,0,std,DDoS,0.9984407697673465,24408,78043
+InSDN|resnorm_split|V2r|paper|flow|0|ce|none|0|0,GCT+Residual | IP+Proto+Port key,cal,InSDN,resnorm_split,V2r,paper,flow,0,ce,none,0,0,std,DoS,0.94798083504449,10732,34314
+InSDN|resnorm_split|V2r|paper|flow|0|ce|none|0|0,GCT+Residual | IP+Proto+Port key,cal,InSDN,resnorm_split,V2r,paper,flow,0,ce,none,0,0,std,Normal,0.9767760548142805,13696,43791
+InSDN|resnorm_split|V2r|paper|flow|0|ce|none|0|0,GCT+Residual | IP+Proto+Port key,cal,InSDN,resnorm_split,V2r,paper,flow,0,ce,none,0,0,std,Probe,0.9754705646776131,19642,62802
+InSDN|resnorm_split|V2r|paper|flow|0|ce|none|0|0,GCT+Residual | IP+Proto+Port key,cal,InSDN,resnorm_split,V2r,paper,flow,0,ce,none,0,0,std,U2R,0.019607843137254905,3,11
+InSDN|resnorm_split|V2r|paper|flow|0|ce|none|0|0,GCT+Residual | IP+Proto+Port key,cal,InSDN,resnorm_split,V2r,paper,flow,0,ce,none,0,0,std,Web-Attack,0.5,39,123
+InSDN|resnorm_split|V2n|paper|flow|0|ce|none|0|0,GCT+LayerNorm | IP+Proto+Port key,raw,InSDN,resnorm_split,V2n,paper,flow,0,ce,none,0,0,std,BFA,0.7967479674796748,281,899
+InSDN|resnorm_split|V2n|paper|flow|0|ce|none|0|0,GCT+LayerNorm | IP+Proto+Port key,raw,InSDN,resnorm_split,V2n,paper,flow,0,ce,none,0,0,std,BOTNET,0.7547169811320755,33,105
+InSDN|resnorm_split|V2n|paper|flow|0|ce|none|0|0,GCT+LayerNorm | IP+Proto+Port key,raw,InSDN,resnorm_split,V2n,paper,flow,0,ce,none,0,0,std,DDoS,0.9976292662987941,24408,78043
+InSDN|resnorm_split|V2n|paper|flow|0|ce|none|0|0,GCT+LayerNorm | IP+Proto+Port key,raw,InSDN,resnorm_split,V2n,paper,flow,0,ce,none,0,0,std,DoS,0.9370366980873066,10732,34314
+InSDN|resnorm_split|V2n|paper|flow|0|ce|none|0|0,GCT+LayerNorm | IP+Proto+Port key,raw,InSDN,resnorm_split,V2n,paper,flow,0,ce,none,0,0,std,Normal,0.9837272235251668,13696,43791
+InSDN|resnorm_split|V2n|paper|flow|0|ce|none|0|0,GCT+LayerNorm | IP+Proto+Port key,raw,InSDN,resnorm_split,V2n,paper,flow,0,ce,none,0,0,std,Probe,0.9680453081159722,19642,62802
+InSDN|resnorm_split|V2n|paper|flow|0|ce|none|0|0,GCT+LayerNorm | IP+Proto+Port key,raw,InSDN,resnorm_split,V2n,paper,flow,0,ce,none,0,0,std,U2R,0.5714285714285715,3,11
+InSDN|resnorm_split|V2n|paper|flow|0|ce|none|0|0,GCT+LayerNorm | IP+Proto+Port key,raw,InSDN,resnorm_split,V2n,paper,flow,0,ce,none,0,0,std,Web-Attack,0.48000000000000004,39,123
+InSDN|resnorm_split|V2n|paper|flow|0|ce|none|0|0,GCT+LayerNorm | IP+Proto+Port key,cal,InSDN,resnorm_split,V2n,paper,flow,0,ce,none,0,0,std,BFA,0.780590717299578,281,899
+InSDN|resnorm_split|V2n|paper|flow|0|ce|none|0|0,GCT+LayerNorm | IP+Proto+Port key,cal,InSDN,resnorm_split,V2n,paper,flow,0,ce,none,0,0,std,BOTNET,0.7547169811320755,33,105
+InSDN|resnorm_split|V2n|paper|flow|0|ce|none|0|0,GCT+LayerNorm | IP+Proto+Port key,cal,InSDN,resnorm_split,V2n,paper,flow,0,ce,none,0,0,std,DDoS,0.9996313288546615,24408,78043
+InSDN|resnorm_split|V2n|paper|flow|0|ce|none|0|0,GCT+LayerNorm | IP+Proto+Port key,cal,InSDN,resnorm_split,V2n,paper,flow,0,ce,none,0,0,std,DoS,0.9519441869541885,10732,34314
+InSDN|resnorm_split|V2n|paper|flow|0|ce|none|0|0,GCT+LayerNorm | IP+Proto+Port key,cal,InSDN,resnorm_split,V2n,paper,flow,0,ce,none,0,0,std,Normal,0.980358111774281,13696,43791
+InSDN|resnorm_split|V2n|paper|flow|0|ce|none|0|0,GCT+LayerNorm | IP+Proto+Port key,cal,InSDN,resnorm_split,V2n,paper,flow,0,ce,none,0,0,std,Probe,0.9792390136657756,19642,62802
+InSDN|resnorm_split|V2n|paper|flow|0|ce|none|0|0,GCT+LayerNorm | IP+Proto+Port key,cal,InSDN,resnorm_split,V2n,paper,flow,0,ce,none,0,0,std,U2R,0.5714285714285715,3,11
+InSDN|resnorm_split|V2n|paper|flow|0|ce|none|0|0,GCT+LayerNorm | IP+Proto+Port key,cal,InSDN,resnorm_split,V2n,paper,flow,0,ce,none,0,0,std,Web-Attack,0.48226950354609927,39,123
+InSDN|resnorm_split|V1|paper|flow|0|ce|none|0|0,GCT baseline | IP+Proto+Port key,raw,InSDN,resnorm_split,V1,paper,flow,0,ce,none,0,0,std,BFA,0.8169014084507042,281,899
+InSDN|resnorm_split|V1|paper|flow|0|ce|none|0|0,GCT baseline | IP+Proto+Port key,raw,InSDN,resnorm_split,V1,paper,flow,0,ce,none,0,0,std,BOTNET,0.653061224489796,33,105
+InSDN|resnorm_split|V1|paper|flow|0|ce|none|0|0,GCT baseline | IP+Proto+Port key,raw,InSDN,resnorm_split,V1,paper,flow,0,ce,none,0,0,std,DDoS,0.9789410348977134,24408,78043
+InSDN|resnorm_split|V1|paper|flow|0|ce|none|0|0,GCT baseline | IP+Proto+Port key,raw,InSDN,resnorm_split,V1,paper,flow,0,ce,none,0,0,std,DoS,0.9229093664172743,10732,34314
+InSDN|resnorm_split|V1|paper|flow|0|ce|none|0|0,GCT baseline | IP+Proto+Port key,raw,InSDN,resnorm_split,V1,paper,flow,0,ce,none,0,0,std,Normal,0.9598002863541246,13696,43791
+InSDN|resnorm_split|V1|paper|flow|0|ce|none|0|0,GCT baseline | IP+Proto+Port key,raw,InSDN,resnorm_split,V1,paper,flow,0,ce,none,0,0,std,Probe,0.9553939768976898,19642,62802
+InSDN|resnorm_split|V1|paper|flow|0|ce|none|0|0,GCT baseline | IP+Proto+Port key,raw,InSDN,resnorm_split,V1,paper,flow,0,ce,none,0,0,std,U2R,0.0,3,11
+InSDN|resnorm_split|V1|paper|flow|0|ce|none|0|0,GCT baseline | IP+Proto+Port key,raw,InSDN,resnorm_split,V1,paper,flow,0,ce,none,0,0,std,Web-Attack,0.4915254237288136,39,123
+InSDN|resnorm_split|V1|paper|flow|0|ce|none|0|0,GCT baseline | IP+Proto+Port key,cal,InSDN,resnorm_split,V1,paper,flow,0,ce,none,0,0,std,BFA,0.7784200385356455,281,899
+InSDN|resnorm_split|V1|paper|flow|0|ce|none|0|0,GCT baseline | IP+Proto+Port key,cal,InSDN,resnorm_split,V1,paper,flow,0,ce,none,0,0,std,BOTNET,0.653061224489796,33,105
+InSDN|resnorm_split|V1|paper|flow|0|ce|none|0|0,GCT baseline | IP+Proto+Port key,cal,InSDN,resnorm_split,V1,paper,flow,0,ce,none,0,0,std,DDoS,0.9482845708513036,24408,78043
+InSDN|resnorm_split|V1|paper|flow|0|ce|none|0|0,GCT baseline | IP+Proto+Port key,cal,InSDN,resnorm_split,V1,paper,flow,0,ce,none,0,0,std,DoS,0.9234334358004256,10732,34314
+InSDN|resnorm_split|V1|paper|flow|0|ce|none|0|0,GCT baseline | IP+Proto+Port key,cal,InSDN,resnorm_split,V1,paper,flow,0,ce,none,0,0,std,Normal,0.9281022290821638,13696,43791
+InSDN|resnorm_split|V1|paper|flow|0|ce|none|0|0,GCT baseline | IP+Proto+Port key,cal,InSDN,resnorm_split,V1,paper,flow,0,ce,none,0,0,std,Probe,0.9213058136666391,19642,62802
+InSDN|resnorm_split|V1|paper|flow|0|ce|none|0|0,GCT baseline | IP+Proto+Port key,cal,InSDN,resnorm_split,V1,paper,flow,0,ce,none,0,0,std,U2R,0.4444444444444444,3,11
+InSDN|resnorm_split|V1|paper|flow|0|ce|none|0|0,GCT baseline | IP+Proto+Port key,cal,InSDN,resnorm_split,V1,paper,flow,0,ce,none,0,0,std,Web-Attack,0.5230769230769231,39,123
+InSDN|resnorm_split|V2|paper|flow|0|ce|none|0|0,GCT+ResNorm | IP+Proto+Port key,raw,InSDN,resnorm_split,V2,paper,flow,0,ce,none,0,0,std,BFA,0.8576449912126538,281,899
+InSDN|resnorm_split|V2|paper|flow|0|ce|none|0|0,GCT+ResNorm | IP+Proto+Port key,raw,InSDN,resnorm_split,V2,paper,flow,0,ce,none,0,0,std,BOTNET,0.6799999999999999,33,105
+InSDN|resnorm_split|V2|paper|flow|0|ce|none|0|0,GCT+ResNorm | IP+Proto+Port key,raw,InSDN,resnorm_split,V2,paper,flow,0,ce,none,0,0,std,DDoS,0.9983587723617267,24408,78043
+InSDN|resnorm_split|V2|paper|flow|0|ce|none|0|0,GCT+ResNorm | IP+Proto+Port key,raw,InSDN,resnorm_split,V2,paper,flow,0,ce,none,0,0,std,DoS,0.9271933530488663,10732,34314
+InSDN|resnorm_split|V2|paper|flow|0|ce|none|0|0,GCT+ResNorm | IP+Proto+Port key,raw,InSDN,resnorm_split,V2,paper,flow,0,ce,none,0,0,std,Normal,0.9790922998470168,13696,43791
+InSDN|resnorm_split|V2|paper|flow|0|ce|none|0|0,GCT+ResNorm | IP+Proto+Port key,raw,InSDN,resnorm_split,V2,paper,flow,0,ce,none,0,0,std,Probe,0.960435387925579,19642,62802
+InSDN|resnorm_split|V2|paper|flow|0|ce|none|0|0,GCT+ResNorm | IP+Proto+Port key,raw,InSDN,resnorm_split,V2,paper,flow,0,ce,none,0,0,std,U2R,0.0,3,11
+InSDN|resnorm_split|V2|paper|flow|0|ce|none|0|0,GCT+ResNorm | IP+Proto+Port key,raw,InSDN,resnorm_split,V2,paper,flow,0,ce,none,0,0,std,Web-Attack,0.0,39,123
+InSDN|resnorm_split|V2|paper|flow|0|ce|none|0|0,GCT+ResNorm | IP+Proto+Port key,cal,InSDN,resnorm_split,V2,paper,flow,0,ce,none,0,0,std,BFA,0.7773109243697478,281,899
+InSDN|resnorm_split|V2|paper|flow|0|ce|none|0|0,GCT+ResNorm | IP+Proto+Port key,cal,InSDN,resnorm_split,V2,paper,flow,0,ce,none,0,0,std,BOTNET,0.7058823529411764,33,105
+InSDN|resnorm_split|V2|paper|flow|0|ce|none|0|0,GCT+ResNorm | IP+Proto+Port key,cal,InSDN,resnorm_split,V2,paper,flow,0,ce,none,0,0,std,DDoS,0.9984857785962759,24408,78043
+InSDN|resnorm_split|V2|paper|flow|0|ce|none|0|0,GCT+ResNorm | IP+Proto+Port key,cal,InSDN,resnorm_split,V2,paper,flow,0,ce,none,0,0,std,DoS,0.9294096569022664,10732,34314
+InSDN|resnorm_split|V2|paper|flow|0|ce|none|0|0,GCT+ResNorm | IP+Proto+Port key,cal,InSDN,resnorm_split,V2,paper,flow,0,ce,none,0,0,std,Normal,0.985316904006493,13696,43791
+InSDN|resnorm_split|V2|paper|flow|0|ce|none|0|0,GCT+ResNorm | IP+Proto+Port key,cal,InSDN,resnorm_split,V2,paper,flow,0,ce,none,0,0,std,Probe,0.9607605073493323,19642,62802
+InSDN|resnorm_split|V2|paper|flow|0|ce|none|0|0,GCT+ResNorm | IP+Proto+Port key,cal,InSDN,resnorm_split,V2,paper,flow,0,ce,none,0,0,std,U2R,0.25,3,11
+InSDN|resnorm_split|V2|paper|flow|0|ce|none|0|0,GCT+ResNorm | IP+Proto+Port key,cal,InSDN,resnorm_split,V2,paper,flow,0,ce,none,0,0,std,Web-Attack,0.42857142857142855,39,123
+InSDN|resnorm_split|V2r|ip|flow|0|ce|none|0|0,GCT+Residual | IP key,raw,InSDN,resnorm_split,V2r,ip,flow,0,ce,none,0,0,std,BFA,0.8428835489833642,281,899
+InSDN|resnorm_split|V2r|ip|flow|0|ce|none|0|0,GCT+Residual | IP key,raw,InSDN,resnorm_split,V2r,ip,flow,0,ce,none,0,0,std,BOTNET,1.0,33,105
+InSDN|resnorm_split|V2r|ip|flow|0|ce|none|0|0,GCT+Residual | IP key,raw,InSDN,resnorm_split,V2r,ip,flow,0,ce,none,0,0,std,DDoS,0.9998565897031407,24408,78043
+InSDN|resnorm_split|V2r|ip|flow|0|ce|none|0|0,GCT+Residual | IP key,raw,InSDN,resnorm_split,V2r,ip,flow,0,ce,none,0,0,std,DoS,0.9993015784327419,10732,34314
+InSDN|resnorm_split|V2r|ip|flow|0|ce|none|0|0,GCT+Residual | IP key,raw,InSDN,resnorm_split,V2r,ip,flow,0,ce,none,0,0,std,Normal,0.9999269859813084,13696,43791
+InSDN|resnorm_split|V2r|ip|flow|0|ce|none|0|0,GCT+Residual | IP key,raw,InSDN,resnorm_split,V2r,ip,flow,0,ce,none,0,0,std,Probe,0.9985747009417155,19642,62802
+InSDN|resnorm_split|V2r|ip|flow|0|ce|none|0|0,GCT+Residual | IP key,raw,InSDN,resnorm_split,V2r,ip,flow,0,ce,none,0,0,std,U2R,0.6666666666666666,3,11
+InSDN|resnorm_split|V2r|ip|flow|0|ce|none|0|0,GCT+Residual | IP key,raw,InSDN,resnorm_split,V2r,ip,flow,0,ce,none,0,0,std,Web-Attack,0.4878048780487805,39,123
+InSDN|resnorm_split|V2r|ip|flow|0|ce|none|0|0,GCT+Residual | IP key,cal,InSDN,resnorm_split,V2r,ip,flow,0,ce,none,0,0,std,BFA,0.8491620111731844,281,899
+InSDN|resnorm_split|V2r|ip|flow|0|ce|none|0|0,GCT+Residual | IP key,cal,InSDN,resnorm_split,V2r,ip,flow,0,ce,none,0,0,std,BOTNET,1.0,33,105
+InSDN|resnorm_split|V2r|ip|flow|0|ce|none|0|0,GCT+Residual | IP key,cal,InSDN,resnorm_split,V2r,ip,flow,0,ce,none,0,0,std,DDoS,0.9999795153327734,24408,78043
+InSDN|resnorm_split|V2r|ip|flow|0|ce|none|0|0,GCT+Residual | IP key,cal,InSDN,resnorm_split,V2r,ip,flow,0,ce,none,0,0,std,DoS,0.9993476234855545,10732,34314
+InSDN|resnorm_split|V2r|ip|flow|0|ce|none|0|0,GCT+Residual | IP key,cal,InSDN,resnorm_split,V2r,ip,flow,0,ce,none,0,0,std,Normal,0.9999634916578437,13696,43791
+InSDN|resnorm_split|V2r|ip|flow|0|ce|none|0|0,GCT+Residual | IP key,cal,InSDN,resnorm_split,V2r,ip,flow,0,ce,none,0,0,std,Probe,0.9986006869355043,19642,62802
+InSDN|resnorm_split|V2r|ip|flow|0|ce|none|0|0,GCT+Residual | IP key,cal,InSDN,resnorm_split,V2r,ip,flow,0,ce,none,0,0,std,U2R,0.6,3,11
+InSDN|resnorm_split|V2r|ip|flow|0|ce|none|0|0,GCT+Residual | IP key,cal,InSDN,resnorm_split,V2r,ip,flow,0,ce,none,0,0,std,Web-Attack,0.4878048780487805,39,123
+InSDN|resnorm_split|V2n|ip|flow|0|ce|none|0|0,GCT+LayerNorm | IP key,raw,InSDN,resnorm_split,V2n,ip,flow,0,ce,none,0,0,std,BFA,0.8610634648370498,281,899
+InSDN|resnorm_split|V2n|ip|flow|0|ce|none|0|0,GCT+LayerNorm | IP key,raw,InSDN,resnorm_split,V2n,ip,flow,0,ce,none,0,0,std,BOTNET,0.9705882352941176,33,105
+InSDN|resnorm_split|V2n|ip|flow|0|ce|none|0|0,GCT+LayerNorm | IP key,raw,InSDN,resnorm_split,V2n,ip,flow,0,ce,none,0,0,std,DDoS,1.0,24408,78043
+InSDN|resnorm_split|V2n|ip|flow|0|ce|none|0|0,GCT+LayerNorm | IP key,raw,InSDN,resnorm_split,V2n,ip,flow,0,ce,none,0,0,std,DoS,0.9993480488032039,10732,34314
+InSDN|resnorm_split|V2n|ip|flow|0|ce|none|0|0,GCT+LayerNorm | IP key,raw,InSDN,resnorm_split,V2n,ip,flow,0,ce,none,0,0,std,Normal,1.0,13696,43791
+InSDN|resnorm_split|V2n|ip|flow|0|ce|none|0|0,GCT+LayerNorm | IP key,raw,InSDN,resnorm_split,V2n,ip,flow,0,ce,none,0,0,std,Probe,0.9982944276149989,19642,62802
+InSDN|resnorm_split|V2n|ip|flow|0|ce|none|0|0,GCT+LayerNorm | IP key,raw,InSDN,resnorm_split,V2n,ip,flow,0,ce,none,0,0,std,U2R,0.0,3,11
+InSDN|resnorm_split|V2n|ip|flow|0|ce|none|0|0,GCT+LayerNorm | IP key,raw,InSDN,resnorm_split,V2n,ip,flow,0,ce,none,0,0,std,Web-Attack,0.0,39,123
+InSDN|resnorm_split|V2n|ip|flow|0|ce|none|0|0,GCT+LayerNorm | IP key,cal,InSDN,resnorm_split,V2n,ip,flow,0,ce,none,0,0,std,BFA,0.7702127659574469,281,899
+InSDN|resnorm_split|V2n|ip|flow|0|ce|none|0|0,GCT+LayerNorm | IP key,cal,InSDN,resnorm_split,V2n,ip,flow,0,ce,none,0,0,std,BOTNET,0.9850746268656716,33,105
+InSDN|resnorm_split|V2n|ip|flow|0|ce|none|0|0,GCT+LayerNorm | IP key,cal,InSDN,resnorm_split,V2n,ip,flow,0,ce,none,0,0,std,DDoS,1.0,24408,78043
+InSDN|resnorm_split|V2n|ip|flow|0|ce|none|0|0,GCT+LayerNorm | IP key,cal,InSDN,resnorm_split,V2n,ip,flow,0,ce,none,0,0,std,DoS,0.999441028507546,10732,34314
+InSDN|resnorm_split|V2n|ip|flow|0|ce|none|0|0,GCT+LayerNorm | IP key,cal,InSDN,resnorm_split,V2n,ip,flow,0,ce,none,0,0,std,Normal,1.0,13696,43791
+InSDN|resnorm_split|V2n|ip|flow|0|ce|none|0|0,GCT+LayerNorm | IP key,cal,InSDN,resnorm_split,V2n,ip,flow,0,ce,none,0,0,std,Probe,0.9983201832527361,19642,62802
+InSDN|resnorm_split|V2n|ip|flow|0|ce|none|0|0,GCT+LayerNorm | IP key,cal,InSDN,resnorm_split,V2n,ip,flow,0,ce,none,0,0,std,U2R,0.0,3,11
+InSDN|resnorm_split|V2n|ip|flow|0|ce|none|0|0,GCT+LayerNorm | IP key,cal,InSDN,resnorm_split,V2n,ip,flow,0,ce,none,0,0,std,Web-Attack,0.4528301886792453,39,123
+InSDN|resnorm_split|V1|ip|flow|0|ce|none|0|0,GCT baseline | IP key,raw,InSDN,resnorm_split,V1,ip,flow,0,ce,none,0,0,std,BFA,0.8214971209213052,281,899
+InSDN|resnorm_split|V1|ip|flow|0|ce|none|0|0,GCT baseline | IP key,raw,InSDN,resnorm_split,V1,ip,flow,0,ce,none,0,0,std,BOTNET,1.0,33,105
+InSDN|resnorm_split|V1|ip|flow|0|ce|none|0|0,GCT baseline | IP key,raw,InSDN,resnorm_split,V1,ip,flow,0,ce,none,0,0,std,DDoS,1.0,24408,78043
+InSDN|resnorm_split|V1|ip|flow|0|ce|none|0|0,GCT baseline | IP key,raw,InSDN,resnorm_split,V1,ip,flow,0,ce,none,0,0,std,DoS,0.999207939244281,10732,34314
+InSDN|resnorm_split|V1|ip|flow|0|ce|none|0|0,GCT baseline | IP key,raw,InSDN,resnorm_split,V1,ip,flow,0,ce,none,0,0,std,Normal,1.0,13696,43791
+InSDN|resnorm_split|V1|ip|flow|0|ce|none|0|0,GCT baseline | IP key,raw,InSDN,resnorm_split,V1,ip,flow,0,ce,none,0,0,std,Probe,0.9983206961477786,19642,62802
+InSDN|resnorm_split|V1|ip|flow|0|ce|none|0|0,GCT baseline | IP key,raw,InSDN,resnorm_split,V1,ip,flow,0,ce,none,0,0,std,U2R,0.0,3,11
+InSDN|resnorm_split|V1|ip|flow|0|ce|none|0|0,GCT baseline | IP key,raw,InSDN,resnorm_split,V1,ip,flow,0,ce,none,0,0,std,Web-Attack,0.4571428571428572,39,123
+InSDN|resnorm_split|V1|ip|flow|0|ce|none|0|0,GCT baseline | IP key,cal,InSDN,resnorm_split,V1,ip,flow,0,ce,none,0,0,std,BFA,0.7770700636942676,281,899
+InSDN|resnorm_split|V1|ip|flow|0|ce|none|0|0,GCT baseline | IP key,cal,InSDN,resnorm_split,V1,ip,flow,0,ce,none,0,0,std,BOTNET,1.0,33,105
+InSDN|resnorm_split|V1|ip|flow|0|ce|none|0|0,GCT baseline | IP key,cal,InSDN,resnorm_split,V1,ip,flow,0,ce,none,0,0,std,DDoS,1.0,24408,78043
+InSDN|resnorm_split|V1|ip|flow|0|ce|none|0|0,GCT baseline | IP key,cal,InSDN,resnorm_split,V1,ip,flow,0,ce,none,0,0,std,DoS,0.9990680335507922,10732,34314
+InSDN|resnorm_split|V1|ip|flow|0|ce|none|0|0,GCT baseline | IP key,cal,InSDN,resnorm_split,V1,ip,flow,0,ce,none,0,0,std,Normal,1.0,13696,43791
+InSDN|resnorm_split|V1|ip|flow|0|ce|none|0|0,GCT baseline | IP key,cal,InSDN,resnorm_split,V1,ip,flow,0,ce,none,0,0,std,Probe,0.9982698961937716,19642,62802
+InSDN|resnorm_split|V1|ip|flow|0|ce|none|0|0,GCT baseline | IP key,cal,InSDN,resnorm_split,V1,ip,flow,0,ce,none,0,0,std,U2R,0.4,3,11
+InSDN|resnorm_split|V1|ip|flow|0|ce|none|0|0,GCT baseline | IP key,cal,InSDN,resnorm_split,V1,ip,flow,0,ce,none,0,0,std,Web-Attack,0.4675324675324676,39,123
+InSDN|resnorm_split|V2|ip|flow|0|ce|none|0|0,GCT+ResNorm | IP key,raw,InSDN,resnorm_split,V2,ip,flow,0,ce,none,0,0,std,BFA,0.855098389982111,281,899
+InSDN|resnorm_split|V2|ip|flow|0|ce|none|0|0,GCT+ResNorm | IP key,raw,InSDN,resnorm_split,V2,ip,flow,0,ce,none,0,0,std,BOTNET,1.0,33,105
+InSDN|resnorm_split|V2|ip|flow|0|ce|none|0|0,GCT+ResNorm | IP key,raw,InSDN,resnorm_split,V2,ip,flow,0,ce,none,0,0,std,DDoS,0.9999590281476626,24408,78043
+InSDN|resnorm_split|V2|ip|flow|0|ce|none|0|0,GCT+ResNorm | IP key,raw,InSDN,resnorm_split,V2,ip,flow,0,ce,none,0,0,std,DoS,0.9995341904229551,10732,34314
+InSDN|resnorm_split|V2|ip|flow|0|ce|none|0|0,GCT+ResNorm | IP key,raw,InSDN,resnorm_split,V2,ip,flow,0,ce,none,0,0,std,Normal,1.0,13696,43791
+InSDN|resnorm_split|V2|ip|flow|0|ce|none|0|0,GCT+ResNorm | IP key,raw,InSDN,resnorm_split,V2,ip,flow,0,ce,none,0,0,std,Probe,0.9986005445154067,19642,62802
+InSDN|resnorm_split|V2|ip|flow|0|ce|none|0|0,GCT+ResNorm | IP key,raw,InSDN,resnorm_split,V2,ip,flow,0,ce,none,0,0,std,U2R,0.8,3,11
+InSDN|resnorm_split|V2|ip|flow|0|ce|none|0|0,GCT+ResNorm | IP key,raw,InSDN,resnorm_split,V2,ip,flow,0,ce,none,0,0,std,Web-Attack,0.380952380952381,39,123
+InSDN|resnorm_split|V2|ip|flow|0|ce|none|0|0,GCT+ResNorm | IP key,cal,InSDN,resnorm_split,V2,ip,flow,0,ce,none,0,0,std,BFA,0.8099173553719008,281,899
+InSDN|resnorm_split|V2|ip|flow|0|ce|none|0|0,GCT+ResNorm | IP key,cal,InSDN,resnorm_split,V2,ip,flow,0,ce,none,0,0,std,BOTNET,1.0,33,105
+InSDN|resnorm_split|V2|ip|flow|0|ce|none|0|0,GCT+ResNorm | IP key,cal,InSDN,resnorm_split,V2,ip,flow,0,ce,none,0,0,std,DDoS,1.0,24408,78043
+InSDN|resnorm_split|V2|ip|flow|0|ce|none|0|0,GCT+ResNorm | IP key,cal,InSDN,resnorm_split,V2,ip,flow,0,ce,none,0,0,std,DoS,0.9992544268406337,10732,34314
+InSDN|resnorm_split|V2|ip|flow|0|ce|none|0|0,GCT+ResNorm | IP key,cal,InSDN,resnorm_split,V2,ip,flow,0,ce,none,0,0,std,Normal,1.0,13696,43791
+InSDN|resnorm_split|V2|ip|flow|0|ce|none|0|0,GCT+ResNorm | IP key,cal,InSDN,resnorm_split,V2,ip,flow,0,ce,none,0,0,std,Probe,0.9985244733896408,19642,62802
+InSDN|resnorm_split|V2|ip|flow|0|ce|none|0|0,GCT+ResNorm | IP key,cal,InSDN,resnorm_split,V2,ip,flow,0,ce,none,0,0,std,U2R,0.8,3,11
+InSDN|resnorm_split|V2|ip|flow|0|ce|none|0|0,GCT+ResNorm | IP key,cal,InSDN,resnorm_split,V2,ip,flow,0,ce,none,0,0,std,Web-Attack,0.5401459854014597,39,123
+InSDN|resnorm_split|V2r|paper|flow|1|ce|none|0|0,GCT+Residual | IP+Proto+Port key,raw,InSDN,resnorm_split,V2r,paper,flow,1,ce,none,0,0,std,BFA,0.8411867364746946,281,899
+InSDN|resnorm_split|V2r|paper|flow|1|ce|none|0|0,GCT+Residual | IP+Proto+Port key,raw,InSDN,resnorm_split,V2r,paper,flow,1,ce,none,0,0,std,BOTNET,0.20454545454545453,33,105
+InSDN|resnorm_split|V2r|paper|flow|1|ce|none|0|0,GCT+Residual | IP+Proto+Port key,raw,InSDN,resnorm_split,V2r,paper,flow,1,ce,none,0,0,std,DDoS,0.9790446712397525,24408,78043
+InSDN|resnorm_split|V2r|paper|flow|1|ce|none|0|0,GCT+Residual | IP+Proto+Port key,raw,InSDN,resnorm_split,V2r,paper,flow,1,ce,none,0,0,std,DoS,0.9541192535275377,10732,34314
+InSDN|resnorm_split|V2r|paper|flow|1|ce|none|0|0,GCT+Residual | IP+Proto+Port key,raw,InSDN,resnorm_split,V2r,paper,flow,1,ce,none,0,0,std,Normal,0.9515380772250375,13696,43791
+InSDN|resnorm_split|V2r|paper|flow|1|ce|none|0|0,GCT+Residual | IP+Proto+Port key,raw,InSDN,resnorm_split,V2r,paper,flow,1,ce,none,0,0,std,Probe,0.9722543055876389,19642,62802
+InSDN|resnorm_split|V2r|paper|flow|1|ce|none|0|0,GCT+Residual | IP+Proto+Port key,raw,InSDN,resnorm_split,V2r,paper,flow,1,ce,none,0,0,std,U2R,0.6666666666666666,3,11
+InSDN|resnorm_split|V2r|paper|flow|1|ce|none|0|0,GCT+Residual | IP+Proto+Port key,raw,InSDN,resnorm_split,V2r,paper,flow,1,ce,none,0,0,std,Web-Attack,0.32142857142857145,39,123
+InSDN|resnorm_split|V2r|paper|flow|1|ce|none|0|0,GCT+Residual | IP+Proto+Port key,cal,InSDN,resnorm_split,V2r,paper,flow,1,ce,none,0,0,std,BFA,0.8326693227091633,281,899
+InSDN|resnorm_split|V2r|paper|flow|1|ce|none|0|0,GCT+Residual | IP+Proto+Port key,cal,InSDN,resnorm_split,V2r,paper,flow,1,ce,none,0,0,std,BOTNET,0.6799999999999999,33,105
+InSDN|resnorm_split|V2r|paper|flow|1|ce|none|0|0,GCT+Residual | IP+Proto+Port key,cal,InSDN,resnorm_split,V2r,paper,flow,1,ce,none,0,0,std,DDoS,0.9795816004514201,24408,78043
+InSDN|resnorm_split|V2r|paper|flow|1|ce|none|0|0,GCT+Residual | IP+Proto+Port key,cal,InSDN,resnorm_split,V2r,paper,flow,1,ce,none,0,0,std,DoS,0.9546117389719285,10732,34314
+InSDN|resnorm_split|V2r|paper|flow|1|ce|none|0|0,GCT+Residual | IP+Proto+Port key,cal,InSDN,resnorm_split,V2r,paper,flow,1,ce,none,0,0,std,Normal,0.9570138132227338,13696,43791
+InSDN|resnorm_split|V2r|paper|flow|1|ce|none|0|0,GCT+Residual | IP+Proto+Port key,cal,InSDN,resnorm_split,V2r,paper,flow,1,ce,none,0,0,std,Probe,0.9725755269471892,19642,62802
+InSDN|resnorm_split|V2r|paper|flow|1|ce|none|0|0,GCT+Residual | IP+Proto+Port key,cal,InSDN,resnorm_split,V2r,paper,flow,1,ce,none,0,0,std,U2R,0.8,3,11
+InSDN|resnorm_split|V2r|paper|flow|1|ce|none|0|0,GCT+Residual | IP+Proto+Port key,cal,InSDN,resnorm_split,V2r,paper,flow,1,ce,none,0,0,std,Web-Attack,0.5849056603773585,39,123
+InSDN|resnorm_split|V2n|paper|flow|1|ce|none|0|0,GCT+LayerNorm | IP+Proto+Port key,raw,InSDN,resnorm_split,V2n,paper,flow,1,ce,none,0,0,std,BFA,0.8756756756756756,281,899
+InSDN|resnorm_split|V2n|paper|flow|1|ce|none|0|0,GCT+LayerNorm | IP+Proto+Port key,raw,InSDN,resnorm_split,V2n,paper,flow,1,ce,none,0,0,std,BOTNET,0.6799999999999999,33,105
+InSDN|resnorm_split|V2n|paper|flow|1|ce|none|0|0,GCT+LayerNorm | IP+Proto+Port key,raw,InSDN,resnorm_split,V2n,paper,flow,1,ce,none,0,0,std,DDoS,0.968805403123681,24408,78043
+InSDN|resnorm_split|V2n|paper|flow|1|ce|none|0|0,GCT+LayerNorm | IP+Proto+Port key,raw,InSDN,resnorm_split,V2n,paper,flow,1,ce,none,0,0,std,DoS,0.9474677868504272,10732,34314
+InSDN|resnorm_split|V2n|paper|flow|1|ce|none|0|0,GCT+LayerNorm | IP+Proto+Port key,raw,InSDN,resnorm_split,V2n,paper,flow,1,ce,none,0,0,std,Normal,0.9428433202018108,13696,43791
+InSDN|resnorm_split|V2n|paper|flow|1|ce|none|0|0,GCT+LayerNorm | IP+Proto+Port key,raw,InSDN,resnorm_split,V2n,paper,flow,1,ce,none,0,0,std,Probe,0.9702814904819764,19642,62802
+InSDN|resnorm_split|V2n|paper|flow|1|ce|none|0|0,GCT+LayerNorm | IP+Proto+Port key,raw,InSDN,resnorm_split,V2n,paper,flow,1,ce,none,0,0,std,U2R,0.8,3,11
+InSDN|resnorm_split|V2n|paper|flow|1|ce|none|0|0,GCT+LayerNorm | IP+Proto+Port key,raw,InSDN,resnorm_split,V2n,paper,flow,1,ce,none,0,0,std,Web-Attack,0.4081632653061224,39,123
+InSDN|resnorm_split|V2n|paper|flow|1|ce|none|0|0,GCT+LayerNorm | IP+Proto+Port key,cal,InSDN,resnorm_split,V2n,paper,flow,1,ce,none,0,0,std,BFA,0.8347107438016529,281,899
+InSDN|resnorm_split|V2n|paper|flow|1|ce|none|0|0,GCT+LayerNorm | IP+Proto+Port key,cal,InSDN,resnorm_split,V2n,paper,flow,1,ce,none,0,0,std,BOTNET,0.6799999999999999,33,105
+InSDN|resnorm_split|V2n|paper|flow|1|ce|none|0|0,GCT+LayerNorm | IP+Proto+Port key,cal,InSDN,resnorm_split,V2n,paper,flow,1,ce,none,0,0,std,DDoS,0.9860754247824285,24408,78043
+InSDN|resnorm_split|V2n|paper|flow|1|ce|none|0|0,GCT+LayerNorm | IP+Proto+Port key,cal,InSDN,resnorm_split,V2n,paper,flow,1,ce,none,0,0,std,DoS,0.9615106700708127,10732,34314
+InSDN|resnorm_split|V2n|paper|flow|1|ce|none|0|0,GCT+LayerNorm | IP+Proto+Port key,cal,InSDN,resnorm_split,V2n,paper,flow,1,ce,none,0,0,std,Normal,0.9691912708600771,13696,43791
+InSDN|resnorm_split|V2n|paper|flow|1|ce|none|0|0,GCT+LayerNorm | IP+Proto+Port key,cal,InSDN,resnorm_split,V2n,paper,flow,1,ce,none,0,0,std,Probe,0.9793977019550906,19642,62802
+InSDN|resnorm_split|V2n|paper|flow|1|ce|none|0|0,GCT+LayerNorm | IP+Proto+Port key,cal,InSDN,resnorm_split,V2n,paper,flow,1,ce,none,0,0,std,U2R,0.8,3,11
+InSDN|resnorm_split|V2n|paper|flow|1|ce|none|0|0,GCT+LayerNorm | IP+Proto+Port key,cal,InSDN,resnorm_split,V2n,paper,flow,1,ce,none,0,0,std,Web-Attack,0.6218487394957982,39,123
+InSDN|resnorm_split|V1|paper|flow|1|ce|none|0|0,GCT baseline | IP+Proto+Port key,raw,InSDN,resnorm_split,V1,paper,flow,1,ce,none,0,0,std,BFA,0.7311178247734139,281,899
+InSDN|resnorm_split|V1|paper|flow|1|ce|none|0|0,GCT baseline | IP+Proto+Port key,raw,InSDN,resnorm_split,V1,paper,flow,1,ce,none,0,0,std,BOTNET,0.3673469387755102,33,105
+InSDN|resnorm_split|V1|paper|flow|1|ce|none|0|0,GCT baseline | IP+Proto+Port key,raw,InSDN,resnorm_split,V1,paper,flow,1,ce,none,0,0,std,DDoS,0.9911760451323592,24408,78043
+InSDN|resnorm_split|V1|paper|flow|1|ce|none|0|0,GCT baseline | IP+Proto+Port key,raw,InSDN,resnorm_split,V1,paper,flow,1,ce,none,0,0,std,DoS,0.8958932894796948,10732,34314
+InSDN|resnorm_split|V1|paper|flow|1|ce|none|0|0,GCT baseline | IP+Proto+Port key,raw,InSDN,resnorm_split,V1,paper,flow,1,ce,none,0,0,std,Normal,0.9275383176225084,13696,43791
+InSDN|resnorm_split|V1|paper|flow|1|ce|none|0|0,GCT baseline | IP+Proto+Port key,raw,InSDN,resnorm_split,V1,paper,flow,1,ce,none,0,0,std,Probe,0.9555819232356583,19642,62802
+InSDN|resnorm_split|V1|paper|flow|1|ce|none|0|0,GCT baseline | IP+Proto+Port key,raw,InSDN,resnorm_split,V1,paper,flow,1,ce,none,0,0,std,U2R,0.6666666666666666,3,11
+InSDN|resnorm_split|V1|paper|flow|1|ce|none|0|0,GCT baseline | IP+Proto+Port key,raw,InSDN,resnorm_split,V1,paper,flow,1,ce,none,0,0,std,Web-Attack,0.0,39,123
+InSDN|resnorm_split|V1|paper|flow|1|ce|none|0|0,GCT baseline | IP+Proto+Port key,cal,InSDN,resnorm_split,V1,paper,flow,1,ce,none,0,0,std,BFA,0.7656249999999999,281,899
+InSDN|resnorm_split|V1|paper|flow|1|ce|none|0|0,GCT baseline | IP+Proto+Port key,cal,InSDN,resnorm_split,V1,paper,flow,1,ce,none,0,0,std,BOTNET,0.6799999999999999,33,105
+InSDN|resnorm_split|V1|paper|flow|1|ce|none|0|0,GCT baseline | IP+Proto+Port key,cal,InSDN,resnorm_split,V1,paper,flow,1,ce,none,0,0,std,DDoS,0.992862152906713,24408,78043
+InSDN|resnorm_split|V1|paper|flow|1|ce|none|0|0,GCT baseline | IP+Proto+Port key,cal,InSDN,resnorm_split,V1,paper,flow,1,ce,none,0,0,std,DoS,0.8924916221356761,10732,34314
+InSDN|resnorm_split|V1|paper|flow|1|ce|none|0|0,GCT baseline | IP+Proto+Port key,cal,InSDN,resnorm_split,V1,paper,flow,1,ce,none,0,0,std,Normal,0.9228562206362301,13696,43791
+InSDN|resnorm_split|V1|paper|flow|1|ce|none|0|0,GCT baseline | IP+Proto+Port key,cal,InSDN,resnorm_split,V1,paper,flow,1,ce,none,0,0,std,Probe,0.9563930851892228,19642,62802
+InSDN|resnorm_split|V1|paper|flow|1|ce|none|0|0,GCT baseline | IP+Proto+Port key,cal,InSDN,resnorm_split,V1,paper,flow,1,ce,none,0,0,std,U2R,0.6666666666666666,3,11
+InSDN|resnorm_split|V1|paper|flow|1|ce|none|0|0,GCT baseline | IP+Proto+Port key,cal,InSDN,resnorm_split,V1,paper,flow,1,ce,none,0,0,std,Web-Attack,0.41481481481481486,39,123
+InSDN|resnorm_split|V2|paper|flow|1|ce|none|0|0,GCT+ResNorm | IP+Proto+Port key,raw,InSDN,resnorm_split,V2,paper,flow,1,ce,none,0,0,std,BFA,0.8344827586206897,281,899
+InSDN|resnorm_split|V2|paper|flow|1|ce|none|0|0,GCT+ResNorm | IP+Proto+Port key,raw,InSDN,resnorm_split,V2,paper,flow,1,ce,none,0,0,std,BOTNET,0.7307692307692308,33,105
+InSDN|resnorm_split|V2|paper|flow|1|ce|none|0|0,GCT+ResNorm | IP+Proto+Port key,raw,InSDN,resnorm_split,V2,paper,flow,1,ce,none,0,0,std,DDoS,0.9394983850339251,24408,78043
+InSDN|resnorm_split|V2|paper|flow|1|ce|none|0|0,GCT+ResNorm | IP+Proto+Port key,raw,InSDN,resnorm_split,V2,paper,flow,1,ce,none,0,0,std,DoS,0.9467980755756925,10732,34314
+InSDN|resnorm_split|V2|paper|flow|1|ce|none|0|0,GCT+ResNorm | IP+Proto+Port key,raw,InSDN,resnorm_split,V2,paper,flow,1,ce,none,0,0,std,Normal,0.8785806189476535,13696,43791
+InSDN|resnorm_split|V2|paper|flow|1|ce|none|0|0,GCT+ResNorm | IP+Proto+Port key,raw,InSDN,resnorm_split,V2,paper,flow,1,ce,none,0,0,std,Probe,0.9819612166157238,19642,62802
+InSDN|resnorm_split|V2|paper|flow|1|ce|none|0|0,GCT+ResNorm | IP+Proto+Port key,raw,InSDN,resnorm_split,V2,paper,flow,1,ce,none,0,0,std,U2R,0.8,3,11
+InSDN|resnorm_split|V2|paper|flow|1|ce|none|0|0,GCT+ResNorm | IP+Proto+Port key,raw,InSDN,resnorm_split,V2,paper,flow,1,ce,none,0,0,std,Web-Attack,0.18604651162790695,39,123
+InSDN|resnorm_split|V2|paper|flow|1|ce|none|0|0,GCT+ResNorm | IP+Proto+Port key,cal,InSDN,resnorm_split,V2,paper,flow,1,ce,none,0,0,std,BFA,0.7768595041322315,281,899
+InSDN|resnorm_split|V2|paper|flow|1|ce|none|0|0,GCT+ResNorm | IP+Proto+Port key,cal,InSDN,resnorm_split,V2,paper,flow,1,ce,none,0,0,std,BOTNET,0.7058823529411764,33,105
+InSDN|resnorm_split|V2|paper|flow|1|ce|none|0|0,GCT+ResNorm | IP+Proto+Port key,cal,InSDN,resnorm_split,V2,paper,flow,1,ce,none,0,0,std,DDoS,0.965536151185354,24408,78043
+InSDN|resnorm_split|V2|paper|flow|1|ce|none|0|0,GCT+ResNorm | IP+Proto+Port key,cal,InSDN,resnorm_split,V2,paper,flow,1,ce,none,0,0,std,DoS,0.9491129785247432,10732,34314
+InSDN|resnorm_split|V2|paper|flow|1|ce|none|0|0,GCT+ResNorm | IP+Proto+Port key,cal,InSDN,resnorm_split,V2,paper,flow,1,ce,none,0,0,std,Normal,0.9161672424733837,13696,43791
+InSDN|resnorm_split|V2|paper|flow|1|ce|none|0|0,GCT+ResNorm | IP+Proto+Port key,cal,InSDN,resnorm_split,V2,paper,flow,1,ce,none,0,0,std,Probe,0.9842434599050085,19642,62802
+InSDN|resnorm_split|V2|paper|flow|1|ce|none|0|0,GCT+ResNorm | IP+Proto+Port key,cal,InSDN,resnorm_split,V2,paper,flow,1,ce,none,0,0,std,U2R,0.8,3,11
+InSDN|resnorm_split|V2|paper|flow|1|ce|none|0|0,GCT+ResNorm | IP+Proto+Port key,cal,InSDN,resnorm_split,V2,paper,flow,1,ce,none,0,0,std,Web-Attack,0.5547445255474452,39,123
+InSDN|resnorm_split|V2r|ip|flow|1|ce|none|0|0,GCT+Residual | IP key,raw,InSDN,resnorm_split,V2r,ip,flow,1,ce,none,0,0,std,BFA,0.815734989648033,281,899
+InSDN|resnorm_split|V2r|ip|flow|1|ce|none|0|0,GCT+Residual | IP key,raw,InSDN,resnorm_split,V2r,ip,flow,1,ce,none,0,0,std,BOTNET,1.0,33,105
+InSDN|resnorm_split|V2r|ip|flow|1|ce|none|0|0,GCT+Residual | IP key,raw,InSDN,resnorm_split,V2r,ip,flow,1,ce,none,0,0,std,DDoS,0.9999590281476626,24408,78043
+InSDN|resnorm_split|V2r|ip|flow|1|ce|none|0|0,GCT+Residual | IP key,raw,InSDN,resnorm_split,V2r,ip,flow,1,ce,none,0,0,std,DoS,0.9993015784327419,10732,34314
+InSDN|resnorm_split|V2r|ip|flow|1|ce|none|0|0,GCT+Residual | IP key,raw,InSDN,resnorm_split,V2r,ip,flow,1,ce,none,0,0,std,Normal,1.0,13696,43791
+InSDN|resnorm_split|V2r|ip|flow|1|ce|none|0|0,GCT+Residual | IP key,raw,InSDN,resnorm_split,V2r,ip,flow,1,ce,none,0,0,std,Probe,0.9985244733896408,19642,62802
+InSDN|resnorm_split|V2r|ip|flow|1|ce|none|0|0,GCT+Residual | IP key,raw,InSDN,resnorm_split,V2r,ip,flow,1,ce,none,0,0,std,U2R,0.8,3,11
+InSDN|resnorm_split|V2r|ip|flow|1|ce|none|0|0,GCT+Residual | IP key,raw,InSDN,resnorm_split,V2r,ip,flow,1,ce,none,0,0,std,Web-Attack,0.5691056910569106,39,123
+InSDN|resnorm_split|V2r|ip|flow|1|ce|none|0|0,GCT+Residual | IP key,cal,InSDN,resnorm_split,V2r,ip,flow,1,ce,none,0,0,std,BFA,0.815734989648033,281,899
+InSDN|resnorm_split|V2r|ip|flow|1|ce|none|0|0,GCT+Residual | IP key,cal,InSDN,resnorm_split,V2r,ip,flow,1,ce,none,0,0,std,BOTNET,1.0,33,105
+InSDN|resnorm_split|V2r|ip|flow|1|ce|none|0|0,GCT+Residual | IP key,cal,InSDN,resnorm_split,V2r,ip,flow,1,ce,none,0,0,std,DDoS,0.9999795144934959,24408,78043
+InSDN|resnorm_split|V2r|ip|flow|1|ce|none|0|0,GCT+Residual | IP key,cal,InSDN,resnorm_split,V2r,ip,flow,1,ce,none,0,0,std,DoS,0.9994410805775502,10732,34314
+InSDN|resnorm_split|V2r|ip|flow|1|ce|none|0|0,GCT+Residual | IP key,cal,InSDN,resnorm_split,V2r,ip,flow,1,ce,none,0,0,std,Normal,1.0,13696,43791
+InSDN|resnorm_split|V2r|ip|flow|1|ce|none|0|0,GCT+Residual | IP key,cal,InSDN,resnorm_split,V2r,ip,flow,1,ce,none,0,0,std,Probe,0.9985500979319818,19642,62802
+InSDN|resnorm_split|V2r|ip|flow|1|ce|none|0|0,GCT+Residual | IP key,cal,InSDN,resnorm_split,V2r,ip,flow,1,ce,none,0,0,std,U2R,0.8,3,11
+InSDN|resnorm_split|V2r|ip|flow|1|ce|none|0|0,GCT+Residual | IP key,cal,InSDN,resnorm_split,V2r,ip,flow,1,ce,none,0,0,std,Web-Attack,0.5806451612903225,39,123
+InSDN|resnorm_split|V2n|ip|flow|1|ce|none|0|0,GCT+LayerNorm | IP key,raw,InSDN,resnorm_split,V2n,ip,flow,1,ce,none,0,0,std,BFA,0.8349146110056926,281,899
+InSDN|resnorm_split|V2n|ip|flow|1|ce|none|0|0,GCT+LayerNorm | IP key,raw,InSDN,resnorm_split,V2n,ip,flow,1,ce,none,0,0,std,BOTNET,1.0,33,105
+InSDN|resnorm_split|V2n|ip|flow|1|ce|none|0|0,GCT+LayerNorm | IP key,raw,InSDN,resnorm_split,V2n,ip,flow,1,ce,none,0,0,std,DDoS,1.0,24408,78043
+InSDN|resnorm_split|V2n|ip|flow|1|ce|none|0|0,GCT+LayerNorm | IP key,raw,InSDN,resnorm_split,V2n,ip,flow,1,ce,none,0,0,std,DoS,0.9994877287756718,10732,34314
+InSDN|resnorm_split|V2n|ip|flow|1|ce|none|0|0,GCT+LayerNorm | IP key,raw,InSDN,resnorm_split,V2n,ip,flow,1,ce,none,0,0,std,Normal,1.0,13696,43791
+InSDN|resnorm_split|V2n|ip|flow|1|ce|none|0|0,GCT+LayerNorm | IP key,raw,InSDN,resnorm_split,V2n,ip,flow,1,ce,none,0,0,std,Probe,0.9985498028240681,19642,62802
+InSDN|resnorm_split|V2n|ip|flow|1|ce|none|0|0,GCT+LayerNorm | IP key,raw,InSDN,resnorm_split,V2n,ip,flow,1,ce,none,0,0,std,U2R,0.8571428571428571,3,11
+InSDN|resnorm_split|V2n|ip|flow|1|ce|none|0|0,GCT+LayerNorm | IP key,raw,InSDN,resnorm_split,V2n,ip,flow,1,ce,none,0,0,std,Web-Attack,0.4390243902439025,39,123
+InSDN|resnorm_split|V2n|ip|flow|1|ce|none|0|0,GCT+LayerNorm | IP key,cal,InSDN,resnorm_split,V2n,ip,flow,1,ce,none,0,0,std,BFA,0.7941176470588236,281,899
+InSDN|resnorm_split|V2n|ip|flow|1|ce|none|0|0,GCT+LayerNorm | IP key,cal,InSDN,resnorm_split,V2n,ip,flow,1,ce,none,0,0,std,BOTNET,1.0,33,105
+InSDN|resnorm_split|V2n|ip|flow|1|ce|none|0|0,GCT+LayerNorm | IP key,cal,InSDN,resnorm_split,V2n,ip,flow,1,ce,none,0,0,std,DDoS,1.0,24408,78043
+InSDN|resnorm_split|V2n|ip|flow|1|ce|none|0|0,GCT+LayerNorm | IP key,cal,InSDN,resnorm_split,V2n,ip,flow,1,ce,none,0,0,std,DoS,0.9994877287756718,10732,34314
+InSDN|resnorm_split|V2n|ip|flow|1|ce|none|0|0,GCT+LayerNorm | IP key,cal,InSDN,resnorm_split,V2n,ip,flow,1,ce,none,0,0,std,Normal,1.0,13696,43791
+InSDN|resnorm_split|V2n|ip|flow|1|ce|none|0|0,GCT+LayerNorm | IP key,cal,InSDN,resnorm_split,V2n,ip,flow,1,ce,none,0,0,std,Probe,0.9985243232240992,19642,62802
+InSDN|resnorm_split|V2n|ip|flow|1|ce|none|0|0,GCT+LayerNorm | IP key,cal,InSDN,resnorm_split,V2n,ip,flow,1,ce,none,0,0,std,U2R,0.8571428571428571,3,11
+InSDN|resnorm_split|V2n|ip|flow|1|ce|none|0|0,GCT+LayerNorm | IP key,cal,InSDN,resnorm_split,V2n,ip,flow,1,ce,none,0,0,std,Web-Attack,0.5522388059701492,39,123
+InSDN|resnorm_split|V1|ip|flow|1|ce|none|0|0,GCT baseline | IP key,raw,InSDN,resnorm_split,V1,ip,flow,1,ce,none,0,0,std,BFA,0.8694096601073346,281,899
+InSDN|resnorm_split|V1|ip|flow|1|ce|none|0|0,GCT baseline | IP key,raw,InSDN,resnorm_split,V1,ip,flow,1,ce,none,0,0,std,BOTNET,1.0,33,105
+InSDN|resnorm_split|V1|ip|flow|1|ce|none|0|0,GCT baseline | IP key,raw,InSDN,resnorm_split,V1,ip,flow,1,ce,none,0,0,std,DDoS,0.9999795153327734,24408,78043
+InSDN|resnorm_split|V1|ip|flow|1|ce|none|0|0,GCT baseline | IP key,raw,InSDN,resnorm_split,V1,ip,flow,1,ce,none,0,0,std,DoS,0.9995808299566858,10732,34314
+InSDN|resnorm_split|V1|ip|flow|1|ce|none|0|0,GCT baseline | IP key,raw,InSDN,resnorm_split,V1,ip,flow,1,ce,none,0,0,std,Normal,1.0,13696,43791
+InSDN|resnorm_split|V1|ip|flow|1|ce|none|0|0,GCT baseline | IP key,raw,InSDN,resnorm_split,V1,ip,flow,1,ce,none,0,0,std,Probe,0.9986517082601948,19642,62802
+InSDN|resnorm_split|V1|ip|flow|1|ce|none|0|0,GCT baseline | IP key,raw,InSDN,resnorm_split,V1,ip,flow,1,ce,none,0,0,std,U2R,0.8571428571428571,3,11
+InSDN|resnorm_split|V1|ip|flow|1|ce|none|0|0,GCT baseline | IP key,raw,InSDN,resnorm_split,V1,ip,flow,1,ce,none,0,0,std,Web-Attack,0.2978723404255319,39,123
+InSDN|resnorm_split|V1|ip|flow|1|ce|none|0|0,GCT baseline | IP key,cal,InSDN,resnorm_split,V1,ip,flow,1,ce,none,0,0,std,BFA,0.8191268191268191,281,899
+InSDN|resnorm_split|V1|ip|flow|1|ce|none|0|0,GCT baseline | IP key,cal,InSDN,resnorm_split,V1,ip,flow,1,ce,none,0,0,std,BOTNET,1.0,33,105
+InSDN|resnorm_split|V1|ip|flow|1|ce|none|0|0,GCT baseline | IP key,cal,InSDN,resnorm_split,V1,ip,flow,1,ce,none,0,0,std,DDoS,1.0,24408,78043
+InSDN|resnorm_split|V1|ip|flow|1|ce|none|0|0,GCT baseline | IP key,cal,InSDN,resnorm_split,V1,ip,flow,1,ce,none,0,0,std,DoS,0.9995342771982115,10732,34314
+InSDN|resnorm_split|V1|ip|flow|1|ce|none|0|0,GCT baseline | IP key,cal,InSDN,resnorm_split,V1,ip,flow,1,ce,none,0,0,std,Normal,0.9999634943233673,13696,43791
+InSDN|resnorm_split|V1|ip|flow|1|ce|none|0|0,GCT baseline | IP key,cal,InSDN,resnorm_split,V1,ip,flow,1,ce,none,0,0,std,Probe,0.9986516396570586,19642,62802
+InSDN|resnorm_split|V1|ip|flow|1|ce|none|0|0,GCT baseline | IP key,cal,InSDN,resnorm_split,V1,ip,flow,1,ce,none,0,0,std,U2R,0.8571428571428571,3,11
+InSDN|resnorm_split|V1|ip|flow|1|ce|none|0|0,GCT baseline | IP key,cal,InSDN,resnorm_split,V1,ip,flow,1,ce,none,0,0,std,Web-Attack,0.5714285714285715,39,123
+InSDN|resnorm_split|V2|ip|flow|1|ce|none|0|0,GCT+ResNorm | IP key,raw,InSDN,resnorm_split,V2,ip,flow,1,ce,none,0,0,std,BFA,0.8852459016393444,281,899
+InSDN|resnorm_split|V2|ip|flow|1|ce|none|0|0,GCT+ResNorm | IP key,raw,InSDN,resnorm_split,V2,ip,flow,1,ce,none,0,0,std,BOTNET,1.0,33,105
+InSDN|resnorm_split|V2|ip|flow|1|ce|none|0|0,GCT+ResNorm | IP key,raw,InSDN,resnorm_split,V2,ip,flow,1,ce,none,0,0,std,DDoS,0.9999795144934959,24408,78043
+InSDN|resnorm_split|V2|ip|flow|1|ce|none|0|0,GCT+ResNorm | IP key,raw,InSDN,resnorm_split,V2,ip,flow,1,ce,none,0,0,std,DoS,0.9995808299566858,10732,34314
+InSDN|resnorm_split|V2|ip|flow|1|ce|none|0|0,GCT+ResNorm | IP key,raw,InSDN,resnorm_split,V2,ip,flow,1,ce,none,0,0,std,Normal,1.0,13696,43791
+InSDN|resnorm_split|V2|ip|flow|1|ce|none|0|0,GCT+ResNorm | IP key,raw,InSDN,resnorm_split,V2,ip,flow,1,ce,none,0,0,std,Probe,0.9986772486772485,19642,62802
+InSDN|resnorm_split|V2|ip|flow|1|ce|none|0|0,GCT+ResNorm | IP key,raw,InSDN,resnorm_split,V2,ip,flow,1,ce,none,0,0,std,U2R,0.8,3,11
+InSDN|resnorm_split|V2|ip|flow|1|ce|none|0|0,GCT+ResNorm | IP key,raw,InSDN,resnorm_split,V2,ip,flow,1,ce,none,0,0,std,Web-Attack,0.6551724137931034,39,123
+InSDN|resnorm_split|V2|ip|flow|1|ce|none|0|0,GCT+ResNorm | IP key,cal,InSDN,resnorm_split,V2,ip,flow,1,ce,none,0,0,std,BFA,0.8888888888888888,281,899
+InSDN|resnorm_split|V2|ip|flow|1|ce|none|0|0,GCT+ResNorm | IP key,cal,InSDN,resnorm_split,V2,ip,flow,1,ce,none,0,0,std,BOTNET,1.0,33,105
+InSDN|resnorm_split|V2|ip|flow|1|ce|none|0|0,GCT+ResNorm | IP key,cal,InSDN,resnorm_split,V2,ip,flow,1,ce,none,0,0,std,DDoS,1.0,24408,78043
+InSDN|resnorm_split|V2|ip|flow|1|ce|none|0|0,GCT+ResNorm | IP key,cal,InSDN,resnorm_split,V2,ip,flow,1,ce,none,0,0,std,DoS,0.9996273870517001,10732,34314
+InSDN|resnorm_split|V2|ip|flow|1|ce|none|0|0,GCT+ResNorm | IP key,cal,InSDN,resnorm_split,V2,ip,flow,1,ce,none,0,0,std,Normal,1.0,13696,43791
+InSDN|resnorm_split|V2|ip|flow|1|ce|none|0|0,GCT+ResNorm | IP key,cal,InSDN,resnorm_split,V2,ip,flow,1,ce,none,0,0,std,Probe,0.9987280590180615,19642,62802
+InSDN|resnorm_split|V2|ip|flow|1|ce|none|0|0,GCT+ResNorm | IP key,cal,InSDN,resnorm_split,V2,ip,flow,1,ce,none,0,0,std,U2R,1.0,3,11
+InSDN|resnorm_split|V2|ip|flow|1|ce|none|0|0,GCT+ResNorm | IP key,cal,InSDN,resnorm_split,V2,ip,flow,1,ce,none,0,0,std,Web-Attack,0.6779661016949152,39,123
+InSDN|resnorm_split|V2r|paper|flow|2|ce|none|0|0,GCT+Residual | IP+Proto+Port key,raw,InSDN,resnorm_split,V2r,paper,flow,2,ce,none,0,0,std,BFA,0.7741935483870968,281,899
+InSDN|resnorm_split|V2r|paper|flow|2|ce|none|0|0,GCT+Residual | IP+Proto+Port key,raw,InSDN,resnorm_split,V2r,paper,flow,2,ce,none,0,0,std,BOTNET,0.6923076923076923,33,105
+InSDN|resnorm_split|V2r|paper|flow|2|ce|none|0|0,GCT+Residual | IP+Proto+Port key,raw,InSDN,resnorm_split,V2r,paper,flow,2,ce,none,0,0,std,DDoS,0.9976181676317193,24408,78043
+InSDN|resnorm_split|V2r|paper|flow|2|ce|none|0|0,GCT+Residual | IP+Proto+Port key,raw,InSDN,resnorm_split,V2r,paper,flow,2,ce,none,0,0,std,DoS,0.9358002882246292,10732,34314
+InSDN|resnorm_split|V2r|paper|flow|2|ce|none|0|0,GCT+Residual | IP+Proto+Port key,raw,InSDN,resnorm_split,V2r,paper,flow,2,ce,none,0,0,std,Normal,0.9584960012129022,13696,43791
+InSDN|resnorm_split|V2r|paper|flow|2|ce|none|0|0,GCT+Residual | IP+Proto+Port key,raw,InSDN,resnorm_split,V2r,paper,flow,2,ce,none,0,0,std,Probe,0.9517700999674292,19642,62802
+InSDN|resnorm_split|V2r|paper|flow|2|ce|none|0|0,GCT+Residual | IP+Proto+Port key,raw,InSDN,resnorm_split,V2r,paper,flow,2,ce,none,0,0,std,U2R,0.4444444444444444,3,11
+InSDN|resnorm_split|V2r|paper|flow|2|ce|none|0|0,GCT+Residual | IP+Proto+Port key,raw,InSDN,resnorm_split,V2r,paper,flow,2,ce,none,0,0,std,Web-Attack,0.008948545861297539,39,123
+InSDN|resnorm_split|V2r|paper|flow|2|ce|none|0|0,GCT+Residual | IP+Proto+Port key,cal,InSDN,resnorm_split,V2r,paper,flow,2,ce,none,0,0,std,BFA,0.8024691358024691,281,899
+InSDN|resnorm_split|V2r|paper|flow|2|ce|none|0|0,GCT+Residual | IP+Proto+Port key,cal,InSDN,resnorm_split,V2r,paper,flow,2,ce,none,0,0,std,BOTNET,0.7058823529411764,33,105
+InSDN|resnorm_split|V2r|paper|flow|2|ce|none|0|0,GCT+Residual | IP+Proto+Port key,cal,InSDN,resnorm_split,V2r,paper,flow,2,ce,none,0,0,std,DDoS,0.9976181676317193,24408,78043
+InSDN|resnorm_split|V2r|paper|flow|2|ce|none|0|0,GCT+Residual | IP+Proto+Port key,cal,InSDN,resnorm_split,V2r,paper,flow,2,ce,none,0,0,std,DoS,0.9347514450867052,10732,34314
+InSDN|resnorm_split|V2r|paper|flow|2|ce|none|0|0,GCT+Residual | IP+Proto+Port key,cal,InSDN,resnorm_split,V2r,paper,flow,2,ce,none,0,0,std,Normal,0.9635636692818347,13696,43791
+InSDN|resnorm_split|V2r|paper|flow|2|ce|none|0|0,GCT+Residual | IP+Proto+Port key,cal,InSDN,resnorm_split,V2r,paper,flow,2,ce,none,0,0,std,Probe,0.9453504294784016,19642,62802
+InSDN|resnorm_split|V2r|paper|flow|2|ce|none|0|0,GCT+Residual | IP+Proto+Port key,cal,InSDN,resnorm_split,V2r,paper,flow,2,ce,none,0,0,std,U2R,0.5714285714285715,3,11
+InSDN|resnorm_split|V2r|paper|flow|2|ce|none|0|0,GCT+Residual | IP+Proto+Port key,cal,InSDN,resnorm_split,V2r,paper,flow,2,ce,none,0,0,std,Web-Attack,0.4833333333333333,39,123
+InSDN|resnorm_split|V2n|paper|flow|2|ce|none|0|0,GCT+LayerNorm | IP+Proto+Port key,raw,InSDN,resnorm_split,V2n,paper,flow,2,ce,none,0,0,std,BFA,0.8992805755395683,281,899
+InSDN|resnorm_split|V2n|paper|flow|2|ce|none|0|0,GCT+LayerNorm | IP+Proto+Port key,raw,InSDN,resnorm_split,V2n,paper,flow,2,ce,none,0,0,std,BOTNET,0.75,33,105
+InSDN|resnorm_split|V2n|paper|flow|2|ce|none|0|0,GCT+LayerNorm | IP+Proto+Port key,raw,InSDN,resnorm_split,V2n,paper,flow,2,ce,none,0,0,std,DDoS,0.9855640921957137,24408,78043
+InSDN|resnorm_split|V2n|paper|flow|2|ce|none|0|0,GCT+LayerNorm | IP+Proto+Port key,raw,InSDN,resnorm_split,V2n,paper,flow,2,ce,none,0,0,std,DoS,0.9564065070371047,10732,34314
+InSDN|resnorm_split|V2n|paper|flow|2|ce|none|0|0,GCT+LayerNorm | IP+Proto+Port key,raw,InSDN,resnorm_split,V2n,paper,flow,2,ce,none,0,0,std,Normal,0.964613762987502,13696,43791
+InSDN|resnorm_split|V2n|paper|flow|2|ce|none|0|0,GCT+LayerNorm | IP+Proto+Port key,raw,InSDN,resnorm_split,V2n,paper,flow,2,ce,none,0,0,std,Probe,0.971625943456569,19642,62802
+InSDN|resnorm_split|V2n|paper|flow|2|ce|none|0|0,GCT+LayerNorm | IP+Proto+Port key,raw,InSDN,resnorm_split,V2n,paper,flow,2,ce,none,0,0,std,U2R,0.8,3,11
+InSDN|resnorm_split|V2n|paper|flow|2|ce|none|0|0,GCT+LayerNorm | IP+Proto+Port key,raw,InSDN,resnorm_split,V2n,paper,flow,2,ce,none,0,0,std,Web-Attack,0.5172413793103449,39,123
+InSDN|resnorm_split|V2n|paper|flow|2|ce|none|0|0,GCT+LayerNorm | IP+Proto+Port key,cal,InSDN,resnorm_split,V2n,paper,flow,2,ce,none,0,0,std,BFA,0.8976660682226213,281,899
+InSDN|resnorm_split|V2n|paper|flow|2|ce|none|0|0,GCT+LayerNorm | IP+Proto+Port key,cal,InSDN,resnorm_split,V2n,paper,flow,2,ce,none,0,0,std,BOTNET,0.75,33,105
+InSDN|resnorm_split|V2n|paper|flow|2|ce|none|0|0,GCT+LayerNorm | IP+Proto+Port key,cal,InSDN,resnorm_split,V2n,paper,flow,2,ce,none,0,0,std,DDoS,0.9878736261507888,24408,78043
+InSDN|resnorm_split|V2n|paper|flow|2|ce|none|0|0,GCT+LayerNorm | IP+Proto+Port key,cal,InSDN,resnorm_split,V2n,paper,flow,2,ce,none,0,0,std,DoS,0.9742285041224971,10732,34314
+InSDN|resnorm_split|V2n|paper|flow|2|ce|none|0|0,GCT+LayerNorm | IP+Proto+Port key,cal,InSDN,resnorm_split,V2n,paper,flow,2,ce,none,0,0,std,Normal,0.9693177986738096,13696,43791
+InSDN|resnorm_split|V2n|paper|flow|2|ce|none|0|0,GCT+LayerNorm | IP+Proto+Port key,cal,InSDN,resnorm_split,V2n,paper,flow,2,ce,none,0,0,std,Probe,0.9810115439752521,19642,62802
+InSDN|resnorm_split|V2n|paper|flow|2|ce|none|0|0,GCT+LayerNorm | IP+Proto+Port key,cal,InSDN,resnorm_split,V2n,paper,flow,2,ce,none,0,0,std,U2R,0.8,3,11
+InSDN|resnorm_split|V2n|paper|flow|2|ce|none|0|0,GCT+LayerNorm | IP+Proto+Port key,cal,InSDN,resnorm_split,V2n,paper,flow,2,ce,none,0,0,std,Web-Attack,0.5263157894736842,39,123
+InSDN|resnorm_split|V1|paper|flow|2|ce|none|0|0,GCT baseline | IP+Proto+Port key,raw,InSDN,resnorm_split,V1,paper,flow,2,ce,none,0,0,std,BFA,0.907103825136612,281,899
+InSDN|resnorm_split|V1|paper|flow|2|ce|none|0|0,GCT baseline | IP+Proto+Port key,raw,InSDN,resnorm_split,V1,paper,flow,2,ce,none,0,0,std,BOTNET,0.7058823529411764,33,105
+InSDN|resnorm_split|V1|paper|flow|2|ce|none|0|0,GCT baseline | IP+Proto+Port key,raw,InSDN,resnorm_split,V1,paper,flow,2,ce,none,0,0,std,DDoS,0.9956175544719462,24408,78043
+InSDN|resnorm_split|V1|paper|flow|2|ce|none|0|0,GCT baseline | IP+Proto+Port key,raw,InSDN,resnorm_split,V1,paper,flow,2,ce,none,0,0,std,DoS,0.9228148218257537,10732,34314
+InSDN|resnorm_split|V1|paper|flow|2|ce|none|0|0,GCT baseline | IP+Proto+Port key,raw,InSDN,resnorm_split,V1,paper,flow,2,ce,none,0,0,std,Normal,0.9311240820937676,13696,43791
+InSDN|resnorm_split|V1|paper|flow|2|ce|none|0|0,GCT baseline | IP+Proto+Port key,raw,InSDN,resnorm_split,V1,paper,flow,2,ce,none,0,0,std,Probe,0.927139628574236,19642,62802
+InSDN|resnorm_split|V1|paper|flow|2|ce|none|0|0,GCT baseline | IP+Proto+Port key,raw,InSDN,resnorm_split,V1,paper,flow,2,ce,none,0,0,std,U2R,0.4,3,11
+InSDN|resnorm_split|V1|paper|flow|2|ce|none|0|0,GCT baseline | IP+Proto+Port key,raw,InSDN,resnorm_split,V1,paper,flow,2,ce,none,0,0,std,Web-Attack,0.5901639344262295,39,123
+InSDN|resnorm_split|V1|paper|flow|2|ce|none|0|0,GCT baseline | IP+Proto+Port key,cal,InSDN,resnorm_split,V1,paper,flow,2,ce,none,0,0,std,BFA,0.9064220183486238,281,899
+InSDN|resnorm_split|V1|paper|flow|2|ce|none|0|0,GCT baseline | IP+Proto+Port key,cal,InSDN,resnorm_split,V1,paper,flow,2,ce,none,0,0,std,BOTNET,0.6799999999999999,33,105
+InSDN|resnorm_split|V1|paper|flow|2|ce|none|0|0,GCT baseline | IP+Proto+Port key,cal,InSDN,resnorm_split,V1,paper,flow,2,ce,none,0,0,std,DDoS,0.9956175544719462,24408,78043
+InSDN|resnorm_split|V1|paper|flow|2|ce|none|0|0,GCT baseline | IP+Proto+Port key,cal,InSDN,resnorm_split,V1,paper,flow,2,ce,none,0,0,std,DoS,0.9237035282974189,10732,34314
+InSDN|resnorm_split|V1|paper|flow|2|ce|none|0|0,GCT baseline | IP+Proto+Port key,cal,InSDN,resnorm_split,V1,paper,flow,2,ce,none,0,0,std,Normal,0.9306403867051373,13696,43791
+InSDN|resnorm_split|V1|paper|flow|2|ce|none|0|0,GCT baseline | IP+Proto+Port key,cal,InSDN,resnorm_split,V1,paper,flow,2,ce,none,0,0,std,Probe,0.9294352355853303,19642,62802
+InSDN|resnorm_split|V1|paper|flow|2|ce|none|0|0,GCT baseline | IP+Proto+Port key,cal,InSDN,resnorm_split,V1,paper,flow,2,ce,none,0,0,std,U2R,0.6666666666666666,3,11
+InSDN|resnorm_split|V1|paper|flow|2|ce|none|0|0,GCT baseline | IP+Proto+Port key,cal,InSDN,resnorm_split,V1,paper,flow,2,ce,none,0,0,std,Web-Attack,0.5901639344262295,39,123
+InSDN|resnorm_split|V2|paper|flow|2|ce|none|0|0,GCT+ResNorm | IP+Proto+Port key,raw,InSDN,resnorm_split,V2,paper,flow,2,ce,none,0,0,std,BFA,0.8484848484848485,281,899
+InSDN|resnorm_split|V2|paper|flow|2|ce|none|0|0,GCT+ResNorm | IP+Proto+Port key,raw,InSDN,resnorm_split,V2,paper,flow,2,ce,none,0,0,std,BOTNET,0.6666666666666665,33,105
+InSDN|resnorm_split|V2|paper|flow|2|ce|none|0|0,GCT+ResNorm | IP+Proto+Port key,raw,InSDN,resnorm_split,V2,paper,flow,2,ce,none,0,0,std,DDoS,0.9781248037512298,24408,78043
+InSDN|resnorm_split|V2|paper|flow|2|ce|none|0|0,GCT+ResNorm | IP+Proto+Port key,raw,InSDN,resnorm_split,V2,paper,flow,2,ce,none,0,0,std,DoS,0.8911816578483245,10732,34314
+InSDN|resnorm_split|V2|paper|flow|2|ce|none|0|0,GCT+ResNorm | IP+Proto+Port key,raw,InSDN,resnorm_split,V2,paper,flow,2,ce,none,0,0,std,Normal,0.9557847365460341,13696,43791
+InSDN|resnorm_split|V2|paper|flow|2|ce|none|0|0,GCT+ResNorm | IP+Proto+Port key,raw,InSDN,resnorm_split,V2,paper,flow,2,ce,none,0,0,std,Probe,0.9544542536115569,19642,62802
+InSDN|resnorm_split|V2|paper|flow|2|ce|none|0|0,GCT+ResNorm | IP+Proto+Port key,raw,InSDN,resnorm_split,V2,paper,flow,2,ce,none,0,0,std,U2R,0.8,3,11
+InSDN|resnorm_split|V2|paper|flow|2|ce|none|0|0,GCT+ResNorm | IP+Proto+Port key,raw,InSDN,resnorm_split,V2,paper,flow,2,ce,none,0,0,std,Web-Attack,0.3870967741935484,39,123
+InSDN|resnorm_split|V2|paper|flow|2|ce|none|0|0,GCT+ResNorm | IP+Proto+Port key,cal,InSDN,resnorm_split,V2,paper,flow,2,ce,none,0,0,std,BFA,0.7705627705627706,281,899
+InSDN|resnorm_split|V2|paper|flow|2|ce|none|0|0,GCT+ResNorm | IP+Proto+Port key,cal,InSDN,resnorm_split,V2,paper,flow,2,ce,none,0,0,std,BOTNET,0.6415094339622641,33,105
+InSDN|resnorm_split|V2|paper|flow|2|ce|none|0|0,GCT+ResNorm | IP+Proto+Port key,cal,InSDN,resnorm_split,V2,paper,flow,2,ce,none,0,0,std,DDoS,0.9938374657350729,24408,78043
+InSDN|resnorm_split|V2|paper|flow|2|ce|none|0|0,GCT+ResNorm | IP+Proto+Port key,cal,InSDN,resnorm_split,V2,paper,flow,2,ce,none,0,0,std,DoS,0.9611683026095285,10732,34314
+InSDN|resnorm_split|V2|paper|flow|2|ce|none|0|0,GCT+ResNorm | IP+Proto+Port key,cal,InSDN,resnorm_split,V2,paper,flow,2,ce,none,0,0,std,Normal,0.9749038285400256,13696,43791
+InSDN|resnorm_split|V2|paper|flow|2|ce|none|0|0,GCT+ResNorm | IP+Proto+Port key,cal,InSDN,resnorm_split,V2,paper,flow,2,ce,none,0,0,std,Probe,0.9714143920595533,19642,62802
+InSDN|resnorm_split|V2|paper|flow|2|ce|none|0|0,GCT+ResNorm | IP+Proto+Port key,cal,InSDN,resnorm_split,V2,paper,flow,2,ce,none,0,0,std,U2R,0.8,3,11
+InSDN|resnorm_split|V2|paper|flow|2|ce|none|0|0,GCT+ResNorm | IP+Proto+Port key,cal,InSDN,resnorm_split,V2,paper,flow,2,ce,none,0,0,std,Web-Attack,0.4563758389261745,39,123
+InSDN|resnorm_split|V2r|ip|flow|2|ce|none|0|0,GCT+Residual | IP key,raw,InSDN,resnorm_split,V2r,ip,flow,2,ce,none,0,0,std,BFA,0.9084380610412925,281,899
+InSDN|resnorm_split|V2r|ip|flow|2|ce|none|0|0,GCT+Residual | IP key,raw,InSDN,resnorm_split,V2r,ip,flow,2,ce,none,0,0,std,BOTNET,1.0,33,105
+InSDN|resnorm_split|V2r|ip|flow|2|ce|none|0|0,GCT+Residual | IP key,raw,InSDN,resnorm_split,V2r,ip,flow,2,ce,none,0,0,std,DDoS,0.9999180529378021,24408,78043
+InSDN|resnorm_split|V2r|ip|flow|2|ce|none|0|0,GCT+Residual | IP key,raw,InSDN,resnorm_split,V2r,ip,flow,2,ce,none,0,0,std,DoS,0.999301383261143,10732,34314
+InSDN|resnorm_split|V2r|ip|flow|2|ce|none|0|0,GCT+Residual | IP key,raw,InSDN,resnorm_split,V2r,ip,flow,2,ce,none,0,0,std,Normal,1.0,13696,43791
+InSDN|resnorm_split|V2r|ip|flow|2|ce|none|0|0,GCT+Residual | IP key,raw,InSDN,resnorm_split,V2r,ip,flow,2,ce,none,0,0,std,Probe,0.9989314064726237,19642,62802
+InSDN|resnorm_split|V2r|ip|flow|2|ce|none|0|0,GCT+Residual | IP key,raw,InSDN,resnorm_split,V2r,ip,flow,2,ce,none,0,0,std,U2R,0.8,3,11
+InSDN|resnorm_split|V2r|ip|flow|2|ce|none|0|0,GCT+Residual | IP key,raw,InSDN,resnorm_split,V2r,ip,flow,2,ce,none,0,0,std,Web-Attack,0.6557377049180326,39,123
+InSDN|resnorm_split|V2r|ip|flow|2|ce|none|0|0,GCT+Residual | IP key,cal,InSDN,resnorm_split,V2r,ip,flow,2,ce,none,0,0,std,BFA,0.9041591320072333,281,899
+InSDN|resnorm_split|V2r|ip|flow|2|ce|none|0|0,GCT+Residual | IP key,cal,InSDN,resnorm_split,V2r,ip,flow,2,ce,none,0,0,std,BOTNET,1.0,33,105
+InSDN|resnorm_split|V2r|ip|flow|2|ce|none|0|0,GCT+Residual | IP key,cal,InSDN,resnorm_split,V2r,ip,flow,2,ce,none,0,0,std,DDoS,0.9999795144934959,24408,78043
+InSDN|resnorm_split|V2r|ip|flow|2|ce|none|0|0,GCT+Residual | IP key,cal,InSDN,resnorm_split,V2r,ip,flow,2,ce,none,0,0,std,DoS,0.9993945321596572,10732,34314
+InSDN|resnorm_split|V2r|ip|flow|2|ce|none|0|0,GCT+Residual | IP key,cal,InSDN,resnorm_split,V2r,ip,flow,2,ce,none,0,0,std,Normal,1.0,13696,43791
+InSDN|resnorm_split|V2r|ip|flow|2|ce|none|0|0,GCT+Residual | IP key,cal,InSDN,resnorm_split,V2r,ip,flow,2,ce,none,0,0,std,Probe,0.9989567695478486,19642,62802
+InSDN|resnorm_split|V2r|ip|flow|2|ce|none|0|0,GCT+Residual | IP key,cal,InSDN,resnorm_split,V2r,ip,flow,2,ce,none,0,0,std,U2R,0.8,3,11
+InSDN|resnorm_split|V2r|ip|flow|2|ce|none|0|0,GCT+Residual | IP key,cal,InSDN,resnorm_split,V2r,ip,flow,2,ce,none,0,0,std,Web-Attack,0.6153846153846154,39,123
+InSDN|resnorm_split|V2n|ip|flow|2|ce|none|0|0,GCT+LayerNorm | IP key,raw,InSDN,resnorm_split,V2n,ip,flow,2,ce,none,0,0,std,BFA,0.8880866425992779,281,899
+InSDN|resnorm_split|V2n|ip|flow|2|ce|none|0|0,GCT+LayerNorm | IP key,raw,InSDN,resnorm_split,V2n,ip,flow,2,ce,none,0,0,std,BOTNET,1.0,33,105
+InSDN|resnorm_split|V2n|ip|flow|2|ce|none|0|0,GCT+LayerNorm | IP key,raw,InSDN,resnorm_split,V2n,ip,flow,2,ce,none,0,0,std,DDoS,1.0,24408,78043
+InSDN|resnorm_split|V2n|ip|flow|2|ce|none|0|0,GCT+LayerNorm | IP key,raw,InSDN,resnorm_split,V2n,ip,flow,2,ce,none,0,0,std,DoS,0.999301318179701,10732,34314
+InSDN|resnorm_split|V2n|ip|flow|2|ce|none|0|0,GCT+LayerNorm | IP key,raw,InSDN,resnorm_split,V2n,ip,flow,2,ce,none,0,0,std,Normal,1.0,13696,43791
+InSDN|resnorm_split|V2n|ip|flow|2|ce|none|0|0,GCT+LayerNorm | IP key,raw,InSDN,resnorm_split,V2n,ip,flow,2,ce,none,0,0,std,Probe,0.9987530854772628,19642,62802
+InSDN|resnorm_split|V2n|ip|flow|2|ce|none|0|0,GCT+LayerNorm | IP key,raw,InSDN,resnorm_split,V2n,ip,flow,2,ce,none,0,0,std,U2R,0.6666666666666666,3,11
+InSDN|resnorm_split|V2n|ip|flow|2|ce|none|0|0,GCT+LayerNorm | IP key,raw,InSDN,resnorm_split,V2n,ip,flow,2,ce,none,0,0,std,Web-Attack,0.5882352941176471,39,123
+InSDN|resnorm_split|V2n|ip|flow|2|ce|none|0|0,GCT+LayerNorm | IP key,cal,InSDN,resnorm_split,V2n,ip,flow,2,ce,none,0,0,std,BFA,0.8916083916083916,281,899
+InSDN|resnorm_split|V2n|ip|flow|2|ce|none|0|0,GCT+LayerNorm | IP key,cal,InSDN,resnorm_split,V2n,ip,flow,2,ce,none,0,0,std,BOTNET,1.0,33,105
+InSDN|resnorm_split|V2n|ip|flow|2|ce|none|0|0,GCT+LayerNorm | IP key,cal,InSDN,resnorm_split,V2n,ip,flow,2,ce,none,0,0,std,DDoS,0.9999795153327734,24408,78043
+InSDN|resnorm_split|V2n|ip|flow|2|ce|none|0|0,GCT+LayerNorm | IP key,cal,InSDN,resnorm_split,V2n,ip,flow,2,ce,none,0,0,std,DoS,0.9993011879804333,10732,34314
+InSDN|resnorm_split|V2n|ip|flow|2|ce|none|0|0,GCT+LayerNorm | IP key,cal,InSDN,resnorm_split,V2n,ip,flow,2,ce,none,0,0,std,Normal,1.0,13696,43791
+InSDN|resnorm_split|V2n|ip|flow|2|ce|none|0|0,GCT+LayerNorm | IP key,cal,InSDN,resnorm_split,V2n,ip,flow,2,ce,none,0,0,std,Probe,0.9985747734907869,19642,62802
+InSDN|resnorm_split|V2n|ip|flow|2|ce|none|0|0,GCT+LayerNorm | IP key,cal,InSDN,resnorm_split,V2n,ip,flow,2,ce,none,0,0,std,U2R,0.6666666666666666,3,11
+InSDN|resnorm_split|V2n|ip|flow|2|ce|none|0|0,GCT+LayerNorm | IP key,cal,InSDN,resnorm_split,V2n,ip,flow,2,ce,none,0,0,std,Web-Attack,0.6551724137931034,39,123
+InSDN|resnorm_split|V1|ip|flow|2|ce|none|0|0,GCT baseline | IP key,raw,InSDN,resnorm_split,V1,ip,flow,2,ce,none,0,0,std,BFA,0.7759336099585061,281,899
+InSDN|resnorm_split|V1|ip|flow|2|ce|none|0|0,GCT baseline | IP key,raw,InSDN,resnorm_split,V1,ip,flow,2,ce,none,0,0,std,BOTNET,1.0,33,105
+InSDN|resnorm_split|V1|ip|flow|2|ce|none|0|0,GCT baseline | IP key,raw,InSDN,resnorm_split,V1,ip,flow,2,ce,none,0,0,std,DDoS,0.9998770743700062,24408,78043
+InSDN|resnorm_split|V1|ip|flow|2|ce|none|0|0,GCT baseline | IP key,raw,InSDN,resnorm_split,V1,ip,flow,2,ce,none,0,0,std,DoS,0.999487585596497,10732,34314
+InSDN|resnorm_split|V1|ip|flow|2|ce|none|0|0,GCT baseline | IP key,raw,InSDN,resnorm_split,V1,ip,flow,2,ce,none,0,0,std,Normal,1.0,13696,43791
+InSDN|resnorm_split|V1|ip|flow|2|ce|none|0|0,GCT baseline | IP key,raw,InSDN,resnorm_split,V1,ip,flow,2,ce,none,0,0,std,Probe,0.9985497290283184,19642,62802
+InSDN|resnorm_split|V1|ip|flow|2|ce|none|0|0,GCT baseline | IP key,raw,InSDN,resnorm_split,V1,ip,flow,2,ce,none,0,0,std,U2R,0.0,3,11
+InSDN|resnorm_split|V1|ip|flow|2|ce|none|0|0,GCT baseline | IP key,raw,InSDN,resnorm_split,V1,ip,flow,2,ce,none,0,0,std,Web-Attack,0.48275862068965514,39,123
+InSDN|resnorm_split|V1|ip|flow|2|ce|none|0|0,GCT baseline | IP key,cal,InSDN,resnorm_split,V1,ip,flow,2,ce,none,0,0,std,BFA,0.7759336099585061,281,899
+InSDN|resnorm_split|V1|ip|flow|2|ce|none|0|0,GCT baseline | IP key,cal,InSDN,resnorm_split,V1,ip,flow,2,ce,none,0,0,std,BOTNET,1.0,33,105
+InSDN|resnorm_split|V1|ip|flow|2|ce|none|0|0,GCT baseline | IP key,cal,InSDN,resnorm_split,V1,ip,flow,2,ce,none,0,0,std,DDoS,0.9999795144934959,24408,78043
+InSDN|resnorm_split|V1|ip|flow|2|ce|none|0|0,GCT baseline | IP key,cal,InSDN,resnorm_split,V1,ip,flow,2,ce,none,0,0,std,DoS,0.9994410805775502,10732,34314
+InSDN|resnorm_split|V1|ip|flow|2|ce|none|0|0,GCT baseline | IP key,cal,InSDN,resnorm_split,V1,ip,flow,2,ce,none,0,0,std,Normal,1.0,13696,43791
+InSDN|resnorm_split|V1|ip|flow|2|ce|none|0|0,GCT baseline | IP key,cal,InSDN,resnorm_split,V1,ip,flow,2,ce,none,0,0,std,Probe,0.9986512278915893,19642,62802
+InSDN|resnorm_split|V1|ip|flow|2|ce|none|0|0,GCT baseline | IP key,cal,InSDN,resnorm_split,V1,ip,flow,2,ce,none,0,0,std,U2R,0.0,3,11
+InSDN|resnorm_split|V1|ip|flow|2|ce|none|0|0,GCT baseline | IP key,cal,InSDN,resnorm_split,V1,ip,flow,2,ce,none,0,0,std,Web-Attack,0.48275862068965514,39,123
+InSDN|resnorm_split|V2|ip|flow|2|ce|none|0|0,GCT+ResNorm | IP key,raw,InSDN,resnorm_split,V2,ip,flow,2,ce,none,0,0,std,BFA,0.9026548672566371,281,899
+InSDN|resnorm_split|V2|ip|flow|2|ce|none|0|0,GCT+ResNorm | IP key,raw,InSDN,resnorm_split,V2,ip,flow,2,ce,none,0,0,std,BOTNET,1.0,33,105
+InSDN|resnorm_split|V2|ip|flow|2|ce|none|0|0,GCT+ResNorm | IP key,raw,InSDN,resnorm_split,V2,ip,flow,2,ce,none,0,0,std,DDoS,0.9999795144934959,24408,78043
+InSDN|resnorm_split|V2|ip|flow|2|ce|none|0|0,GCT+ResNorm | IP key,raw,InSDN,resnorm_split,V2,ip,flow,2,ce,none,0,0,std,DoS,0.9993944757557407,10732,34314
+InSDN|resnorm_split|V2|ip|flow|2|ce|none|0|0,GCT+ResNorm | IP key,raw,InSDN,resnorm_split,V2,ip,flow,2,ce,none,0,0,std,Normal,1.0,13696,43791
+InSDN|resnorm_split|V2|ip|flow|2|ce|none|0|0,GCT+ResNorm | IP key,raw,InSDN,resnorm_split,V2,ip,flow,2,ce,none,0,0,std,Probe,0.9988549909671509,19642,62802
+InSDN|resnorm_split|V2|ip|flow|2|ce|none|0|0,GCT+ResNorm | IP key,raw,InSDN,resnorm_split,V2,ip,flow,2,ce,none,0,0,std,U2R,0.8,3,11
+InSDN|resnorm_split|V2|ip|flow|2|ce|none|0|0,GCT+ResNorm | IP key,raw,InSDN,resnorm_split,V2,ip,flow,2,ce,none,0,0,std,Web-Attack,0.5818181818181819,39,123
+InSDN|resnorm_split|V2|ip|flow|2|ce|none|0|0,GCT+ResNorm | IP key,cal,InSDN,resnorm_split,V2,ip,flow,2,ce,none,0,0,std,BFA,0.9014598540145985,281,899
+InSDN|resnorm_split|V2|ip|flow|2|ce|none|0|0,GCT+ResNorm | IP key,cal,InSDN,resnorm_split,V2,ip,flow,2,ce,none,0,0,std,BOTNET,1.0,33,105
+InSDN|resnorm_split|V2|ip|flow|2|ce|none|0|0,GCT+ResNorm | IP key,cal,InSDN,resnorm_split,V2,ip,flow,2,ce,none,0,0,std,DDoS,1.0,24408,78043
+InSDN|resnorm_split|V2|ip|flow|2|ce|none|0|0,GCT+ResNorm | IP key,cal,InSDN,resnorm_split,V2,ip,flow,2,ce,none,0,0,std,DoS,0.9993476234855545,10732,34314
+InSDN|resnorm_split|V2|ip|flow|2|ce|none|0|0,GCT+ResNorm | IP key,cal,InSDN,resnorm_split,V2,ip,flow,2,ce,none,0,0,std,Normal,1.0,13696,43791
+InSDN|resnorm_split|V2|ip|flow|2|ce|none|0|0,GCT+ResNorm | IP key,cal,InSDN,resnorm_split,V2,ip,flow,2,ce,none,0,0,std,Probe,0.9987029171647295,19642,62802
+InSDN|resnorm_split|V2|ip|flow|2|ce|none|0|0,GCT+ResNorm | IP key,cal,InSDN,resnorm_split,V2,ip,flow,2,ce,none,0,0,std,U2R,0.5,3,11
+InSDN|resnorm_split|V2|ip|flow|2|ce|none|0|0,GCT+ResNorm | IP key,cal,InSDN,resnorm_split,V2,ip,flow,2,ce,none,0,0,std,Web-Attack,0.6349206349206349,39,123
+InSDN|resnorm_split|V2r|paper|flow|3|ce|none|0|0,GCT+Residual | IP+Proto+Port key,raw,InSDN,resnorm_split,V2r,paper,flow,3,ce,none,0,0,std,BFA,0.43189964157706096,281,899
+InSDN|resnorm_split|V2r|paper|flow|3|ce|none|0|0,GCT+Residual | IP+Proto+Port key,raw,InSDN,resnorm_split,V2r,paper,flow,3,ce,none,0,0,std,BOTNET,0.7368421052631579,33,105
+InSDN|resnorm_split|V2r|paper|flow|3|ce|none|0|0,GCT+Residual | IP+Proto+Port key,raw,InSDN,resnorm_split,V2r,paper,flow,3,ce,none,0,0,std,DDoS,0.9980089903323138,24408,78043
+InSDN|resnorm_split|V2r|paper|flow|3|ce|none|0|0,GCT+Residual | IP+Proto+Port key,raw,InSDN,resnorm_split,V2r,paper,flow,3,ce,none,0,0,std,DoS,0.9236291842412278,10732,34314
+InSDN|resnorm_split|V2r|paper|flow|3|ce|none|0|0,GCT+Residual | IP+Proto+Port key,raw,InSDN,resnorm_split,V2r,paper,flow,3,ce,none,0,0,std,Normal,0.969589895876405,13696,43791
+InSDN|resnorm_split|V2r|paper|flow|3|ce|none|0|0,GCT+Residual | IP+Proto+Port key,raw,InSDN,resnorm_split,V2r,paper,flow,3,ce,none,0,0,std,Probe,0.9586874774635553,19642,62802
+InSDN|resnorm_split|V2r|paper|flow|3|ce|none|0|0,GCT+Residual | IP+Proto+Port key,raw,InSDN,resnorm_split,V2r,paper,flow,3,ce,none,0,0,std,U2R,0.0,3,11
+InSDN|resnorm_split|V2r|paper|flow|3|ce|none|0|0,GCT+Residual | IP+Proto+Port key,raw,InSDN,resnorm_split,V2r,paper,flow,3,ce,none,0,0,std,Web-Attack,0.17543859649122806,39,123
+InSDN|resnorm_split|V2r|paper|flow|3|ce|none|0|0,GCT+Residual | IP+Proto+Port key,cal,InSDN,resnorm_split,V2r,paper,flow,3,ce,none,0,0,std,BFA,0.6591422121896163,281,899
+InSDN|resnorm_split|V2r|paper|flow|3|ce|none|0|0,GCT+Residual | IP+Proto+Port key,cal,InSDN,resnorm_split,V2r,paper,flow,3,ce,none,0,0,std,BOTNET,0.7636363636363637,33,105
+InSDN|resnorm_split|V2r|paper|flow|3|ce|none|0|0,GCT+Residual | IP+Proto+Port key,cal,InSDN,resnorm_split,V2r,paper,flow,3,ce,none,0,0,std,DDoS,0.9979472863125051,24408,78043
+InSDN|resnorm_split|V2r|paper|flow|3|ce|none|0|0,GCT+Residual | IP+Proto+Port key,cal,InSDN,resnorm_split,V2r,paper,flow,3,ce,none,0,0,std,DoS,0.9281379189022781,10732,34314
+InSDN|resnorm_split|V2r|paper|flow|3|ce|none|0|0,GCT+Residual | IP+Proto+Port key,cal,InSDN,resnorm_split,V2r,paper,flow,3,ce,none,0,0,std,Normal,0.9818640359010496,13696,43791
+InSDN|resnorm_split|V2r|paper|flow|3|ce|none|0|0,GCT+Residual | IP+Proto+Port key,cal,InSDN,resnorm_split,V2r,paper,flow,3,ce,none,0,0,std,Probe,0.9570701196660722,19642,62802
+InSDN|resnorm_split|V2r|paper|flow|3|ce|none|0|0,GCT+Residual | IP+Proto+Port key,cal,InSDN,resnorm_split,V2r,paper,flow,3,ce,none,0,0,std,U2R,0.0,3,11
+InSDN|resnorm_split|V2r|paper|flow|3|ce|none|0|0,GCT+Residual | IP+Proto+Port key,cal,InSDN,resnorm_split,V2r,paper,flow,3,ce,none,0,0,std,Web-Attack,0.5172413793103449,39,123
+InSDN|resnorm_split|V2n|paper|flow|3|ce|none|0|0,GCT+LayerNorm | IP+Proto+Port key,raw,InSDN,resnorm_split,V2n,paper,flow,3,ce,none,0,0,std,BFA,0.8576512455516013,281,899
+InSDN|resnorm_split|V2n|paper|flow|3|ce|none|0|0,GCT+LayerNorm | IP+Proto+Port key,raw,InSDN,resnorm_split,V2n,paper,flow,3,ce,none,0,0,std,BOTNET,0.7307692307692308,33,105
+InSDN|resnorm_split|V2n|paper|flow|3|ce|none|0|0,GCT+LayerNorm | IP+Proto+Port key,raw,InSDN,resnorm_split,V2n,paper,flow,3,ce,none,0,0,std,DDoS,0.9738044410749556,24408,78043
+InSDN|resnorm_split|V2n|paper|flow|3|ce|none|0|0,GCT+LayerNorm | IP+Proto+Port key,raw,InSDN,resnorm_split,V2n,paper,flow,3,ce,none,0,0,std,DoS,0.9338108749244151,10732,34314
+InSDN|resnorm_split|V2n|paper|flow|3|ce|none|0|0,GCT+LayerNorm | IP+Proto+Port key,raw,InSDN,resnorm_split,V2n,paper,flow,3,ce,none,0,0,std,Normal,0.9639319753317136,13696,43791
+InSDN|resnorm_split|V2n|paper|flow|3|ce|none|0|0,GCT+LayerNorm | IP+Proto+Port key,raw,InSDN,resnorm_split,V2n,paper,flow,3,ce,none,0,0,std,Probe,0.956915747501424,19642,62802
+InSDN|resnorm_split|V2n|paper|flow|3|ce|none|0|0,GCT+LayerNorm | IP+Proto+Port key,raw,InSDN,resnorm_split,V2n,paper,flow,3,ce,none,0,0,std,U2R,0.6666666666666666,3,11
+InSDN|resnorm_split|V2n|paper|flow|3|ce|none|0|0,GCT+LayerNorm | IP+Proto+Port key,raw,InSDN,resnorm_split,V2n,paper,flow,3,ce,none,0,0,std,Web-Attack,0.2040816326530612,39,123
+InSDN|resnorm_split|V2n|paper|flow|3|ce|none|0|0,GCT+LayerNorm | IP+Proto+Port key,cal,InSDN,resnorm_split,V2n,paper,flow,3,ce,none,0,0,std,BFA,0.8007889546351084,281,899
+InSDN|resnorm_split|V2n|paper|flow|3|ce|none|0|0,GCT+LayerNorm | IP+Proto+Port key,cal,InSDN,resnorm_split,V2n,paper,flow,3,ce,none,0,0,std,BOTNET,0.7307692307692308,33,105
+InSDN|resnorm_split|V2n|paper|flow|3|ce|none|0|0,GCT+LayerNorm | IP+Proto+Port key,cal,InSDN,resnorm_split,V2n,paper,flow,3,ce,none,0,0,std,DDoS,0.989859246339188,24408,78043
+InSDN|resnorm_split|V2n|paper|flow|3|ce|none|0|0,GCT+LayerNorm | IP+Proto+Port key,cal,InSDN,resnorm_split,V2n,paper,flow,3,ce,none,0,0,std,DoS,0.9386251282529614,10732,34314
+InSDN|resnorm_split|V2n|paper|flow|3|ce|none|0|0,GCT+LayerNorm | IP+Proto+Port key,cal,InSDN,resnorm_split,V2n,paper,flow,3,ce,none,0,0,std,Normal,0.9739675516224189,13696,43791
+InSDN|resnorm_split|V2n|paper|flow|3|ce|none|0|0,GCT+LayerNorm | IP+Proto+Port key,cal,InSDN,resnorm_split,V2n,paper,flow,3,ce,none,0,0,std,Probe,0.9646078757059259,19642,62802
+InSDN|resnorm_split|V2n|paper|flow|3|ce|none|0|0,GCT+LayerNorm | IP+Proto+Port key,cal,InSDN,resnorm_split,V2n,paper,flow,3,ce,none,0,0,std,U2R,0.5,3,11
+InSDN|resnorm_split|V2n|paper|flow|3|ce|none|0|0,GCT+LayerNorm | IP+Proto+Port key,cal,InSDN,resnorm_split,V2n,paper,flow,3,ce,none,0,0,std,Web-Attack,0.4038461538461538,39,123
+InSDN|resnorm_split|V1|paper|flow|3|ce|none|0|0,GCT baseline | IP+Proto+Port key,raw,InSDN,resnorm_split,V1,paper,flow,3,ce,none,0,0,std,BFA,0.8150943396226417,281,899
+InSDN|resnorm_split|V1|paper|flow|3|ce|none|0|0,GCT baseline | IP+Proto+Port key,raw,InSDN,resnorm_split,V1,paper,flow,3,ce,none,0,0,std,BOTNET,0.7547169811320755,33,105
+InSDN|resnorm_split|V1|paper|flow|3|ce|none|0|0,GCT baseline | IP+Proto+Port key,raw,InSDN,resnorm_split,V1,paper,flow,3,ce,none,0,0,std,DDoS,0.9999590298262865,24408,78043
+InSDN|resnorm_split|V1|paper|flow|3|ce|none|0|0,GCT baseline | IP+Proto+Port key,raw,InSDN,resnorm_split,V1,paper,flow,3,ce,none,0,0,std,DoS,0.9289759539504225,10732,34314
+InSDN|resnorm_split|V1|paper|flow|3|ce|none|0|0,GCT baseline | IP+Proto+Port key,raw,InSDN,resnorm_split,V1,paper,flow,3,ce,none,0,0,std,Normal,0.9469913494150375,13696,43791
+InSDN|resnorm_split|V1|paper|flow|3|ce|none|0|0,GCT baseline | IP+Proto+Port key,raw,InSDN,resnorm_split,V1,paper,flow,3,ce,none,0,0,std,Probe,0.9360237682594702,19642,62802
+InSDN|resnorm_split|V1|paper|flow|3|ce|none|0|0,GCT baseline | IP+Proto+Port key,raw,InSDN,resnorm_split,V1,paper,flow,3,ce,none,0,0,std,U2R,0.8571428571428571,3,11
+InSDN|resnorm_split|V1|paper|flow|3|ce|none|0|0,GCT baseline | IP+Proto+Port key,raw,InSDN,resnorm_split,V1,paper,flow,3,ce,none,0,0,std,Web-Attack,0.38202247191011235,39,123
+InSDN|resnorm_split|V1|paper|flow|3|ce|none|0|0,GCT baseline | IP+Proto+Port key,cal,InSDN,resnorm_split,V1,paper,flow,3,ce,none,0,0,std,BFA,0.7882599580712787,281,899
+InSDN|resnorm_split|V1|paper|flow|3|ce|none|0|0,GCT baseline | IP+Proto+Port key,cal,InSDN,resnorm_split,V1,paper,flow,3,ce,none,0,0,std,BOTNET,0.7636363636363637,33,105
+InSDN|resnorm_split|V1|paper|flow|3|ce|none|0|0,GCT baseline | IP+Proto+Port key,cal,InSDN,resnorm_split,V1,paper,flow,3,ce,none,0,0,std,DDoS,0.9999180630095457,24408,78043
+InSDN|resnorm_split|V1|paper|flow|3|ce|none|0|0,GCT baseline | IP+Proto+Port key,cal,InSDN,resnorm_split,V1,paper,flow,3,ce,none,0,0,std,DoS,0.937717187917669,10732,34314
+InSDN|resnorm_split|V1|paper|flow|3|ce|none|0|0,GCT baseline | IP+Proto+Port key,cal,InSDN,resnorm_split,V1,paper,flow,3,ce,none,0,0,std,Normal,0.9860671541343811,13696,43791
+InSDN|resnorm_split|V1|paper|flow|3|ce|none|0|0,GCT baseline | IP+Proto+Port key,cal,InSDN,resnorm_split,V1,paper,flow,3,ce,none,0,0,std,Probe,0.9671651155495138,19642,62802
+InSDN|resnorm_split|V1|paper|flow|3|ce|none|0|0,GCT baseline | IP+Proto+Port key,cal,InSDN,resnorm_split,V1,paper,flow,3,ce,none,0,0,std,U2R,0.6666666666666666,3,11
+InSDN|resnorm_split|V1|paper|flow|3|ce|none|0|0,GCT baseline | IP+Proto+Port key,cal,InSDN,resnorm_split,V1,paper,flow,3,ce,none,0,0,std,Web-Attack,0.48000000000000004,39,123
+InSDN|resnorm_split|V2|paper|flow|3|ce|none|0|0,GCT+ResNorm | IP+Proto+Port key,raw,InSDN,resnorm_split,V2,paper,flow,3,ce,none,0,0,std,BFA,0.4127708095781072,281,899
+InSDN|resnorm_split|V2|paper|flow|3|ce|none|0|0,GCT+ResNorm | IP+Proto+Port key,raw,InSDN,resnorm_split,V2,paper,flow,3,ce,none,0,0,std,BOTNET,0.7407407407407407,33,105
+InSDN|resnorm_split|V2|paper|flow|3|ce|none|0|0,GCT+ResNorm | IP+Proto+Port key,raw,InSDN,resnorm_split,V2,paper,flow,3,ce,none,0,0,std,DDoS,0.992721324882437,24408,78043
+InSDN|resnorm_split|V2|paper|flow|3|ce|none|0|0,GCT+ResNorm | IP+Proto+Port key,raw,InSDN,resnorm_split,V2,paper,flow,3,ce,none,0,0,std,DoS,0.950541854345984,10732,34314
+InSDN|resnorm_split|V2|paper|flow|3|ce|none|0|0,GCT+ResNorm | IP+Proto+Port key,raw,InSDN,resnorm_split,V2,paper,flow,3,ce,none,0,0,std,Normal,0.9506832582639895,13696,43791
+InSDN|resnorm_split|V2|paper|flow|3|ce|none|0|0,GCT+ResNorm | IP+Proto+Port key,raw,InSDN,resnorm_split,V2,paper,flow,3,ce,none,0,0,std,Probe,0.9878642019560653,19642,62802
+InSDN|resnorm_split|V2|paper|flow|3|ce|none|0|0,GCT+ResNorm | IP+Proto+Port key,raw,InSDN,resnorm_split,V2,paper,flow,3,ce,none,0,0,std,U2R,0.4,3,11
+InSDN|resnorm_split|V2|paper|flow|3|ce|none|0|0,GCT+ResNorm | IP+Proto+Port key,raw,InSDN,resnorm_split,V2,paper,flow,3,ce,none,0,0,std,Web-Attack,0.4755244755244756,39,123
+InSDN|resnorm_split|V2|paper|flow|3|ce|none|0|0,GCT+ResNorm | IP+Proto+Port key,cal,InSDN,resnorm_split,V2,paper,flow,3,ce,none,0,0,std,BFA,0.5276967930029155,281,899
+InSDN|resnorm_split|V2|paper|flow|3|ce|none|0|0,GCT+ResNorm | IP+Proto+Port key,cal,InSDN,resnorm_split,V2,paper,flow,3,ce,none,0,0,std,BOTNET,0.7636363636363637,33,105
+InSDN|resnorm_split|V2|paper|flow|3|ce|none|0|0,GCT+ResNorm | IP+Proto+Port key,cal,InSDN,resnorm_split,V2,paper,flow,3,ce,none,0,0,std,DDoS,0.99090983205609,24408,78043
+InSDN|resnorm_split|V2|paper|flow|3|ce|none|0|0,GCT+ResNorm | IP+Proto+Port key,cal,InSDN,resnorm_split,V2,paper,flow,3,ce,none,0,0,std,DoS,0.9728138368830214,10732,34314
+InSDN|resnorm_split|V2|paper|flow|3|ce|none|0|0,GCT+ResNorm | IP+Proto+Port key,cal,InSDN,resnorm_split,V2,paper,flow,3,ce,none,0,0,std,Normal,0.9629406447725218,13696,43791
+InSDN|resnorm_split|V2|paper|flow|3|ce|none|0|0,GCT+ResNorm | IP+Proto+Port key,cal,InSDN,resnorm_split,V2,paper,flow,3,ce,none,0,0,std,Probe,0.9922893522041293,19642,62802
+InSDN|resnorm_split|V2|paper|flow|3|ce|none|0|0,GCT+ResNorm | IP+Proto+Port key,cal,InSDN,resnorm_split,V2,paper,flow,3,ce,none,0,0,std,U2R,0.0,3,11
+InSDN|resnorm_split|V2|paper|flow|3|ce|none|0|0,GCT+ResNorm | IP+Proto+Port key,cal,InSDN,resnorm_split,V2,paper,flow,3,ce,none,0,0,std,Web-Attack,0.4755244755244756,39,123
+InSDN|resnorm_split|V2r|ip|flow|3|ce|none|0|0,GCT+Residual | IP key,raw,InSDN,resnorm_split,V2r,ip,flow,3,ce,none,0,0,std,BFA,0.8743362831858407,281,899
+InSDN|resnorm_split|V2r|ip|flow|3|ce|none|0|0,GCT+Residual | IP key,raw,InSDN,resnorm_split,V2r,ip,flow,3,ce,none,0,0,std,BOTNET,0.9850746268656716,33,105
+InSDN|resnorm_split|V2r|ip|flow|3|ce|none|0|0,GCT+Residual | IP key,raw,InSDN,resnorm_split,V2r,ip,flow,3,ce,none,0,0,std,DDoS,0.9999590281476626,24408,78043
+InSDN|resnorm_split|V2r|ip|flow|3|ce|none|0|0,GCT+Residual | IP key,raw,InSDN,resnorm_split,V2r,ip,flow,3,ce,none,0,0,std,DoS,0.9994410805775502,10732,34314
+InSDN|resnorm_split|V2r|ip|flow|3|ce|none|0|0,GCT+Residual | IP key,raw,InSDN,resnorm_split,V2r,ip,flow,3,ce,none,0,0,std,Normal,0.9999634943233673,13696,43791
+InSDN|resnorm_split|V2r|ip|flow|3|ce|none|0|0,GCT+Residual | IP key,raw,InSDN,resnorm_split,V2r,ip,flow,3,ce,none,0,0,std,Probe,0.99862602412091,19642,62802
+InSDN|resnorm_split|V2r|ip|flow|3|ce|none|0|0,GCT+Residual | IP key,raw,InSDN,resnorm_split,V2r,ip,flow,3,ce,none,0,0,std,U2R,1.0,3,11
+InSDN|resnorm_split|V2r|ip|flow|3|ce|none|0|0,GCT+Residual | IP key,raw,InSDN,resnorm_split,V2r,ip,flow,3,ce,none,0,0,std,Web-Attack,0.3529411764705882,39,123
+InSDN|resnorm_split|V2r|ip|flow|3|ce|none|0|0,GCT+Residual | IP key,cal,InSDN,resnorm_split,V2r,ip,flow,3,ce,none,0,0,std,BFA,0.891696750902527,281,899
+InSDN|resnorm_split|V2r|ip|flow|3|ce|none|0|0,GCT+Residual | IP key,cal,InSDN,resnorm_split,V2r,ip,flow,3,ce,none,0,0,std,BOTNET,0.9850746268656716,33,105
+InSDN|resnorm_split|V2r|ip|flow|3|ce|none|0|0,GCT+Residual | IP key,cal,InSDN,resnorm_split,V2r,ip,flow,3,ce,none,0,0,std,DDoS,0.9999590281476626,24408,78043
+InSDN|resnorm_split|V2r|ip|flow|3|ce|none|0|0,GCT+Residual | IP key,cal,InSDN,resnorm_split,V2r,ip,flow,3,ce,none,0,0,std,DoS,0.9994410805775502,10732,34314
+InSDN|resnorm_split|V2r|ip|flow|3|ce|none|0|0,GCT+Residual | IP key,cal,InSDN,resnorm_split,V2r,ip,flow,3,ce,none,0,0,std,Normal,0.9999634943233673,13696,43791
+InSDN|resnorm_split|V2r|ip|flow|3|ce|none|0|0,GCT+Residual | IP key,cal,InSDN,resnorm_split,V2r,ip,flow,3,ce,none,0,0,std,Probe,0.9985244733896408,19642,62802
+InSDN|resnorm_split|V2r|ip|flow|3|ce|none|0|0,GCT+Residual | IP key,cal,InSDN,resnorm_split,V2r,ip,flow,3,ce,none,0,0,std,U2R,0.8,3,11
+InSDN|resnorm_split|V2r|ip|flow|3|ce|none|0|0,GCT+Residual | IP key,cal,InSDN,resnorm_split,V2r,ip,flow,3,ce,none,0,0,std,Web-Attack,0.5263157894736842,39,123
+InSDN|resnorm_split|V2n|ip|flow|3|ce|none|0|0,GCT+LayerNorm | IP key,raw,InSDN,resnorm_split,V2n,ip,flow,3,ce,none,0,0,std,BFA,0.8442028985507246,281,899
+InSDN|resnorm_split|V2n|ip|flow|3|ce|none|0|0,GCT+LayerNorm | IP key,raw,InSDN,resnorm_split,V2n,ip,flow,3,ce,none,0,0,std,BOTNET,1.0,33,105
+InSDN|resnorm_split|V2n|ip|flow|3|ce|none|0|0,GCT+LayerNorm | IP key,raw,InSDN,resnorm_split,V2n,ip,flow,3,ce,none,0,0,std,DDoS,0.9995491248924048,24408,78043
+InSDN|resnorm_split|V2n|ip|flow|3|ce|none|0|0,GCT+LayerNorm | IP key,raw,InSDN,resnorm_split,V2n,ip,flow,3,ce,none,0,0,std,DoS,0.9992083081078564,10732,34314
+InSDN|resnorm_split|V2n|ip|flow|3|ce|none|0|0,GCT+LayerNorm | IP key,raw,InSDN,resnorm_split,V2n,ip,flow,3,ce,none,0,0,std,Normal,0.9998904749735315,13696,43791
+InSDN|resnorm_split|V2n|ip|flow|3|ce|none|0|0,GCT+LayerNorm | IP key,raw,InSDN,resnorm_split,V2n,ip,flow,3,ce,none,0,0,std,Probe,0.997813262815297,19642,62802
+InSDN|resnorm_split|V2n|ip|flow|3|ce|none|0|0,GCT+LayerNorm | IP key,raw,InSDN,resnorm_split,V2n,ip,flow,3,ce,none,0,0,std,U2R,0.0,3,11
+InSDN|resnorm_split|V2n|ip|flow|3|ce|none|0|0,GCT+LayerNorm | IP key,raw,InSDN,resnorm_split,V2n,ip,flow,3,ce,none,0,0,std,Web-Attack,0.2295081967213115,39,123
+InSDN|resnorm_split|V2n|ip|flow|3|ce|none|0|0,GCT+LayerNorm | IP key,cal,InSDN,resnorm_split,V2n,ip,flow,3,ce,none,0,0,std,BFA,0.7724425887265135,281,899
+InSDN|resnorm_split|V2n|ip|flow|3|ce|none|0|0,GCT+LayerNorm | IP key,cal,InSDN,resnorm_split,V2n,ip,flow,3,ce,none,0,0,std,BOTNET,1.0,33,105
+InSDN|resnorm_split|V2n|ip|flow|3|ce|none|0|0,GCT+LayerNorm | IP key,cal,InSDN,resnorm_split,V2n,ip,flow,3,ce,none,0,0,std,DDoS,0.9999795144934959,24408,78043
+InSDN|resnorm_split|V2n|ip|flow|3|ce|none|0|0,GCT+LayerNorm | IP key,cal,InSDN,resnorm_split,V2n,ip,flow,3,ce,none,0,0,std,DoS,0.9992550516807897,10732,34314
+InSDN|resnorm_split|V2n|ip|flow|3|ce|none|0|0,GCT+LayerNorm | IP key,cal,InSDN,resnorm_split,V2n,ip,flow,3,ce,none,0,0,std,Normal,0.9999269859813084,13696,43791
+InSDN|resnorm_split|V2n|ip|flow|3|ce|none|0|0,GCT+LayerNorm | IP key,cal,InSDN,resnorm_split,V2n,ip,flow,3,ce,none,0,0,std,Probe,0.9982437832472193,19642,62802
+InSDN|resnorm_split|V2n|ip|flow|3|ce|none|0|0,GCT+LayerNorm | IP key,cal,InSDN,resnorm_split,V2n,ip,flow,3,ce,none,0,0,std,U2R,0.18181818181818182,3,11
+InSDN|resnorm_split|V2n|ip|flow|3|ce|none|0|0,GCT+LayerNorm | IP key,cal,InSDN,resnorm_split,V2n,ip,flow,3,ce,none,0,0,std,Web-Attack,0.4202898550724638,39,123
+InSDN|resnorm_split|V1|ip|flow|3|ce|none|0|0,GCT baseline | IP key,raw,InSDN,resnorm_split,V1,ip,flow,3,ce,none,0,0,std,BFA,0.7925925925925925,281,899
+InSDN|resnorm_split|V1|ip|flow|3|ce|none|0|0,GCT baseline | IP key,raw,InSDN,resnorm_split,V1,ip,flow,3,ce,none,0,0,std,BOTNET,1.0,33,105
+InSDN|resnorm_split|V1|ip|flow|3|ce|none|0|0,GCT baseline | IP key,raw,InSDN,resnorm_split,V1,ip,flow,3,ce,none,0,0,std,DDoS,0.9999385409624485,24408,78043
+InSDN|resnorm_split|V1|ip|flow|3|ce|none|0|0,GCT baseline | IP key,raw,InSDN,resnorm_split,V1,ip,flow,3,ce,none,0,0,std,DoS,0.999022300851995,10732,34314
+InSDN|resnorm_split|V1|ip|flow|3|ce|none|0|0,GCT baseline | IP key,raw,InSDN,resnorm_split,V1,ip,flow,3,ce,none,0,0,std,Normal,0.999926991311966,13696,43791
+InSDN|resnorm_split|V1|ip|flow|3|ce|none|0|0,GCT baseline | IP key,raw,InSDN,resnorm_split,V1,ip,flow,3,ce,none,0,0,std,Probe,0.997759445972095,19642,62802
+InSDN|resnorm_split|V1|ip|flow|3|ce|none|0|0,GCT baseline | IP key,raw,InSDN,resnorm_split,V1,ip,flow,3,ce,none,0,0,std,U2R,0.0,3,11
+InSDN|resnorm_split|V1|ip|flow|3|ce|none|0|0,GCT baseline | IP key,raw,InSDN,resnorm_split,V1,ip,flow,3,ce,none,0,0,std,Web-Attack,0.4329896907216495,39,123
+InSDN|resnorm_split|V1|ip|flow|3|ce|none|0|0,GCT baseline | IP key,cal,InSDN,resnorm_split,V1,ip,flow,3,ce,none,0,0,std,BFA,0.7346938775510204,281,899
+InSDN|resnorm_split|V1|ip|flow|3|ce|none|0|0,GCT baseline | IP key,cal,InSDN,resnorm_split,V1,ip,flow,3,ce,none,0,0,std,BOTNET,1.0,33,105
+InSDN|resnorm_split|V1|ip|flow|3|ce|none|0|0,GCT baseline | IP key,cal,InSDN,resnorm_split,V1,ip,flow,3,ce,none,0,0,std,DDoS,0.9999385409624485,24408,78043
+InSDN|resnorm_split|V1|ip|flow|3|ce|none|0|0,GCT baseline | IP key,cal,InSDN,resnorm_split,V1,ip,flow,3,ce,none,0,0,std,DoS,0.9993014483304614,10732,34314
+InSDN|resnorm_split|V1|ip|flow|3|ce|none|0|0,GCT baseline | IP key,cal,InSDN,resnorm_split,V1,ip,flow,3,ce,none,0,0,std,Normal,0.999926991311966,13696,43791
+InSDN|resnorm_split|V1|ip|flow|3|ce|none|0|0,GCT baseline | IP key,cal,InSDN,resnorm_split,V1,ip,flow,3,ce,none,0,0,std,Probe,0.9979125299119189,19642,62802
+InSDN|resnorm_split|V1|ip|flow|3|ce|none|0|0,GCT baseline | IP key,cal,InSDN,resnorm_split,V1,ip,flow,3,ce,none,0,0,std,U2R,0.0,3,11
+InSDN|resnorm_split|V1|ip|flow|3|ce|none|0|0,GCT baseline | IP key,cal,InSDN,resnorm_split,V1,ip,flow,3,ce,none,0,0,std,Web-Attack,0.4761904761904762,39,123
+InSDN|resnorm_split|V2|ip|flow|3|ce|none|0|0,GCT+ResNorm | IP key,raw,InSDN,resnorm_split,V2,ip,flow,3,ce,none,0,0,std,BFA,0.8945454545454545,281,899
+InSDN|resnorm_split|V2|ip|flow|3|ce|none|0|0,GCT+ResNorm | IP key,raw,InSDN,resnorm_split,V2,ip,flow,3,ce,none,0,0,std,BOTNET,1.0,33,105
+InSDN|resnorm_split|V2|ip|flow|3|ce|none|0|0,GCT+ResNorm | IP key,raw,InSDN,resnorm_split,V2,ip,flow,3,ce,none,0,0,std,DDoS,0.9998770743700062,24408,78043
+InSDN|resnorm_split|V2|ip|flow|3|ce|none|0|0,GCT+ResNorm | IP key,raw,InSDN,resnorm_split,V2,ip,flow,3,ce,none,0,0,std,DoS,0.9992549129179472,10732,34314
+InSDN|resnorm_split|V2|ip|flow|3|ce|none|0|0,GCT+ResNorm | IP key,raw,InSDN,resnorm_split,V2,ip,flow,3,ce,none,0,0,std,Normal,0.9999634943233673,13696,43791
+InSDN|resnorm_split|V2|ip|flow|3|ce|none|0|0,GCT+ResNorm | IP key,raw,InSDN,resnorm_split,V2,ip,flow,3,ce,none,0,0,std,Probe,0.9984736708216738,19642,62802
+InSDN|resnorm_split|V2|ip|flow|3|ce|none|0|0,GCT+ResNorm | IP key,raw,InSDN,resnorm_split,V2,ip,flow,3,ce,none,0,0,std,U2R,0.8,3,11
+InSDN|resnorm_split|V2|ip|flow|3|ce|none|0|0,GCT+ResNorm | IP key,raw,InSDN,resnorm_split,V2,ip,flow,3,ce,none,0,0,std,Web-Attack,0.6333333333333333,39,123
+InSDN|resnorm_split|V2|ip|flow|3|ce|none|0|0,GCT+ResNorm | IP key,cal,InSDN,resnorm_split,V2,ip,flow,3,ce,none,0,0,std,BFA,0.891743119266055,281,899
+InSDN|resnorm_split|V2|ip|flow|3|ce|none|0|0,GCT+ResNorm | IP key,cal,InSDN,resnorm_split,V2,ip,flow,3,ce,none,0,0,std,BOTNET,1.0,33,105
+InSDN|resnorm_split|V2|ip|flow|3|ce|none|0|0,GCT+ResNorm | IP key,cal,InSDN,resnorm_split,V2,ip,flow,3,ce,none,0,0,std,DDoS,0.9998770743700062,24408,78043
+InSDN|resnorm_split|V2|ip|flow|3|ce|none|0|0,GCT+ResNorm | IP key,cal,InSDN,resnorm_split,V2,ip,flow,3,ce,none,0,0,std,DoS,0.9994875378523178,10732,34314
+InSDN|resnorm_split|V2|ip|flow|3|ce|none|0|0,GCT+ResNorm | IP key,cal,InSDN,resnorm_split,V2,ip,flow,3,ce,none,0,0,std,Normal,0.9999634943233673,13696,43791
+InSDN|resnorm_split|V2|ip|flow|3|ce|none|0|0,GCT+ResNorm | IP key,cal,InSDN,resnorm_split,V2,ip,flow,3,ce,none,0,0,std,Probe,0.9984993005214294,19642,62802
+InSDN|resnorm_split|V2|ip|flow|3|ce|none|0|0,GCT+ResNorm | IP key,cal,InSDN,resnorm_split,V2,ip,flow,3,ce,none,0,0,std,U2R,0.8571428571428571,3,11
+InSDN|resnorm_split|V2|ip|flow|3|ce|none|0|0,GCT+ResNorm | IP key,cal,InSDN,resnorm_split,V2,ip,flow,3,ce,none,0,0,std,Web-Attack,0.6865671641791046,39,123
+InSDN|resnorm_split|V2r|paper|flow|4|ce|none|0|0,GCT+Residual | IP+Proto+Port key,raw,InSDN,resnorm_split,V2r,paper,flow,4,ce,none,0,0,std,BFA,0.8169934640522876,281,899
+InSDN|resnorm_split|V2r|paper|flow|4|ce|none|0|0,GCT+Residual | IP+Proto+Port key,raw,InSDN,resnorm_split,V2r,paper,flow,4,ce,none,0,0,std,BOTNET,0.653061224489796,33,105
+InSDN|resnorm_split|V2r|paper|flow|4|ce|none|0|0,GCT+Residual | IP+Proto+Port key,raw,InSDN,resnorm_split,V2r,paper,flow,4,ce,none,0,0,std,DDoS,0.997659329829172,24408,78043
+InSDN|resnorm_split|V2r|paper|flow|4|ce|none|0|0,GCT+Residual | IP+Proto+Port key,raw,InSDN,resnorm_split,V2r,paper,flow,4,ce,none,0,0,std,DoS,0.9218735871236098,10732,34314
+InSDN|resnorm_split|V2r|paper|flow|4|ce|none|0|0,GCT+Residual | IP+Proto+Port key,raw,InSDN,resnorm_split,V2r,paper,flow,4,ce,none,0,0,std,Normal,0.9922275993547441,13696,43791
+InSDN|resnorm_split|V2r|paper|flow|4|ce|none|0|0,GCT+Residual | IP+Proto+Port key,raw,InSDN,resnorm_split,V2r,paper,flow,4,ce,none,0,0,std,Probe,0.9546624125154384,19642,62802
+InSDN|resnorm_split|V2r|paper|flow|4|ce|none|0|0,GCT+Residual | IP+Proto+Port key,raw,InSDN,resnorm_split,V2r,paper,flow,4,ce,none,0,0,std,U2R,0.8,3,11
+InSDN|resnorm_split|V2r|paper|flow|4|ce|none|0|0,GCT+Residual | IP+Proto+Port key,raw,InSDN,resnorm_split,V2r,paper,flow,4,ce,none,0,0,std,Web-Attack,0.05,39,123
+InSDN|resnorm_split|V2r|paper|flow|4|ce|none|0|0,GCT+Residual | IP+Proto+Port key,cal,InSDN,resnorm_split,V2r,paper,flow,4,ce,none,0,0,std,BFA,0.823076923076923,281,899
+InSDN|resnorm_split|V2r|paper|flow|4|ce|none|0|0,GCT+Residual | IP+Proto+Port key,cal,InSDN,resnorm_split,V2r,paper,flow,4,ce,none,0,0,std,BOTNET,0.653061224489796,33,105
+InSDN|resnorm_split|V2r|paper|flow|4|ce|none|0|0,GCT+Residual | IP+Proto+Port key,cal,InSDN,resnorm_split,V2r,paper,flow,4,ce,none,0,0,std,DDoS,0.997659329829172,24408,78043
+InSDN|resnorm_split|V2r|paper|flow|4|ce|none|0|0,GCT+Residual | IP+Proto+Port key,cal,InSDN,resnorm_split,V2r,paper,flow,4,ce,none,0,0,std,DoS,0.9246249542627148,10732,34314
+InSDN|resnorm_split|V2r|paper|flow|4|ce|none|0|0,GCT+Residual | IP+Proto+Port key,cal,InSDN,resnorm_split,V2r,paper,flow,4,ce,none,0,0,std,Normal,0.9918200408997954,13696,43791
+InSDN|resnorm_split|V2r|paper|flow|4|ce|none|0|0,GCT+Residual | IP+Proto+Port key,cal,InSDN,resnorm_split,V2r,paper,flow,4,ce,none,0,0,std,Probe,0.9558891336646345,19642,62802
+InSDN|resnorm_split|V2r|paper|flow|4|ce|none|0|0,GCT+Residual | IP+Proto+Port key,cal,InSDN,resnorm_split,V2r,paper,flow,4,ce,none,0,0,std,U2R,0.8,3,11
+InSDN|resnorm_split|V2r|paper|flow|4|ce|none|0|0,GCT+Residual | IP+Proto+Port key,cal,InSDN,resnorm_split,V2r,paper,flow,4,ce,none,0,0,std,Web-Attack,0.46153846153846156,39,123
+InSDN|resnorm_split|V2n|paper|flow|4|ce|none|0|0,GCT+LayerNorm | IP+Proto+Port key,raw,InSDN,resnorm_split,V2n,paper,flow,4,ce,none,0,0,std,BFA,0.8266199649737304,281,899
+InSDN|resnorm_split|V2n|paper|flow|4|ce|none|0|0,GCT+LayerNorm | IP+Proto+Port key,raw,InSDN,resnorm_split,V2n,paper,flow,4,ce,none,0,0,std,BOTNET,0.5531914893617021,33,105
+InSDN|resnorm_split|V2n|paper|flow|4|ce|none|0|0,GCT+LayerNorm | IP+Proto+Port key,raw,InSDN,resnorm_split,V2n,paper,flow,4,ce,none,0,0,std,DDoS,0.9935642047195833,24408,78043
+InSDN|resnorm_split|V2n|paper|flow|4|ce|none|0|0,GCT+LayerNorm | IP+Proto+Port key,raw,InSDN,resnorm_split,V2n,paper,flow,4,ce,none,0,0,std,DoS,0.9415293737597489,10732,34314
+InSDN|resnorm_split|V2n|paper|flow|4|ce|none|0|0,GCT+LayerNorm | IP+Proto+Port key,raw,InSDN,resnorm_split,V2n,paper,flow,4,ce,none,0,0,std,Normal,0.9906019812039625,13696,43791
+InSDN|resnorm_split|V2n|paper|flow|4|ce|none|0|0,GCT+LayerNorm | IP+Proto+Port key,raw,InSDN,resnorm_split,V2n,paper,flow,4,ce,none,0,0,std,Probe,0.9588271668556118,19642,62802
+InSDN|resnorm_split|V2n|paper|flow|4|ce|none|0|0,GCT+LayerNorm | IP+Proto+Port key,raw,InSDN,resnorm_split,V2n,paper,flow,4,ce,none,0,0,std,U2R,0.6666666666666666,3,11
+InSDN|resnorm_split|V2n|paper|flow|4|ce|none|0|0,GCT+LayerNorm | IP+Proto+Port key,raw,InSDN,resnorm_split,V2n,paper,flow,4,ce,none,0,0,std,Web-Attack,0.2033898305084746,39,123
+InSDN|resnorm_split|V2n|paper|flow|4|ce|none|0|0,GCT+LayerNorm | IP+Proto+Port key,cal,InSDN,resnorm_split,V2n,paper,flow,4,ce,none,0,0,std,BFA,0.7983193277310925,281,899
+InSDN|resnorm_split|V2n|paper|flow|4|ce|none|0|0,GCT+LayerNorm | IP+Proto+Port key,cal,InSDN,resnorm_split,V2n,paper,flow,4,ce,none,0,0,std,BOTNET,0.47457627118644075,33,105
+InSDN|resnorm_split|V2n|paper|flow|4|ce|none|0|0,GCT+LayerNorm | IP+Proto+Port key,cal,InSDN,resnorm_split,V2n,paper,flow,4,ce,none,0,0,std,DDoS,0.996105120741257,24408,78043
+InSDN|resnorm_split|V2n|paper|flow|4|ce|none|0|0,GCT+LayerNorm | IP+Proto+Port key,cal,InSDN,resnorm_split,V2n,paper,flow,4,ce,none,0,0,std,DoS,0.9454933432295773,10732,34314
+InSDN|resnorm_split|V2n|paper|flow|4|ce|none|0|0,GCT+LayerNorm | IP+Proto+Port key,cal,InSDN,resnorm_split,V2n,paper,flow,4,ce,none,0,0,std,Normal,0.9908583037074656,13696,43791
+InSDN|resnorm_split|V2n|paper|flow|4|ce|none|0|0,GCT+LayerNorm | IP+Proto+Port key,cal,InSDN,resnorm_split,V2n,paper,flow,4,ce,none,0,0,std,Probe,0.9632813899337275,19642,62802
+InSDN|resnorm_split|V2n|paper|flow|4|ce|none|0|0,GCT+LayerNorm | IP+Proto+Port key,cal,InSDN,resnorm_split,V2n,paper,flow,4,ce,none,0,0,std,U2R,0.8,3,11
+InSDN|resnorm_split|V2n|paper|flow|4|ce|none|0|0,GCT+LayerNorm | IP+Proto+Port key,cal,InSDN,resnorm_split,V2n,paper,flow,4,ce,none,0,0,std,Web-Attack,0.5352112676056339,39,123
+InSDN|resnorm_split|V1|paper|flow|4|ce|none|0|0,GCT baseline | IP+Proto+Port key,raw,InSDN,resnorm_split,V1,paper,flow,4,ce,none,0,0,std,BFA,0.8576329331046312,281,899
+InSDN|resnorm_split|V1|paper|flow|4|ce|none|0|0,GCT baseline | IP+Proto+Port key,raw,InSDN,resnorm_split,V1,paper,flow,4,ce,none,0,0,std,BOTNET,0.625,33,105
+InSDN|resnorm_split|V1|paper|flow|4|ce|none|0|0,GCT baseline | IP+Proto+Port key,raw,InSDN,resnorm_split,V1,paper,flow,4,ce,none,0,0,std,DDoS,0.9984863980364083,24408,78043
+InSDN|resnorm_split|V1|paper|flow|4|ce|none|0|0,GCT baseline | IP+Proto+Port key,raw,InSDN,resnorm_split,V1,paper,flow,4,ce,none,0,0,std,DoS,0.9243903589453327,10732,34314
+InSDN|resnorm_split|V1|paper|flow|4|ce|none|0|0,GCT baseline | IP+Proto+Port key,raw,InSDN,resnorm_split,V1,paper,flow,4,ce,none,0,0,std,Normal,0.9392993409642734,13696,43791
+InSDN|resnorm_split|V1|paper|flow|4|ce|none|0|0,GCT baseline | IP+Proto+Port key,raw,InSDN,resnorm_split,V1,paper,flow,4,ce,none,0,0,std,Probe,0.9258571847220866,19642,62802
+InSDN|resnorm_split|V1|paper|flow|4|ce|none|0|0,GCT baseline | IP+Proto+Port key,raw,InSDN,resnorm_split,V1,paper,flow,4,ce,none,0,0,std,U2R,0.4444444444444444,3,11
+InSDN|resnorm_split|V1|paper|flow|4|ce|none|0|0,GCT baseline | IP+Proto+Port key,raw,InSDN,resnorm_split,V1,paper,flow,4,ce,none,0,0,std,Web-Attack,0.14285714285714288,39,123
+InSDN|resnorm_split|V1|paper|flow|4|ce|none|0|0,GCT baseline | IP+Proto+Port key,cal,InSDN,resnorm_split,V1,paper,flow,4,ce,none,0,0,std,BFA,0.7743119266055046,281,899
+InSDN|resnorm_split|V1|paper|flow|4|ce|none|0|0,GCT baseline | IP+Proto+Port key,cal,InSDN,resnorm_split,V1,paper,flow,4,ce,none,0,0,std,BOTNET,0.653061224489796,33,105
+InSDN|resnorm_split|V1|paper|flow|4|ce|none|0|0,GCT baseline | IP+Proto+Port key,cal,InSDN,resnorm_split,V1,paper,flow,4,ce,none,0,0,std,DDoS,0.9994676712665329,24408,78043
+InSDN|resnorm_split|V1|paper|flow|4|ce|none|0|0,GCT baseline | IP+Proto+Port key,cal,InSDN,resnorm_split,V1,paper,flow,4,ce,none,0,0,std,DoS,0.9508451525160287,10732,34314
+InSDN|resnorm_split|V1|paper|flow|4|ce|none|0|0,GCT baseline | IP+Proto+Port key,cal,InSDN,resnorm_split,V1,paper,flow,4,ce,none,0,0,std,Normal,0.947216654358758,13696,43791
+InSDN|resnorm_split|V1|paper|flow|4|ce|none|0|0,GCT baseline | IP+Proto+Port key,cal,InSDN,resnorm_split,V1,paper,flow,4,ce,none,0,0,std,Probe,0.9554742845451522,19642,62802
+InSDN|resnorm_split|V1|paper|flow|4|ce|none|0|0,GCT baseline | IP+Proto+Port key,cal,InSDN,resnorm_split,V1,paper,flow,4,ce,none,0,0,std,U2R,0.4,3,11
+InSDN|resnorm_split|V1|paper|flow|4|ce|none|0|0,GCT baseline | IP+Proto+Port key,cal,InSDN,resnorm_split,V1,paper,flow,4,ce,none,0,0,std,Web-Attack,0.31683168316831684,39,123
+InSDN|resnorm_split|V2|paper|flow|4|ce|none|0|0,GCT+ResNorm | IP+Proto+Port key,raw,InSDN,resnorm_split,V2,paper,flow,4,ce,none,0,0,std,BFA,0.8556701030927835,281,899
+InSDN|resnorm_split|V2|paper|flow|4|ce|none|0|0,GCT+ResNorm | IP+Proto+Port key,raw,InSDN,resnorm_split,V2,paper,flow,4,ce,none,0,0,std,BOTNET,0.5666666666666667,33,105
+InSDN|resnorm_split|V2|paper|flow|4|ce|none|0|0,GCT+ResNorm | IP+Proto+Port key,raw,InSDN,resnorm_split,V2,paper,flow,4,ce,none,0,0,std,DDoS,0.996942774483452,24408,78043
+InSDN|resnorm_split|V2|paper|flow|4|ce|none|0|0,GCT+ResNorm | IP+Proto+Port key,raw,InSDN,resnorm_split,V2,paper,flow,4,ce,none,0,0,std,DoS,0.9007070396557023,10732,34314
+InSDN|resnorm_split|V2|paper|flow|4|ce|none|0|0,GCT+ResNorm | IP+Proto+Port key,raw,InSDN,resnorm_split,V2,paper,flow,4,ce,none,0,0,std,Normal,0.9681015327834896,13696,43791
+InSDN|resnorm_split|V2|paper|flow|4|ce|none|0|0,GCT+ResNorm | IP+Proto+Port key,raw,InSDN,resnorm_split,V2,paper,flow,4,ce,none,0,0,std,Probe,0.9605611366614424,19642,62802
+InSDN|resnorm_split|V2|paper|flow|4|ce|none|0|0,GCT+ResNorm | IP+Proto+Port key,raw,InSDN,resnorm_split,V2,paper,flow,4,ce,none,0,0,std,U2R,0.0,3,11
+InSDN|resnorm_split|V2|paper|flow|4|ce|none|0|0,GCT+ResNorm | IP+Proto+Port key,raw,InSDN,resnorm_split,V2,paper,flow,4,ce,none,0,0,std,Web-Attack,0.09756097560975609,39,123
+InSDN|resnorm_split|V2|paper|flow|4|ce|none|0|0,GCT+ResNorm | IP+Proto+Port key,cal,InSDN,resnorm_split,V2,paper,flow,4,ce,none,0,0,std,BFA,0.8305400372439479,281,899
+InSDN|resnorm_split|V2|paper|flow|4|ce|none|0|0,GCT+ResNorm | IP+Proto+Port key,cal,InSDN,resnorm_split,V2,paper,flow,4,ce,none,0,0,std,BOTNET,0.6799999999999999,33,105
+InSDN|resnorm_split|V2|paper|flow|4|ce|none|0|0,GCT+ResNorm | IP+Proto+Port key,cal,InSDN,resnorm_split,V2,paper,flow,4,ce,none,0,0,std,DDoS,0.9975772010512483,24408,78043
+InSDN|resnorm_split|V2|paper|flow|4|ce|none|0|0,GCT+ResNorm | IP+Proto+Port key,cal,InSDN,resnorm_split,V2,paper,flow,4,ce,none,0,0,std,DoS,0.9399962845996656,10732,34314
+InSDN|resnorm_split|V2|paper|flow|4|ce|none|0|0,GCT+ResNorm | IP+Proto+Port key,cal,InSDN,resnorm_split,V2,paper,flow,4,ce,none,0,0,std,Normal,0.9729790503316719,13696,43791
+InSDN|resnorm_split|V2|paper|flow|4|ce|none|0|0,GCT+ResNorm | IP+Proto+Port key,cal,InSDN,resnorm_split,V2,paper,flow,4,ce,none,0,0,std,Probe,0.9710492163322351,19642,62802
+InSDN|resnorm_split|V2|paper|flow|4|ce|none|0|0,GCT+ResNorm | IP+Proto+Port key,cal,InSDN,resnorm_split,V2,paper,flow,4,ce,none,0,0,std,U2R,0.0,3,11
+InSDN|resnorm_split|V2|paper|flow|4|ce|none|0|0,GCT+ResNorm | IP+Proto+Port key,cal,InSDN,resnorm_split,V2,paper,flow,4,ce,none,0,0,std,Web-Attack,0.46153846153846156,39,123
+InSDN|resnorm_split|V2r|ip|flow|4|ce|none|0|0,GCT+Residual | IP key,raw,InSDN,resnorm_split,V2r,ip,flow,4,ce,none,0,0,std,BFA,0.8547579298831386,281,899
+InSDN|resnorm_split|V2r|ip|flow|4|ce|none|0|0,GCT+Residual | IP key,raw,InSDN,resnorm_split,V2r,ip,flow,4,ce,none,0,0,std,BOTNET,1.0,33,105
+InSDN|resnorm_split|V2r|ip|flow|4|ce|none|0|0,GCT+Residual | IP key,raw,InSDN,resnorm_split,V2r,ip,flow,4,ce,none,0,0,std,DDoS,0.9994876104199546,24408,78043
+InSDN|resnorm_split|V2r|ip|flow|4|ce|none|0|0,GCT+Residual | IP key,raw,InSDN,resnorm_split,V2r,ip,flow,4,ce,none,0,0,std,DoS,0.9981835964789717,10732,34314
+InSDN|resnorm_split|V2r|ip|flow|4|ce|none|0|0,GCT+Residual | IP key,raw,InSDN,resnorm_split,V2r,ip,flow,4,ce,none,0,0,std,Normal,1.0,13696,43791
+InSDN|resnorm_split|V2r|ip|flow|4|ce|none|0|0,GCT+Residual | IP key,raw,InSDN,resnorm_split,V2r,ip,flow,4,ce,none,0,0,std,Probe,0.9978375352990562,19642,62802
+InSDN|resnorm_split|V2r|ip|flow|4|ce|none|0|0,GCT+Residual | IP key,raw,InSDN,resnorm_split,V2r,ip,flow,4,ce,none,0,0,std,U2R,0.0,3,11
+InSDN|resnorm_split|V2r|ip|flow|4|ce|none|0|0,GCT+Residual | IP key,raw,InSDN,resnorm_split,V2r,ip,flow,4,ce,none,0,0,std,Web-Attack,0.0,39,123
+InSDN|resnorm_split|V2r|ip|flow|4|ce|none|0|0,GCT+Residual | IP key,cal,InSDN,resnorm_split,V2r,ip,flow,4,ce,none,0,0,std,BFA,0.7961904761904762,281,899
+InSDN|resnorm_split|V2r|ip|flow|4|ce|none|0|0,GCT+Residual | IP key,cal,InSDN,resnorm_split,V2r,ip,flow,4,ce,none,0,0,std,BOTNET,1.0,33,105
+InSDN|resnorm_split|V2r|ip|flow|4|ce|none|0|0,GCT+Residual | IP key,cal,InSDN,resnorm_split,V2r,ip,flow,4,ce,none,0,0,std,DDoS,0.9995289491469884,24408,78043
+InSDN|resnorm_split|V2r|ip|flow|4|ce|none|0|0,GCT+Residual | IP key,cal,InSDN,resnorm_split,V2r,ip,flow,4,ce,none,0,0,std,DoS,0.9991150030276212,10732,34314
+InSDN|resnorm_split|V2r|ip|flow|4|ce|none|0|0,GCT+Residual | IP key,cal,InSDN,resnorm_split,V2r,ip,flow,4,ce,none,0,0,std,Normal,1.0,13696,43791
+InSDN|resnorm_split|V2r|ip|flow|4|ce|none|0|0,GCT+Residual | IP key,cal,InSDN,resnorm_split,V2r,ip,flow,4,ce,none,0,0,std,Probe,0.9978356631782649,19642,62802
+InSDN|resnorm_split|V2r|ip|flow|4|ce|none|0|0,GCT+Residual | IP key,cal,InSDN,resnorm_split,V2r,ip,flow,4,ce,none,0,0,std,U2R,0.0,3,11
+InSDN|resnorm_split|V2r|ip|flow|4|ce|none|0|0,GCT+Residual | IP key,cal,InSDN,resnorm_split,V2r,ip,flow,4,ce,none,0,0,std,Web-Attack,0.4424778761061947,39,123
+InSDN|resnorm_split|V2n|ip|flow|4|ce|none|0|0,GCT+LayerNorm | IP key,raw,InSDN,resnorm_split,V2n,ip,flow,4,ce,none,0,0,std,BFA,0.8527918781725888,281,899
+InSDN|resnorm_split|V2n|ip|flow|4|ce|none|0|0,GCT+LayerNorm | IP key,raw,InSDN,resnorm_split,V2n,ip,flow,4,ce,none,0,0,std,BOTNET,1.0,33,105
+InSDN|resnorm_split|V2n|ip|flow|4|ce|none|0|0,GCT+LayerNorm | IP key,raw,InSDN,resnorm_split,V2n,ip,flow,4,ce,none,0,0,std,DDoS,0.9999795144934959,24408,78043
+InSDN|resnorm_split|V2n|ip|flow|4|ce|none|0|0,GCT+LayerNorm | IP key,raw,InSDN,resnorm_split,V2n,ip,flow,4,ce,none,0,0,std,DoS,0.999301383261143,10732,34314
+InSDN|resnorm_split|V2n|ip|flow|4|ce|none|0|0,GCT+LayerNorm | IP key,raw,InSDN,resnorm_split,V2n,ip,flow,4,ce,none,0,0,std,Normal,0.9999634943233673,13696,43791
+InSDN|resnorm_split|V2n|ip|flow|4|ce|none|0|0,GCT+LayerNorm | IP key,raw,InSDN,resnorm_split,V2n,ip,flow,4,ce,none,0,0,std,Probe,0.9984218296594206,19642,62802
+InSDN|resnorm_split|V2n|ip|flow|4|ce|none|0|0,GCT+LayerNorm | IP key,raw,InSDN,resnorm_split,V2n,ip,flow,4,ce,none,0,0,std,U2R,0.0,3,11
+InSDN|resnorm_split|V2n|ip|flow|4|ce|none|0|0,GCT+LayerNorm | IP key,raw,InSDN,resnorm_split,V2n,ip,flow,4,ce,none,0,0,std,Web-Attack,0.0,39,123
+InSDN|resnorm_split|V2n|ip|flow|4|ce|none|0|0,GCT+LayerNorm | IP key,cal,InSDN,resnorm_split,V2n,ip,flow,4,ce,none,0,0,std,BFA,0.7992277992277993,281,899
+InSDN|resnorm_split|V2n|ip|flow|4|ce|none|0|0,GCT+LayerNorm | IP key,cal,InSDN,resnorm_split,V2n,ip,flow,4,ce,none,0,0,std,BOTNET,0.9705882352941176,33,105
+InSDN|resnorm_split|V2n|ip|flow|4|ce|none|0|0,GCT+LayerNorm | IP key,cal,InSDN,resnorm_split,V2n,ip,flow,4,ce,none,0,0,std,DDoS,0.9999795144934959,24408,78043
+InSDN|resnorm_split|V2n|ip|flow|4|ce|none|0|0,GCT+LayerNorm | IP key,cal,InSDN,resnorm_split,V2n,ip,flow,4,ce,none,0,0,std,DoS,0.9993944757557407,10732,34314
+InSDN|resnorm_split|V2n|ip|flow|4|ce|none|0|0,GCT+LayerNorm | IP key,cal,InSDN,resnorm_split,V2n,ip,flow,4,ce,none,0,0,std,Normal,0.9999634943233673,13696,43791
+InSDN|resnorm_split|V2n|ip|flow|4|ce|none|0|0,GCT+LayerNorm | IP key,cal,InSDN,resnorm_split,V2n,ip,flow,4,ce,none,0,0,std,Probe,0.9984728161270617,19642,62802
+InSDN|resnorm_split|V2n|ip|flow|4|ce|none|0|0,GCT+LayerNorm | IP key,cal,InSDN,resnorm_split,V2n,ip,flow,4,ce,none,0,0,std,U2R,0.0,3,11
+InSDN|resnorm_split|V2n|ip|flow|4|ce|none|0|0,GCT+LayerNorm | IP key,cal,InSDN,resnorm_split,V2n,ip,flow,4,ce,none,0,0,std,Web-Attack,0.43859649122807015,39,123
+InSDN|resnorm_split|V1|ip|flow|4|ce|none|0|0,GCT baseline | IP key,raw,InSDN,resnorm_split,V1,ip,flow,4,ce,none,0,0,std,BFA,0.8297101449275364,281,899
+InSDN|resnorm_split|V1|ip|flow|4|ce|none|0|0,GCT baseline | IP key,raw,InSDN,resnorm_split,V1,ip,flow,4,ce,none,0,0,std,BOTNET,1.0,33,105
+InSDN|resnorm_split|V1|ip|flow|4|ce|none|0|0,GCT baseline | IP key,raw,InSDN,resnorm_split,V1,ip,flow,4,ce,none,0,0,std,DDoS,0.999651632205578,24408,78043
+InSDN|resnorm_split|V1|ip|flow|4|ce|none|0|0,GCT baseline | IP key,raw,InSDN,resnorm_split,V1,ip,flow,4,ce,none,0,0,std,DoS,0.9986037419715164,10732,34314
+InSDN|resnorm_split|V1|ip|flow|4|ce|none|0|0,GCT baseline | IP key,raw,InSDN,resnorm_split,V1,ip,flow,4,ce,none,0,0,std,Normal,0.9999269806498722,13696,43791
+InSDN|resnorm_split|V1|ip|flow|4|ce|none|0|0,GCT baseline | IP key,raw,InSDN,resnorm_split,V1,ip,flow,4,ce,none,0,0,std,Probe,0.9983202687569989,19642,62802
+InSDN|resnorm_split|V1|ip|flow|4|ce|none|0|0,GCT baseline | IP key,raw,InSDN,resnorm_split,V1,ip,flow,4,ce,none,0,0,std,U2R,0.0,3,11
+InSDN|resnorm_split|V1|ip|flow|4|ce|none|0|0,GCT baseline | IP key,raw,InSDN,resnorm_split,V1,ip,flow,4,ce,none,0,0,std,Web-Attack,0.4,39,123
+InSDN|resnorm_split|V1|ip|flow|4|ce|none|0|0,GCT baseline | IP key,cal,InSDN,resnorm_split,V1,ip,flow,4,ce,none,0,0,std,BFA,0.7773279352226721,281,899
+InSDN|resnorm_split|V1|ip|flow|4|ce|none|0|0,GCT baseline | IP key,cal,InSDN,resnorm_split,V1,ip,flow,4,ce,none,0,0,std,BOTNET,1.0,33,105
+InSDN|resnorm_split|V1|ip|flow|4|ce|none|0|0,GCT baseline | IP key,cal,InSDN,resnorm_split,V1,ip,flow,4,ce,none,0,0,std,DDoS,0.999856601454471,24408,78043
+InSDN|resnorm_split|V1|ip|flow|4|ce|none|0|0,GCT baseline | IP key,cal,InSDN,resnorm_split,V1,ip,flow,4,ce,none,0,0,std,DoS,0.9989756006705159,10732,34314
+InSDN|resnorm_split|V1|ip|flow|4|ce|none|0|0,GCT baseline | IP key,cal,InSDN,resnorm_split,V1,ip,flow,4,ce,none,0,0,std,Normal,0.9998904909655046,13696,43791
+InSDN|resnorm_split|V1|ip|flow|4|ce|none|0|0,GCT baseline | IP key,cal,InSDN,resnorm_split,V1,ip,flow,4,ce,none,0,0,std,Probe,0.9981158018027193,19642,62802
+InSDN|resnorm_split|V1|ip|flow|4|ce|none|0|0,GCT baseline | IP key,cal,InSDN,resnorm_split,V1,ip,flow,4,ce,none,0,0,std,U2R,0.0,3,11
+InSDN|resnorm_split|V1|ip|flow|4|ce|none|0|0,GCT baseline | IP key,cal,InSDN,resnorm_split,V1,ip,flow,4,ce,none,0,0,std,Web-Attack,0.5,39,123
+InSDN|resnorm_split|V2|ip|flow|4|ce|none|0|0,GCT+ResNorm | IP key,raw,InSDN,resnorm_split,V2,ip,flow,4,ce,none,0,0,std,BFA,0.8239436619718309,281,899
+InSDN|resnorm_split|V2|ip|flow|4|ce|none|0|0,GCT+ResNorm | IP key,raw,InSDN,resnorm_split,V2,ip,flow,4,ce,none,0,0,std,BOTNET,1.0,33,105
+InSDN|resnorm_split|V2|ip|flow|4|ce|none|0|0,GCT+ResNorm | IP key,raw,InSDN,resnorm_split,V2,ip,flow,4,ce,none,0,0,std,DDoS,0.9995901303385523,24408,78043
+InSDN|resnorm_split|V2|ip|flow|4|ce|none|0|0,GCT+ResNorm | IP key,raw,InSDN,resnorm_split,V2,ip,flow,4,ce,none,0,0,std,DoS,0.999441028507546,10732,34314
+InSDN|resnorm_split|V2|ip|flow|4|ce|none|0|0,GCT+ResNorm | IP key,raw,InSDN,resnorm_split,V2,ip,flow,4,ce,none,0,0,std,Normal,0.9999634943233673,13696,43791
+InSDN|resnorm_split|V2|ip|flow|4|ce|none|0|0,GCT+ResNorm | IP key,raw,InSDN,resnorm_split,V2,ip,flow,4,ce,none,0,0,std,Probe,0.997913592183604,19642,62802
+InSDN|resnorm_split|V2|ip|flow|4|ce|none|0|0,GCT+ResNorm | IP key,raw,InSDN,resnorm_split,V2,ip,flow,4,ce,none,0,0,std,U2R,0.0,3,11
+InSDN|resnorm_split|V2|ip|flow|4|ce|none|0|0,GCT+ResNorm | IP key,raw,InSDN,resnorm_split,V2,ip,flow,4,ce,none,0,0,std,Web-Attack,0.24999999999999994,39,123
+InSDN|resnorm_split|V2|ip|flow|4|ce|none|0|0,GCT+ResNorm | IP key,cal,InSDN,resnorm_split,V2,ip,flow,4,ce,none,0,0,std,BFA,0.7865612648221344,281,899
+InSDN|resnorm_split|V2|ip|flow|4|ce|none|0|0,GCT+ResNorm | IP key,cal,InSDN,resnorm_split,V2,ip,flow,4,ce,none,0,0,std,BOTNET,1.0,33,105
+InSDN|resnorm_split|V2|ip|flow|4|ce|none|0|0,GCT+ResNorm | IP key,cal,InSDN,resnorm_split,V2,ip,flow,4,ce,none,0,0,std,DDoS,0.9997746132568385,24408,78043
+InSDN|resnorm_split|V2|ip|flow|4|ce|none|0|0,GCT+ResNorm | IP key,cal,InSDN,resnorm_split,V2,ip,flow,4,ce,none,0,0,std,DoS,0.9993944757557407,10732,34314
+InSDN|resnorm_split|V2|ip|flow|4|ce|none|0|0,GCT+ResNorm | IP key,cal,InSDN,resnorm_split,V2,ip,flow,4,ce,none,0,0,std,Normal,0.9999634943233673,13696,43791
+InSDN|resnorm_split|V2|ip|flow|4|ce|none|0|0,GCT+ResNorm | IP key,cal,InSDN,resnorm_split,V2,ip,flow,4,ce,none,0,0,std,Probe,0.9979897707320797,19642,62802
+InSDN|resnorm_split|V2|ip|flow|4|ce|none|0|0,GCT+ResNorm | IP key,cal,InSDN,resnorm_split,V2,ip,flow,4,ce,none,0,0,std,U2R,0.0,3,11
+InSDN|resnorm_split|V2|ip|flow|4|ce|none|0|0,GCT+ResNorm | IP key,cal,InSDN,resnorm_split,V2,ip,flow,4,ce,none,0,0,std,Web-Attack,0.5238095238095238,39,123
+InSDN|tree_ip_nodes|LGBM|edge+node[ip]|flow|0|ce|none|0|0,LGBM edge+node[ip],raw,InSDN,tree_ip_nodes,LGBM,edge+node[ip],flow,0,ce,none,0,0,std,BFA,0.8884758364312267,281,899
+InSDN|tree_ip_nodes|LGBM|edge+node[ip]|flow|0|ce|none|0|0,LGBM edge+node[ip],raw,InSDN,tree_ip_nodes,LGBM,edge+node[ip],flow,0,ce,none,0,0,std,BOTNET,1.0,33,105
+InSDN|tree_ip_nodes|LGBM|edge+node[ip]|flow|0|ce|none|0|0,LGBM edge+node[ip],raw,InSDN,tree_ip_nodes,LGBM,edge+node[ip],flow,0,ce,none,0,0,std,DDoS,0.9999590315047729,24408,78043
+InSDN|tree_ip_nodes|LGBM|edge+node[ip]|flow|0|ce|none|0|0,LGBM edge+node[ip],raw,InSDN,tree_ip_nodes,LGBM,edge+node[ip],flow,0,ce,none,0,0,std,DoS,0.9995807909078207,10732,34314
+InSDN|tree_ip_nodes|LGBM|edge+node[ip]|flow|0|ce|none|0|0,LGBM edge+node[ip],raw,InSDN,tree_ip_nodes,LGBM,edge+node[ip],flow,0,ce,none,0,0,std,Normal,0.9999269806498722,13696,43791
+InSDN|tree_ip_nodes|LGBM|edge+node[ip]|flow|0|ce|none|0|0,LGBM edge+node[ip],raw,InSDN,tree_ip_nodes,LGBM,edge+node[ip],flow,0,ce,none,0,0,std,Probe,0.9987532758313615,19642,62802
+InSDN|tree_ip_nodes|LGBM|edge+node[ip]|flow|0|ce|none|0|0,LGBM edge+node[ip],raw,InSDN,tree_ip_nodes,LGBM,edge+node[ip],flow,0,ce,none,0,0,std,U2R,0.8,3,11
+InSDN|tree_ip_nodes|LGBM|edge+node[ip]|flow|0|ce|none|0|0,LGBM edge+node[ip],raw,InSDN,tree_ip_nodes,LGBM,edge+node[ip],flow,0,ce,none,0,0,std,Web-Attack,0.6835443037974683,39,123
+InSDN|tree_ip_nodes|LGBM|edge+node[ip]|flow|0|ce|none|0|0,LGBM edge+node[ip],cal,InSDN,tree_ip_nodes,LGBM,edge+node[ip],flow,0,ce,none,0,0,std,BFA,0.8815533980582523,281,899
+InSDN|tree_ip_nodes|LGBM|edge+node[ip]|flow|0|ce|none|0|0,LGBM edge+node[ip],cal,InSDN,tree_ip_nodes,LGBM,edge+node[ip],flow,0,ce,none,0,0,std,BOTNET,1.0,33,105
+InSDN|tree_ip_nodes|LGBM|edge+node[ip]|flow|0|ce|none|0|0,LGBM edge+node[ip],cal,InSDN,tree_ip_nodes,LGBM,edge+node[ip],flow,0,ce,none,0,0,std,DDoS,0.9999795144934959,24408,78043
+InSDN|tree_ip_nodes|LGBM|edge+node[ip]|flow|0|ce|none|0|0,LGBM edge+node[ip],cal,InSDN,tree_ip_nodes,LGBM,edge+node[ip],flow,0,ce,none,0,0,std,DoS,0.9990225738887596,10732,34314
+InSDN|tree_ip_nodes|LGBM|edge+node[ip]|flow|0|ce|none|0|0,LGBM edge+node[ip],cal,InSDN,tree_ip_nodes,LGBM,edge+node[ip],flow,0,ce,none,0,0,std,Normal,0.9999634943233673,13696,43791
+InSDN|tree_ip_nodes|LGBM|edge+node[ip]|flow|0|ce|none|0|0,LGBM edge+node[ip],cal,InSDN,tree_ip_nodes,LGBM,edge+node[ip],flow,0,ce,none,0,0,std,Probe,0.9986767774441446,19642,62802
+InSDN|tree_ip_nodes|LGBM|edge+node[ip]|flow|0|ce|none|0|0,LGBM edge+node[ip],cal,InSDN,tree_ip_nodes,LGBM,edge+node[ip],flow,0,ce,none,0,0,std,U2R,0.8,3,11
+InSDN|tree_ip_nodes|LGBM|edge+node[ip]|flow|0|ce|none|0|0,LGBM edge+node[ip],cal,InSDN,tree_ip_nodes,LGBM,edge+node[ip],flow,0,ce,none,0,0,std,Web-Attack,0.6593406593406593,39,123
+InSDN|tree_ip_nodes|RF|edge+node[ip]|flow|0|ce|none|0|0,RF edge+node[ip],raw,InSDN,tree_ip_nodes,RF,edge+node[ip],flow,0,ce,none,0,0,std,BFA,0.8666666666666667,281,899
+InSDN|tree_ip_nodes|RF|edge+node[ip]|flow|0|ce|none|0|0,RF edge+node[ip],raw,InSDN,tree_ip_nodes,RF,edge+node[ip],flow,0,ce,none,0,0,std,BOTNET,1.0,33,105
+InSDN|tree_ip_nodes|RF|edge+node[ip]|flow|0|ce|none|0|0,RF edge+node[ip],raw,InSDN,tree_ip_nodes,RF,edge+node[ip],flow,0,ce,none,0,0,std,DDoS,0.9999795144934959,24408,78043
+InSDN|tree_ip_nodes|RF|edge+node[ip]|flow|0|ce|none|0|0,RF edge+node[ip],raw,InSDN,tree_ip_nodes,RF,edge+node[ip],flow,0,ce,none,0,0,std,DoS,0.999441028507546,10732,34314
+InSDN|tree_ip_nodes|RF|edge+node[ip]|flow|0|ce|none|0|0,RF edge+node[ip],raw,InSDN,tree_ip_nodes,RF,edge+node[ip],flow,0,ce,none,0,0,std,Normal,1.0,13696,43791
+InSDN|tree_ip_nodes|RF|edge+node[ip]|flow|0|ce|none|0|0,RF edge+node[ip],raw,InSDN,tree_ip_nodes,RF,edge+node[ip],flow,0,ce,none,0,0,std,Probe,0.9983712526085408,19642,62802
+InSDN|tree_ip_nodes|RF|edge+node[ip]|flow|0|ce|none|0|0,RF edge+node[ip],raw,InSDN,tree_ip_nodes,RF,edge+node[ip],flow,0,ce,none,0,0,std,U2R,0.7499999999999999,3,11
+InSDN|tree_ip_nodes|RF|edge+node[ip]|flow|0|ce|none|0|0,RF edge+node[ip],raw,InSDN,tree_ip_nodes,RF,edge+node[ip],flow,0,ce,none,0,0,std,Web-Attack,0.6588235294117647,39,123
+InSDN|tree_ip_nodes|RF|edge+node[ip]|flow|0|ce|none|0|0,RF edge+node[ip],cal,InSDN,tree_ip_nodes,RF,edge+node[ip],flow,0,ce,none,0,0,std,BFA,0.8692307692307693,281,899
+InSDN|tree_ip_nodes|RF|edge+node[ip]|flow|0|ce|none|0|0,RF edge+node[ip],cal,InSDN,tree_ip_nodes,RF,edge+node[ip],flow,0,ce,none,0,0,std,BOTNET,1.0,33,105
+InSDN|tree_ip_nodes|RF|edge+node[ip]|flow|0|ce|none|0|0,RF edge+node[ip],cal,InSDN,tree_ip_nodes,RF,edge+node[ip],flow,0,ce,none,0,0,std,DDoS,0.9999795144934959,24408,78043
+InSDN|tree_ip_nodes|RF|edge+node[ip]|flow|0|ce|none|0|0,RF edge+node[ip],cal,InSDN,tree_ip_nodes,RF,edge+node[ip],flow,0,ce,none,0,0,std,DoS,0.9991619331408884,10732,34314
+InSDN|tree_ip_nodes|RF|edge+node[ip]|flow|0|ce|none|0|0,RF edge+node[ip],cal,InSDN,tree_ip_nodes,RF,edge+node[ip],flow,0,ce,none,0,0,std,Normal,1.0,13696,43791
+InSDN|tree_ip_nodes|RF|edge+node[ip]|flow|0|ce|none|0|0,RF edge+node[ip],cal,InSDN,tree_ip_nodes,RF,edge+node[ip],flow,0,ce,none,0,0,std,Probe,0.9983715841433006,19642,62802
+InSDN|tree_ip_nodes|RF|edge+node[ip]|flow|0|ce|none|0|0,RF edge+node[ip],cal,InSDN,tree_ip_nodes,RF,edge+node[ip],flow,0,ce,none,0,0,std,U2R,0.5714285714285715,3,11
+InSDN|tree_ip_nodes|RF|edge+node[ip]|flow|0|ce|none|0|0,RF edge+node[ip],cal,InSDN,tree_ip_nodes,RF,edge+node[ip],flow,0,ce,none,0,0,std,Web-Attack,0.6590909090909091,39,123
+InSDN|tree_ip_nodes|LGBM|edge+node[ip]|flow|1|ce|none|0|0,LGBM edge+node[ip],raw,InSDN,tree_ip_nodes,LGBM,edge+node[ip],flow,1,ce,none,0,0,std,BFA,0.8789571694599627,281,899
+InSDN|tree_ip_nodes|LGBM|edge+node[ip]|flow|1|ce|none|0|0,LGBM edge+node[ip],raw,InSDN,tree_ip_nodes,LGBM,edge+node[ip],flow,1,ce,none,0,0,std,BOTNET,1.0,33,105
+InSDN|tree_ip_nodes|LGBM|edge+node[ip]|flow|1|ce|none|0|0,LGBM edge+node[ip],raw,InSDN,tree_ip_nodes,LGBM,edge+node[ip],flow,1,ce,none,0,0,std,DDoS,0.999836139445332,24408,78043
+InSDN|tree_ip_nodes|LGBM|edge+node[ip]|flow|1|ce|none|0|0,LGBM edge+node[ip],raw,InSDN,tree_ip_nodes,LGBM,edge+node[ip],flow,1,ce,none,0,0,std,DoS,0.9997205142537731,10732,34314
+InSDN|tree_ip_nodes|LGBM|edge+node[ip]|flow|1|ce|none|0|0,LGBM edge+node[ip],raw,InSDN,tree_ip_nodes,LGBM,edge+node[ip],flow,1,ce,none,0,0,std,Normal,0.9997078799386548,13696,43791
+InSDN|tree_ip_nodes|LGBM|edge+node[ip]|flow|1|ce|none|0|0,LGBM edge+node[ip],raw,InSDN,tree_ip_nodes,LGBM,edge+node[ip],flow,1,ce,none,0,0,std,Probe,0.998677181378784,19642,62802
+InSDN|tree_ip_nodes|LGBM|edge+node[ip]|flow|1|ce|none|0|0,LGBM edge+node[ip],raw,InSDN,tree_ip_nodes,LGBM,edge+node[ip],flow,1,ce,none,0,0,std,U2R,0.8,3,11
+InSDN|tree_ip_nodes|LGBM|edge+node[ip]|flow|1|ce|none|0|0,LGBM edge+node[ip],raw,InSDN,tree_ip_nodes,LGBM,edge+node[ip],flow,1,ce,none,0,0,std,Web-Attack,0.7297297297297296,39,123
+InSDN|tree_ip_nodes|LGBM|edge+node[ip]|flow|1|ce|none|0|0,LGBM edge+node[ip],cal,InSDN,tree_ip_nodes,LGBM,edge+node[ip],flow,1,ce,none,0,0,std,BFA,0.8715953307392996,281,899
+InSDN|tree_ip_nodes|LGBM|edge+node[ip]|flow|1|ce|none|0|0,LGBM edge+node[ip],cal,InSDN,tree_ip_nodes,LGBM,edge+node[ip],flow,1,ce,none,0,0,std,BOTNET,1.0,33,105
+InSDN|tree_ip_nodes|LGBM|edge+node[ip]|flow|1|ce|none|0|0,LGBM edge+node[ip],cal,InSDN,tree_ip_nodes,LGBM,edge+node[ip],flow,1,ce,none,0,0,std,DDoS,0.9999385409624485,24408,78043
+InSDN|tree_ip_nodes|LGBM|edge+node[ip]|flow|1|ce|none|0|0,LGBM edge+node[ip],cal,InSDN,tree_ip_nodes,LGBM,edge+node[ip],flow,1,ce,none,0,0,std,DoS,0.9995808299566858,10732,34314
+InSDN|tree_ip_nodes|LGBM|edge+node[ip]|flow|1|ce|none|0|0,LGBM edge+node[ip],cal,InSDN,tree_ip_nodes,LGBM,edge+node[ip],flow,1,ce,none,0,0,std,Normal,0.9998904909655046,13696,43791
+InSDN|tree_ip_nodes|LGBM|edge+node[ip]|flow|1|ce|none|0|0,LGBM edge+node[ip],cal,InSDN,tree_ip_nodes,LGBM,edge+node[ip],flow,1,ce,none,0,0,std,Probe,0.9986519140277249,19642,62802
+InSDN|tree_ip_nodes|LGBM|edge+node[ip]|flow|1|ce|none|0|0,LGBM edge+node[ip],cal,InSDN,tree_ip_nodes,LGBM,edge+node[ip],flow,1,ce,none,0,0,std,U2R,1.0,3,11
+InSDN|tree_ip_nodes|LGBM|edge+node[ip]|flow|1|ce|none|0|0,LGBM edge+node[ip],cal,InSDN,tree_ip_nodes,LGBM,edge+node[ip],flow,1,ce,none,0,0,std,Web-Attack,0.75,39,123
+InSDN|tree_ip_nodes|RF|edge+node[ip]|flow|1|ce|none|0|0,RF edge+node[ip],raw,InSDN,tree_ip_nodes,RF,edge+node[ip],flow,1,ce,none,0,0,std,BFA,0.850187265917603,281,899
+InSDN|tree_ip_nodes|RF|edge+node[ip]|flow|1|ce|none|0|0,RF edge+node[ip],raw,InSDN,tree_ip_nodes,RF,edge+node[ip],flow,1,ce,none,0,0,std,BOTNET,1.0,33,105
+InSDN|tree_ip_nodes|RF|edge+node[ip]|flow|1|ce|none|0|0,RF edge+node[ip],raw,InSDN,tree_ip_nodes,RF,edge+node[ip],flow,1,ce,none,0,0,std,DDoS,0.9999795144934959,24408,78043
+InSDN|tree_ip_nodes|RF|edge+node[ip]|flow|1|ce|none|0|0,RF edge+node[ip],raw,InSDN,tree_ip_nodes,RF,edge+node[ip],flow,1,ce,none,0,0,std,DoS,0.9996739484838605,10732,34314
+InSDN|tree_ip_nodes|RF|edge+node[ip]|flow|1|ce|none|0|0,RF edge+node[ip],raw,InSDN,tree_ip_nodes,RF,edge+node[ip],flow,1,ce,none,0,0,std,Normal,1.0,13696,43791
+InSDN|tree_ip_nodes|RF|edge+node[ip]|flow|1|ce|none|0|0,RF edge+node[ip],raw,InSDN,tree_ip_nodes,RF,edge+node[ip],flow,1,ce,none,0,0,std,Probe,0.9983462663783235,19642,62802
+InSDN|tree_ip_nodes|RF|edge+node[ip]|flow|1|ce|none|0|0,RF edge+node[ip],raw,InSDN,tree_ip_nodes,RF,edge+node[ip],flow,1,ce,none,0,0,std,U2R,0.8,3,11
+InSDN|tree_ip_nodes|RF|edge+node[ip]|flow|1|ce|none|0|0,RF edge+node[ip],raw,InSDN,tree_ip_nodes,RF,edge+node[ip],flow,1,ce,none,0,0,std,Web-Attack,0.7317073170731708,39,123
+InSDN|tree_ip_nodes|RF|edge+node[ip]|flow|1|ce|none|0|0,RF edge+node[ip],cal,InSDN,tree_ip_nodes,RF,edge+node[ip],flow,1,ce,none,0,0,std,BFA,0.8502772643253235,281,899
+InSDN|tree_ip_nodes|RF|edge+node[ip]|flow|1|ce|none|0|0,RF edge+node[ip],cal,InSDN,tree_ip_nodes,RF,edge+node[ip],flow,1,ce,none,0,0,std,BOTNET,1.0,33,105
+InSDN|tree_ip_nodes|RF|edge+node[ip]|flow|1|ce|none|0|0,RF edge+node[ip],cal,InSDN,tree_ip_nodes,RF,edge+node[ip],flow,1,ce,none,0,0,std,DDoS,0.9999795144934959,24408,78043
+InSDN|tree_ip_nodes|RF|edge+node[ip]|flow|1|ce|none|0|0,RF edge+node[ip],cal,InSDN,tree_ip_nodes,RF,edge+node[ip],flow,1,ce,none,0,0,std,DoS,0.9997205142537731,10732,34314
+InSDN|tree_ip_nodes|RF|edge+node[ip]|flow|1|ce|none|0|0,RF edge+node[ip],cal,InSDN,tree_ip_nodes,RF,edge+node[ip],flow,1,ce,none,0,0,std,Normal,1.0,13696,43791
+InSDN|tree_ip_nodes|RF|edge+node[ip]|flow|1|ce|none|0|0,RF edge+node[ip],cal,InSDN,tree_ip_nodes,RF,edge+node[ip],flow,1,ce,none,0,0,std,Probe,0.9982695439739413,19642,62802
+InSDN|tree_ip_nodes|RF|edge+node[ip]|flow|1|ce|none|0|0,RF edge+node[ip],cal,InSDN,tree_ip_nodes,RF,edge+node[ip],flow,1,ce,none,0,0,std,U2R,1.0,3,11
+InSDN|tree_ip_nodes|RF|edge+node[ip]|flow|1|ce|none|0|0,RF edge+node[ip],cal,InSDN,tree_ip_nodes,RF,edge+node[ip],flow,1,ce,none,0,0,std,Web-Attack,0.738095238095238,39,123
+InSDN|tree_ip_nodes|LGBM|edge+node[ip]|flow|2|ce|none|0|0,LGBM edge+node[ip],raw,InSDN,tree_ip_nodes,LGBM,edge+node[ip],flow,2,ce,none,0,0,std,BFA,0.8941605839416059,281,899
+InSDN|tree_ip_nodes|LGBM|edge+node[ip]|flow|2|ce|none|0|0,LGBM edge+node[ip],raw,InSDN,tree_ip_nodes,LGBM,edge+node[ip],flow,2,ce,none,0,0,std,BOTNET,1.0,33,105
+InSDN|tree_ip_nodes|LGBM|edge+node[ip]|flow|2|ce|none|0|0,LGBM edge+node[ip],raw,InSDN,tree_ip_nodes,LGBM,edge+node[ip],flow,2,ce,none,0,0,std,DDoS,0.9999795153327734,24408,78043
+InSDN|tree_ip_nodes|LGBM|edge+node[ip]|flow|2|ce|none|0|0,LGBM edge+node[ip],raw,InSDN,tree_ip_nodes,LGBM,edge+node[ip],flow,2,ce,none,0,0,std,DoS,0.9993944193413147,10732,34314
+InSDN|tree_ip_nodes|LGBM|edge+node[ip]|flow|2|ce|none|0|0,LGBM edge+node[ip],raw,InSDN,tree_ip_nodes,LGBM,edge+node[ip],flow,2,ce,none,0,0,std,Normal,0.9999634916578437,13696,43791
+InSDN|tree_ip_nodes|LGBM|edge+node[ip]|flow|2|ce|none|0|0,LGBM edge+node[ip],raw,InSDN,tree_ip_nodes,LGBM,edge+node[ip],flow,2,ce,none,0,0,std,Probe,0.9986259541984733,19642,62802
+InSDN|tree_ip_nodes|LGBM|edge+node[ip]|flow|2|ce|none|0|0,LGBM edge+node[ip],raw,InSDN,tree_ip_nodes,LGBM,edge+node[ip],flow,2,ce,none,0,0,std,U2R,0.8,3,11
+InSDN|tree_ip_nodes|LGBM|edge+node[ip]|flow|2|ce|none|0|0,LGBM edge+node[ip],raw,InSDN,tree_ip_nodes,LGBM,edge+node[ip],flow,2,ce,none,0,0,std,Web-Attack,0.7297297297297296,39,123
+InSDN|tree_ip_nodes|LGBM|edge+node[ip]|flow|2|ce|none|0|0,LGBM edge+node[ip],cal,InSDN,tree_ip_nodes,LGBM,edge+node[ip],flow,2,ce,none,0,0,std,BFA,0.8970873786407768,281,899
+InSDN|tree_ip_nodes|LGBM|edge+node[ip]|flow|2|ce|none|0|0,LGBM edge+node[ip],cal,InSDN,tree_ip_nodes,LGBM,edge+node[ip],flow,2,ce,none,0,0,std,BOTNET,1.0,33,105
+InSDN|tree_ip_nodes|LGBM|edge+node[ip]|flow|2|ce|none|0|0,LGBM edge+node[ip],cal,InSDN,tree_ip_nodes,LGBM,edge+node[ip],flow,2,ce,none,0,0,std,DDoS,1.0,24408,78043
+InSDN|tree_ip_nodes|LGBM|edge+node[ip]|flow|2|ce|none|0|0,LGBM edge+node[ip],cal,InSDN,tree_ip_nodes,LGBM,edge+node[ip],flow,2,ce,none,0,0,std,DoS,0.9994875378523178,10732,34314
+InSDN|tree_ip_nodes|LGBM|edge+node[ip]|flow|2|ce|none|0|0,LGBM edge+node[ip],cal,InSDN,tree_ip_nodes,LGBM,edge+node[ip],flow,2,ce,none,0,0,std,Normal,0.9999634943233673,13696,43791
+InSDN|tree_ip_nodes|LGBM|edge+node[ip]|flow|2|ce|none|0|0,LGBM edge+node[ip],cal,InSDN,tree_ip_nodes,LGBM,edge+node[ip],flow,2,ce,none,0,0,std,Probe,0.9986776523242803,19642,62802
+InSDN|tree_ip_nodes|LGBM|edge+node[ip]|flow|2|ce|none|0|0,LGBM edge+node[ip],cal,InSDN,tree_ip_nodes,LGBM,edge+node[ip],flow,2,ce,none,0,0,std,U2R,0.8,3,11
+InSDN|tree_ip_nodes|LGBM|edge+node[ip]|flow|2|ce|none|0|0,LGBM edge+node[ip],cal,InSDN,tree_ip_nodes,LGBM,edge+node[ip],flow,2,ce,none,0,0,std,Web-Attack,0.7619047619047619,39,123
+InSDN|tree_ip_nodes|RF|edge+node[ip]|flow|2|ce|none|0|0,RF edge+node[ip],raw,InSDN,tree_ip_nodes,RF,edge+node[ip],flow,2,ce,none,0,0,std,BFA,0.869090909090909,281,899
+InSDN|tree_ip_nodes|RF|edge+node[ip]|flow|2|ce|none|0|0,RF edge+node[ip],raw,InSDN,tree_ip_nodes,RF,edge+node[ip],flow,2,ce,none,0,0,std,BOTNET,1.0,33,105
+InSDN|tree_ip_nodes|RF|edge+node[ip]|flow|2|ce|none|0|0,RF edge+node[ip],raw,InSDN,tree_ip_nodes,RF,edge+node[ip],flow,2,ce,none,0,0,std,DDoS,0.9999795144934959,24408,78043
+InSDN|tree_ip_nodes|RF|edge+node[ip]|flow|2|ce|none|0|0,RF edge+node[ip],raw,InSDN,tree_ip_nodes,RF,edge+node[ip],flow,2,ce,none,0,0,std,DoS,0.9993944757557407,10732,34314
+InSDN|tree_ip_nodes|RF|edge+node[ip]|flow|2|ce|none|0|0,RF edge+node[ip],raw,InSDN,tree_ip_nodes,RF,edge+node[ip],flow,2,ce,none,0,0,std,Normal,1.0,13696,43791
+InSDN|tree_ip_nodes|RF|edge+node[ip]|flow|2|ce|none|0|0,RF edge+node[ip],raw,InSDN,tree_ip_nodes,RF,edge+node[ip],flow,2,ce,none,0,0,std,Probe,0.9982946880806333,19642,62802
+InSDN|tree_ip_nodes|RF|edge+node[ip]|flow|2|ce|none|0|0,RF edge+node[ip],raw,InSDN,tree_ip_nodes,RF,edge+node[ip],flow,2,ce,none,0,0,std,U2R,0.8,3,11
+InSDN|tree_ip_nodes|RF|edge+node[ip]|flow|2|ce|none|0|0,RF edge+node[ip],raw,InSDN,tree_ip_nodes,RF,edge+node[ip],flow,2,ce,none,0,0,std,Web-Attack,0.7317073170731708,39,123
+InSDN|tree_ip_nodes|RF|edge+node[ip]|flow|2|ce|none|0|0,RF edge+node[ip],cal,InSDN,tree_ip_nodes,RF,edge+node[ip],flow,2,ce,none,0,0,std,BFA,0.8242677824267781,281,899
+InSDN|tree_ip_nodes|RF|edge+node[ip]|flow|2|ce|none|0|0,RF edge+node[ip],cal,InSDN,tree_ip_nodes,RF,edge+node[ip],flow,2,ce,none,0,0,std,BOTNET,1.0,33,105
+InSDN|tree_ip_nodes|RF|edge+node[ip]|flow|2|ce|none|0|0,RF edge+node[ip],cal,InSDN,tree_ip_nodes,RF,edge+node[ip],flow,2,ce,none,0,0,std,DDoS,0.9999795144934959,24408,78043
+InSDN|tree_ip_nodes|RF|edge+node[ip]|flow|2|ce|none|0|0,RF edge+node[ip],cal,InSDN,tree_ip_nodes,RF,edge+node[ip],flow,2,ce,none,0,0,std,DoS,0.9993478058324793,10732,34314
+InSDN|tree_ip_nodes|RF|edge+node[ip]|flow|2|ce|none|0|0,RF edge+node[ip],cal,InSDN,tree_ip_nodes,RF,edge+node[ip],flow,2,ce,none,0,0,std,Normal,1.0,13696,43791
+InSDN|tree_ip_nodes|RF|edge+node[ip]|flow|2|ce|none|0|0,RF edge+node[ip],cal,InSDN,tree_ip_nodes,RF,edge+node[ip],flow,2,ce,none,0,0,std,Probe,0.9980175875565495,19642,62802
+InSDN|tree_ip_nodes|RF|edge+node[ip]|flow|2|ce|none|0|0,RF edge+node[ip],cal,InSDN,tree_ip_nodes,RF,edge+node[ip],flow,2,ce,none,0,0,std,U2R,0.8,3,11
+InSDN|tree_ip_nodes|RF|edge+node[ip]|flow|2|ce|none|0|0,RF edge+node[ip],cal,InSDN,tree_ip_nodes,RF,edge+node[ip],flow,2,ce,none,0,0,std,Web-Attack,0.74,39,123
+InSDN|tree_ip_nodes|LGBM|edge+node[ip]|flow|3|ce|none|0|0,LGBM edge+node[ip],raw,InSDN,tree_ip_nodes,LGBM,edge+node[ip],flow,3,ce,none,0,0,std,BFA,0.8756957328385899,281,899
+InSDN|tree_ip_nodes|LGBM|edge+node[ip]|flow|3|ce|none|0|0,LGBM edge+node[ip],raw,InSDN,tree_ip_nodes,LGBM,edge+node[ip],flow,3,ce,none,0,0,std,BOTNET,1.0,33,105
+InSDN|tree_ip_nodes|LGBM|edge+node[ip]|flow|3|ce|none|0|0,LGBM edge+node[ip],raw,InSDN,tree_ip_nodes,LGBM,edge+node[ip],flow,3,ce,none,0,0,std,DDoS,0.9999590281476626,24408,78043
+InSDN|tree_ip_nodes|LGBM|edge+node[ip]|flow|3|ce|none|0|0,LGBM edge+node[ip],raw,InSDN,tree_ip_nodes,LGBM,edge+node[ip],flow,3,ce,none,0,0,std,DoS,0.9994876333317807,10732,34314
+InSDN|tree_ip_nodes|LGBM|edge+node[ip]|flow|3|ce|none|0|0,LGBM edge+node[ip],raw,InSDN,tree_ip_nodes,LGBM,edge+node[ip],flow,3,ce,none,0,0,std,Normal,0.999926991311966,13696,43791
+InSDN|tree_ip_nodes|LGBM|edge+node[ip]|flow|3|ce|none|0|0,LGBM edge+node[ip],raw,InSDN,tree_ip_nodes,LGBM,edge+node[ip],flow,3,ce,none,0,0,std,Probe,0.9984733601343444,19642,62802
+InSDN|tree_ip_nodes|LGBM|edge+node[ip]|flow|3|ce|none|0|0,LGBM edge+node[ip],raw,InSDN,tree_ip_nodes,LGBM,edge+node[ip],flow,3,ce,none,0,0,std,U2R,0.8,3,11
+InSDN|tree_ip_nodes|LGBM|edge+node[ip]|flow|3|ce|none|0|0,LGBM edge+node[ip],raw,InSDN,tree_ip_nodes,LGBM,edge+node[ip],flow,3,ce,none,0,0,std,Web-Attack,0.6835443037974683,39,123
+InSDN|tree_ip_nodes|LGBM|edge+node[ip]|flow|3|ce|none|0|0,LGBM edge+node[ip],cal,InSDN,tree_ip_nodes,LGBM,edge+node[ip],flow,3,ce,none,0,0,std,BFA,0.892988929889299,281,899
+InSDN|tree_ip_nodes|LGBM|edge+node[ip]|flow|3|ce|none|0|0,LGBM edge+node[ip],cal,InSDN,tree_ip_nodes,LGBM,edge+node[ip],flow,3,ce,none,0,0,std,BOTNET,1.0,33,105
+InSDN|tree_ip_nodes|LGBM|edge+node[ip]|flow|3|ce|none|0|0,LGBM edge+node[ip],cal,InSDN,tree_ip_nodes,LGBM,edge+node[ip],flow,3,ce,none,0,0,std,DDoS,0.9999180529378021,24408,78043
+InSDN|tree_ip_nodes|LGBM|edge+node[ip]|flow|3|ce|none|0|0,LGBM edge+node[ip],cal,InSDN,tree_ip_nodes,LGBM,edge+node[ip],flow,3,ce,none,0,0,std,DoS,0.9989758867889396,10732,34314
+InSDN|tree_ip_nodes|LGBM|edge+node[ip]|flow|3|ce|none|0|0,LGBM edge+node[ip],cal,InSDN,tree_ip_nodes,LGBM,edge+node[ip],flow,3,ce,none,0,0,std,Normal,0.999926991311966,13696,43791
+InSDN|tree_ip_nodes|LGBM|edge+node[ip]|flow|3|ce|none|0|0,LGBM edge+node[ip],cal,InSDN,tree_ip_nodes,LGBM,edge+node[ip],flow,3,ce,none,0,0,std,Probe,0.9986006869355043,19642,62802
+InSDN|tree_ip_nodes|LGBM|edge+node[ip]|flow|3|ce|none|0|0,LGBM edge+node[ip],cal,InSDN,tree_ip_nodes,LGBM,edge+node[ip],flow,3,ce,none,0,0,std,U2R,0.5,3,11
+InSDN|tree_ip_nodes|LGBM|edge+node[ip]|flow|3|ce|none|0|0,LGBM edge+node[ip],cal,InSDN,tree_ip_nodes,LGBM,edge+node[ip],flow,3,ce,none,0,0,std,Web-Attack,0.6666666666666667,39,123
+InSDN|tree_ip_nodes|RF|edge+node[ip]|flow|3|ce|none|0|0,RF edge+node[ip],raw,InSDN,tree_ip_nodes,RF,edge+node[ip],flow,3,ce,none,0,0,std,BFA,0.8608534322820037,281,899
+InSDN|tree_ip_nodes|RF|edge+node[ip]|flow|3|ce|none|0|0,RF edge+node[ip],raw,InSDN,tree_ip_nodes,RF,edge+node[ip],flow,3,ce,none,0,0,std,BOTNET,1.0,33,105
+InSDN|tree_ip_nodes|RF|edge+node[ip]|flow|3|ce|none|0|0,RF edge+node[ip],raw,InSDN,tree_ip_nodes,RF,edge+node[ip],flow,3,ce,none,0,0,std,DDoS,0.9999795144934959,24408,78043
+InSDN|tree_ip_nodes|RF|edge+node[ip]|flow|3|ce|none|0|0,RF edge+node[ip],raw,InSDN,tree_ip_nodes,RF,edge+node[ip],flow,3,ce,none,0,0,std,DoS,0.9993944757557407,10732,34314
+InSDN|tree_ip_nodes|RF|edge+node[ip]|flow|3|ce|none|0|0,RF edge+node[ip],raw,InSDN,tree_ip_nodes,RF,edge+node[ip],flow,3,ce,none,0,0,std,Normal,0.9999269859813084,13696,43791
+InSDN|tree_ip_nodes|RF|edge+node[ip]|flow|3|ce|none|0|0,RF edge+node[ip],raw,InSDN,tree_ip_nodes,RF,edge+node[ip],flow,3,ce,none,0,0,std,Probe,0.9982443194829648,19642,62802
+InSDN|tree_ip_nodes|RF|edge+node[ip]|flow|3|ce|none|0|0,RF edge+node[ip],raw,InSDN,tree_ip_nodes,RF,edge+node[ip],flow,3,ce,none,0,0,std,U2R,0.6666666666666666,3,11
+InSDN|tree_ip_nodes|RF|edge+node[ip]|flow|3|ce|none|0|0,RF edge+node[ip],raw,InSDN,tree_ip_nodes,RF,edge+node[ip],flow,3,ce,none,0,0,std,Web-Attack,0.725,39,123
+InSDN|tree_ip_nodes|RF|edge+node[ip]|flow|3|ce|none|0|0,RF edge+node[ip],cal,InSDN,tree_ip_nodes,RF,edge+node[ip],flow,3,ce,none,0,0,std,BFA,0.8605108055009824,281,899
+InSDN|tree_ip_nodes|RF|edge+node[ip]|flow|3|ce|none|0|0,RF edge+node[ip],cal,InSDN,tree_ip_nodes,RF,edge+node[ip],flow,3,ce,none,0,0,std,BOTNET,1.0,33,105
+InSDN|tree_ip_nodes|RF|edge+node[ip]|flow|3|ce|none|0|0,RF edge+node[ip],cal,InSDN,tree_ip_nodes,RF,edge+node[ip],flow,3,ce,none,0,0,std,DDoS,0.9999795144934959,24408,78043
+InSDN|tree_ip_nodes|RF|edge+node[ip]|flow|3|ce|none|0|0,RF edge+node[ip],cal,InSDN,tree_ip_nodes,RF,edge+node[ip],flow,3,ce,none,0,0,std,DoS,0.9987900223380491,10732,34314
+InSDN|tree_ip_nodes|RF|edge+node[ip]|flow|3|ce|none|0|0,RF edge+node[ip],cal,InSDN,tree_ip_nodes,RF,edge+node[ip],flow,3,ce,none,0,0,std,Normal,0.9999634943233673,13696,43791
+InSDN|tree_ip_nodes|RF|edge+node[ip]|flow|3|ce|none|0|0,RF edge+node[ip],cal,InSDN,tree_ip_nodes,RF,edge+node[ip],flow,3,ce,none,0,0,std,Probe,0.998192970400346,19642,62802
+InSDN|tree_ip_nodes|RF|edge+node[ip]|flow|3|ce|none|0|0,RF edge+node[ip],cal,InSDN,tree_ip_nodes,RF,edge+node[ip],flow,3,ce,none,0,0,std,U2R,0.4,3,11
+InSDN|tree_ip_nodes|RF|edge+node[ip]|flow|3|ce|none|0|0,RF edge+node[ip],cal,InSDN,tree_ip_nodes,RF,edge+node[ip],flow,3,ce,none,0,0,std,Web-Attack,0.7326732673267325,39,123
+InSDN|tree_ip_nodes|LGBM|edge+node[ip]|flow|4|ce|none|0|0,LGBM edge+node[ip],raw,InSDN,tree_ip_nodes,LGBM,edge+node[ip],flow,4,ce,none,0,0,std,BFA,0.8953068592057761,281,899
+InSDN|tree_ip_nodes|LGBM|edge+node[ip]|flow|4|ce|none|0|0,LGBM edge+node[ip],raw,InSDN,tree_ip_nodes,LGBM,edge+node[ip],flow,4,ce,none,0,0,std,BOTNET,1.0,33,105
+InSDN|tree_ip_nodes|LGBM|edge+node[ip]|flow|4|ce|none|0|0,LGBM edge+node[ip],raw,InSDN,tree_ip_nodes,LGBM,edge+node[ip],flow,4,ce,none,0,0,std,DDoS,0.999856624951355,24408,78043
+InSDN|tree_ip_nodes|LGBM|edge+node[ip]|flow|4|ce|none|0|0,LGBM edge+node[ip],raw,InSDN,tree_ip_nodes,LGBM,edge+node[ip],flow,4,ce,none,0,0,std,DoS,0.9996739484838605,10732,34314
+InSDN|tree_ip_nodes|LGBM|edge+node[ip]|flow|4|ce|none|0|0,LGBM edge+node[ip],raw,InSDN,tree_ip_nodes,LGBM,edge+node[ip],flow,4,ce,none,0,0,std,Normal,0.9997443856125616,13696,43791
+InSDN|tree_ip_nodes|LGBM|edge+node[ip]|flow|4|ce|none|0|0,LGBM edge+node[ip],raw,InSDN,tree_ip_nodes,LGBM,edge+node[ip],flow,4,ce,none,0,0,std,Probe,0.9987783772778173,19642,62802
+InSDN|tree_ip_nodes|LGBM|edge+node[ip]|flow|4|ce|none|0|0,LGBM edge+node[ip],raw,InSDN,tree_ip_nodes,LGBM,edge+node[ip],flow,4,ce,none,0,0,std,U2R,0.8,3,11
+InSDN|tree_ip_nodes|LGBM|edge+node[ip]|flow|4|ce|none|0|0,LGBM edge+node[ip],raw,InSDN,tree_ip_nodes,LGBM,edge+node[ip],flow,4,ce,none,0,0,std,Web-Attack,0.7297297297297296,39,123
+InSDN|tree_ip_nodes|LGBM|edge+node[ip]|flow|4|ce|none|0|0,LGBM edge+node[ip],cal,InSDN,tree_ip_nodes,LGBM,edge+node[ip],flow,4,ce,none,0,0,std,BFA,0.9003690036900369,281,899
+InSDN|tree_ip_nodes|LGBM|edge+node[ip]|flow|4|ce|none|0|0,LGBM edge+node[ip],cal,InSDN,tree_ip_nodes,LGBM,edge+node[ip],flow,4,ce,none,0,0,std,BOTNET,1.0,33,105
+InSDN|tree_ip_nodes|LGBM|edge+node[ip]|flow|4|ce|none|0|0,LGBM edge+node[ip],cal,InSDN,tree_ip_nodes,LGBM,edge+node[ip],flow,4,ce,none,0,0,std,DDoS,0.9999795144934959,24408,78043
+InSDN|tree_ip_nodes|LGBM|edge+node[ip]|flow|4|ce|none|0|0,LGBM edge+node[ip],cal,InSDN,tree_ip_nodes,LGBM,edge+node[ip],flow,4,ce,none,0,0,std,DoS,0.9996739484838605,10732,34314
+InSDN|tree_ip_nodes|LGBM|edge+node[ip]|flow|4|ce|none|0|0,LGBM edge+node[ip],cal,InSDN,tree_ip_nodes,LGBM,edge+node[ip],flow,4,ce,none,0,0,std,Normal,1.0,13696,43791
+InSDN|tree_ip_nodes|LGBM|edge+node[ip]|flow|4|ce|none|0|0,LGBM edge+node[ip],cal,InSDN,tree_ip_nodes,LGBM,edge+node[ip],flow,4,ce,none,0,0,std,Probe,0.9988803501450456,19642,62802
+InSDN|tree_ip_nodes|LGBM|edge+node[ip]|flow|4|ce|none|0|0,LGBM edge+node[ip],cal,InSDN,tree_ip_nodes,LGBM,edge+node[ip],flow,4,ce,none,0,0,std,U2R,0.8,3,11
+InSDN|tree_ip_nodes|LGBM|edge+node[ip]|flow|4|ce|none|0|0,LGBM edge+node[ip],cal,InSDN,tree_ip_nodes,LGBM,edge+node[ip],flow,4,ce,none,0,0,std,Web-Attack,0.7407407407407408,39,123
+InSDN|tree_ip_nodes|RF|edge+node[ip]|flow|4|ce|none|0|0,RF edge+node[ip],raw,InSDN,tree_ip_nodes,RF,edge+node[ip],flow,4,ce,none,0,0,std,BFA,0.8734402852049911,281,899
+InSDN|tree_ip_nodes|RF|edge+node[ip]|flow|4|ce|none|0|0,RF edge+node[ip],raw,InSDN,tree_ip_nodes,RF,edge+node[ip],flow,4,ce,none,0,0,std,BOTNET,1.0,33,105
+InSDN|tree_ip_nodes|RF|edge+node[ip]|flow|4|ce|none|0|0,RF edge+node[ip],raw,InSDN,tree_ip_nodes,RF,edge+node[ip],flow,4,ce,none,0,0,std,DDoS,1.0,24408,78043
+InSDN|tree_ip_nodes|RF|edge+node[ip]|flow|4|ce|none|0|0,RF edge+node[ip],raw,InSDN,tree_ip_nodes,RF,edge+node[ip],flow,4,ce,none,0,0,std,DoS,0.9997671060599003,10732,34314
+InSDN|tree_ip_nodes|RF|edge+node[ip]|flow|4|ce|none|0|0,RF edge+node[ip],raw,InSDN,tree_ip_nodes,RF,edge+node[ip],flow,4,ce,none,0,0,std,Normal,1.0,13696,43791
+InSDN|tree_ip_nodes|RF|edge+node[ip]|flow|4|ce|none|0|0,RF edge+node[ip],raw,InSDN,tree_ip_nodes,RF,edge+node[ip],flow,4,ce,none,0,0,std,Probe,0.9985742654921329,19642,62802
+InSDN|tree_ip_nodes|RF|edge+node[ip]|flow|4|ce|none|0|0,RF edge+node[ip],raw,InSDN,tree_ip_nodes,RF,edge+node[ip],flow,4,ce,none,0,0,std,U2R,0.6666666666666666,3,11
+InSDN|tree_ip_nodes|RF|edge+node[ip]|flow|4|ce|none|0|0,RF edge+node[ip],raw,InSDN,tree_ip_nodes,RF,edge+node[ip],flow,4,ce,none,0,0,std,Web-Attack,0.725,39,123
+InSDN|tree_ip_nodes|RF|edge+node[ip]|flow|4|ce|none|0|0,RF edge+node[ip],cal,InSDN,tree_ip_nodes,RF,edge+node[ip],flow,4,ce,none,0,0,std,BFA,0.897196261682243,281,899
+InSDN|tree_ip_nodes|RF|edge+node[ip]|flow|4|ce|none|0|0,RF edge+node[ip],cal,InSDN,tree_ip_nodes,RF,edge+node[ip],flow,4,ce,none,0,0,std,BOTNET,1.0,33,105
+InSDN|tree_ip_nodes|RF|edge+node[ip]|flow|4|ce|none|0|0,RF edge+node[ip],cal,InSDN,tree_ip_nodes,RF,edge+node[ip],flow,4,ce,none,0,0,std,DDoS,1.0,24408,78043
+InSDN|tree_ip_nodes|RF|edge+node[ip]|flow|4|ce|none|0|0,RF edge+node[ip],cal,InSDN,tree_ip_nodes,RF,edge+node[ip],flow,4,ce,none,0,0,std,DoS,0.9996271439224459,10732,34314
+InSDN|tree_ip_nodes|RF|edge+node[ip]|flow|4|ce|none|0|0,RF edge+node[ip],cal,InSDN,tree_ip_nodes,RF,edge+node[ip],flow,4,ce,none,0,0,std,Normal,1.0,13696,43791
+InSDN|tree_ip_nodes|RF|edge+node[ip]|flow|4|ce|none|0|0,RF edge+node[ip],cal,InSDN,tree_ip_nodes,RF,edge+node[ip],flow,4,ce,none,0,0,std,Probe,0.9988043450609275,19642,62802
+InSDN|tree_ip_nodes|RF|edge+node[ip]|flow|4|ce|none|0|0,RF edge+node[ip],cal,InSDN,tree_ip_nodes,RF,edge+node[ip],flow,4,ce,none,0,0,std,U2R,0.6666666666666666,3,11
+InSDN|tree_ip_nodes|RF|edge+node[ip]|flow|4|ce|none|0|0,RF edge+node[ip],cal,InSDN,tree_ip_nodes,RF,edge+node[ip],flow,4,ce,none,0,0,std,Web-Attack,0.7727272727272728,39,123
+InSDN|tree_ip_nodes|LGBM|edge+node[ip]|flow|5|ce|none|0|0,LGBM edge+node[ip],raw,InSDN,tree_ip_nodes,LGBM,edge+node[ip],flow,5,ce,none,0,0,std,BFA,0.8921933085501857,281,899
+InSDN|tree_ip_nodes|LGBM|edge+node[ip]|flow|5|ce|none|0|0,LGBM edge+node[ip],raw,InSDN,tree_ip_nodes,LGBM,edge+node[ip],flow,5,ce,none,0,0,std,BOTNET,1.0,33,105
+InSDN|tree_ip_nodes|LGBM|edge+node[ip]|flow|5|ce|none|0|0,LGBM edge+node[ip],raw,InSDN,tree_ip_nodes,LGBM,edge+node[ip],flow,5,ce,none,0,0,std,DDoS,0.9999590281476626,24408,78043
+InSDN|tree_ip_nodes|LGBM|edge+node[ip]|flow|5|ce|none|0|0,LGBM edge+node[ip],raw,InSDN,tree_ip_nodes,LGBM,edge+node[ip],flow,5,ce,none,0,0,std,DoS,0.999487585596497,10732,34314
+InSDN|tree_ip_nodes|LGBM|edge+node[ip]|flow|5|ce|none|0|0,LGBM edge+node[ip],raw,InSDN,tree_ip_nodes,LGBM,edge+node[ip],flow,5,ce,none,0,0,std,Normal,0.999926991311966,13696,43791
+InSDN|tree_ip_nodes|LGBM|edge+node[ip]|flow|5|ce|none|0|0,LGBM edge+node[ip],raw,InSDN,tree_ip_nodes,LGBM,edge+node[ip],flow,5,ce,none,0,0,std,Probe,0.998804284224184,19642,62802
+InSDN|tree_ip_nodes|LGBM|edge+node[ip]|flow|5|ce|none|0|0,LGBM edge+node[ip],raw,InSDN,tree_ip_nodes,LGBM,edge+node[ip],flow,5,ce,none,0,0,std,U2R,0.8,3,11
+InSDN|tree_ip_nodes|LGBM|edge+node[ip]|flow|5|ce|none|0|0,LGBM edge+node[ip],raw,InSDN,tree_ip_nodes,LGBM,edge+node[ip],flow,5,ce,none,0,0,std,Web-Attack,0.7272727272727273,39,123
+InSDN|tree_ip_nodes|LGBM|edge+node[ip]|flow|5|ce|none|0|0,LGBM edge+node[ip],cal,InSDN,tree_ip_nodes,LGBM,edge+node[ip],flow,5,ce,none,0,0,std,BFA,0.8936170212765957,281,899
+InSDN|tree_ip_nodes|LGBM|edge+node[ip]|flow|5|ce|none|0|0,LGBM edge+node[ip],cal,InSDN,tree_ip_nodes,LGBM,edge+node[ip],flow,5,ce,none,0,0,std,BOTNET,1.0,33,105
+InSDN|tree_ip_nodes|LGBM|edge+node[ip]|flow|5|ce|none|0|0,LGBM edge+node[ip],cal,InSDN,tree_ip_nodes,LGBM,edge+node[ip],flow,5,ce,none,0,0,std,DDoS,0.9999590281476626,24408,78043
+InSDN|tree_ip_nodes|LGBM|edge+node[ip]|flow|5|ce|none|0|0,LGBM edge+node[ip],cal,InSDN,tree_ip_nodes,LGBM,edge+node[ip],flow,5,ce,none,0,0,std,DoS,0.9994408201304753,10732,34314
+InSDN|tree_ip_nodes|LGBM|edge+node[ip]|flow|5|ce|none|0|0,LGBM edge+node[ip],cal,InSDN,tree_ip_nodes,LGBM,edge+node[ip],flow,5,ce,none,0,0,std,Normal,0.9999634943233673,13696,43791
+InSDN|tree_ip_nodes|LGBM|edge+node[ip]|flow|5|ce|none|0|0,LGBM edge+node[ip],cal,InSDN,tree_ip_nodes,LGBM,edge+node[ip],flow,5,ce,none,0,0,std,Probe,0.9986523253744247,19642,62802
+InSDN|tree_ip_nodes|LGBM|edge+node[ip]|flow|5|ce|none|0|0,LGBM edge+node[ip],cal,InSDN,tree_ip_nodes,LGBM,edge+node[ip],flow,5,ce,none,0,0,std,U2R,0.8,3,11
+InSDN|tree_ip_nodes|LGBM|edge+node[ip]|flow|5|ce|none|0|0,LGBM edge+node[ip],cal,InSDN,tree_ip_nodes,LGBM,edge+node[ip],flow,5,ce,none,0,0,std,Web-Attack,0.7674418604651163,39,123
+InSDN|tree_ip_nodes|RF|edge+node[ip]|flow|5|ce|none|0|0,RF edge+node[ip],raw,InSDN,tree_ip_nodes,RF,edge+node[ip],flow,5,ce,none,0,0,std,BFA,0.8508287292817681,281,899
+InSDN|tree_ip_nodes|RF|edge+node[ip]|flow|5|ce|none|0|0,RF edge+node[ip],raw,InSDN,tree_ip_nodes,RF,edge+node[ip],flow,5,ce,none,0,0,std,BOTNET,1.0,33,105
+InSDN|tree_ip_nodes|RF|edge+node[ip]|flow|5|ce|none|0|0,RF edge+node[ip],raw,InSDN,tree_ip_nodes,RF,edge+node[ip],flow,5,ce,none,0,0,std,DDoS,0.9999795144934959,24408,78043
+InSDN|tree_ip_nodes|RF|edge+node[ip]|flow|5|ce|none|0|0,RF edge+node[ip],raw,InSDN,tree_ip_nodes,RF,edge+node[ip],flow,5,ce,none,0,0,std,DoS,0.999487585596497,10732,34314
+InSDN|tree_ip_nodes|RF|edge+node[ip]|flow|5|ce|none|0|0,RF edge+node[ip],raw,InSDN,tree_ip_nodes,RF,edge+node[ip],flow,5,ce,none,0,0,std,Normal,0.9999634943233673,13696,43791
+InSDN|tree_ip_nodes|RF|edge+node[ip]|flow|5|ce|none|0|0,RF edge+node[ip],raw,InSDN,tree_ip_nodes,RF,edge+node[ip],flow,5,ce,none,0,0,std,Probe,0.9983714183927935,19642,62802
+InSDN|tree_ip_nodes|RF|edge+node[ip]|flow|5|ce|none|0|0,RF edge+node[ip],raw,InSDN,tree_ip_nodes,RF,edge+node[ip],flow,5,ce,none,0,0,std,U2R,0.8,3,11
+InSDN|tree_ip_nodes|RF|edge+node[ip]|flow|5|ce|none|0|0,RF edge+node[ip],raw,InSDN,tree_ip_nodes,RF,edge+node[ip],flow,5,ce,none,0,0,std,Web-Attack,0.6419753086419754,39,123
+InSDN|tree_ip_nodes|RF|edge+node[ip]|flow|5|ce|none|0|0,RF edge+node[ip],cal,InSDN,tree_ip_nodes,RF,edge+node[ip],flow,5,ce,none,0,0,std,BFA,0.8723809523809524,281,899
+InSDN|tree_ip_nodes|RF|edge+node[ip]|flow|5|ce|none|0|0,RF edge+node[ip],cal,InSDN,tree_ip_nodes,RF,edge+node[ip],flow,5,ce,none,0,0,std,BOTNET,1.0,33,105
+InSDN|tree_ip_nodes|RF|edge+node[ip]|flow|5|ce|none|0|0,RF edge+node[ip],cal,InSDN,tree_ip_nodes,RF,edge+node[ip],flow,5,ce,none,0,0,std,DDoS,0.9999180529378021,24408,78043
+InSDN|tree_ip_nodes|RF|edge+node[ip]|flow|5|ce|none|0|0,RF edge+node[ip],cal,InSDN,tree_ip_nodes,RF,edge+node[ip],flow,5,ce,none,0,0,std,DoS,0.999207791602591,10732,34314
+InSDN|tree_ip_nodes|RF|edge+node[ip]|flow|5|ce|none|0|0,RF edge+node[ip],cal,InSDN,tree_ip_nodes,RF,edge+node[ip],flow,5,ce,none,0,0,std,Normal,0.999853993283691,13696,43791
+InSDN|tree_ip_nodes|RF|edge+node[ip]|flow|5|ce|none|0|0,RF edge+node[ip],cal,InSDN,tree_ip_nodes,RF,edge+node[ip],flow,5,ce,none,0,0,std,Probe,0.9984485082788616,19642,62802
+InSDN|tree_ip_nodes|RF|edge+node[ip]|flow|5|ce|none|0|0,RF edge+node[ip],cal,InSDN,tree_ip_nodes,RF,edge+node[ip],flow,5,ce,none,0,0,std,U2R,0.5,3,11
+InSDN|tree_ip_nodes|RF|edge+node[ip]|flow|5|ce|none|0|0,RF edge+node[ip],cal,InSDN,tree_ip_nodes,RF,edge+node[ip],flow,5,ce,none,0,0,std,Web-Attack,0.6966292134831461,39,123
+InSDN|tree_ip_nodes|LGBM|edge+node[ip]|flow|6|ce|none|0|0,LGBM edge+node[ip],raw,InSDN,tree_ip_nodes,LGBM,edge+node[ip],flow,6,ce,none,0,0,std,BFA,0.8884826325411335,281,899
+InSDN|tree_ip_nodes|LGBM|edge+node[ip]|flow|6|ce|none|0|0,LGBM edge+node[ip],raw,InSDN,tree_ip_nodes,LGBM,edge+node[ip],flow,6,ce,none,0,0,std,BOTNET,1.0,33,105
+InSDN|tree_ip_nodes|LGBM|edge+node[ip]|flow|6|ce|none|0|0,LGBM edge+node[ip],raw,InSDN,tree_ip_nodes,LGBM,edge+node[ip],flow,6,ce,none,0,0,std,DDoS,0.999918059652573,24408,78043
+InSDN|tree_ip_nodes|LGBM|edge+node[ip]|flow|6|ce|none|0|0,LGBM edge+node[ip],raw,InSDN,tree_ip_nodes,LGBM,edge+node[ip],flow,6,ce,none,0,0,std,DoS,0.999487585596497,10732,34314
+InSDN|tree_ip_nodes|LGBM|edge+node[ip]|flow|6|ce|none|0|0,LGBM edge+node[ip],raw,InSDN,tree_ip_nodes,LGBM,edge+node[ip],flow,6,ce,none,0,0,std,Normal,0.9998904749735315,13696,43791
+InSDN|tree_ip_nodes|LGBM|edge+node[ip]|flow|6|ce|none|0|0,LGBM edge+node[ip],raw,InSDN,tree_ip_nodes,LGBM,edge+node[ip],flow,6,ce,none,0,0,std,Probe,0.9985498766123082,19642,62802
+InSDN|tree_ip_nodes|LGBM|edge+node[ip]|flow|6|ce|none|0|0,LGBM edge+node[ip],raw,InSDN,tree_ip_nodes,LGBM,edge+node[ip],flow,6,ce,none,0,0,std,U2R,0.5,3,11
+InSDN|tree_ip_nodes|LGBM|edge+node[ip]|flow|6|ce|none|0|0,LGBM edge+node[ip],raw,InSDN,tree_ip_nodes,LGBM,edge+node[ip],flow,6,ce,none,0,0,std,Web-Attack,0.7428571428571428,39,123
+InSDN|tree_ip_nodes|LGBM|edge+node[ip]|flow|6|ce|none|0|0,LGBM edge+node[ip],cal,InSDN,tree_ip_nodes,LGBM,edge+node[ip],flow,6,ce,none,0,0,std,BFA,0.8863636363636362,281,899
+InSDN|tree_ip_nodes|LGBM|edge+node[ip]|flow|6|ce|none|0|0,LGBM edge+node[ip],cal,InSDN,tree_ip_nodes,LGBM,edge+node[ip],flow,6,ce,none,0,0,std,BOTNET,1.0,33,105
+InSDN|tree_ip_nodes|LGBM|edge+node[ip]|flow|6|ce|none|0|0,LGBM edge+node[ip],cal,InSDN,tree_ip_nodes,LGBM,edge+node[ip],flow,6,ce,none,0,0,std,DDoS,0.9999590281476626,24408,78043
+InSDN|tree_ip_nodes|LGBM|edge+node[ip]|flow|6|ce|none|0|0,LGBM edge+node[ip],cal,InSDN,tree_ip_nodes,LGBM,edge+node[ip],flow,6,ce,none,0,0,std,DoS,0.9994874423372629,10732,34314
+InSDN|tree_ip_nodes|LGBM|edge+node[ip]|flow|6|ce|none|0|0,LGBM edge+node[ip],cal,InSDN,tree_ip_nodes,LGBM,edge+node[ip],flow,6,ce,none,0,0,std,Normal,0.9999634943233673,13696,43791
+InSDN|tree_ip_nodes|LGBM|edge+node[ip]|flow|6|ce|none|0|0,LGBM edge+node[ip],cal,InSDN,tree_ip_nodes,LGBM,edge+node[ip],flow,6,ce,none,0,0,std,Probe,0.9985757159570681,19642,62802
+InSDN|tree_ip_nodes|LGBM|edge+node[ip]|flow|6|ce|none|0|0,LGBM edge+node[ip],cal,InSDN,tree_ip_nodes,LGBM,edge+node[ip],flow,6,ce,none,0,0,std,U2R,0.5,3,11
+InSDN|tree_ip_nodes|LGBM|edge+node[ip]|flow|6|ce|none|0|0,LGBM edge+node[ip],cal,InSDN,tree_ip_nodes,LGBM,edge+node[ip],flow,6,ce,none,0,0,std,Web-Attack,0.738095238095238,39,123
+InSDN|tree_ip_nodes|RF|edge+node[ip]|flow|6|ce|none|0|0,RF edge+node[ip],raw,InSDN,tree_ip_nodes,RF,edge+node[ip],flow,6,ce,none,0,0,std,BFA,0.8754578754578755,281,899
+InSDN|tree_ip_nodes|RF|edge+node[ip]|flow|6|ce|none|0|0,RF edge+node[ip],raw,InSDN,tree_ip_nodes,RF,edge+node[ip],flow,6,ce,none,0,0,std,BOTNET,1.0,33,105
+InSDN|tree_ip_nodes|RF|edge+node[ip]|flow|6|ce|none|0|0,RF edge+node[ip],raw,InSDN,tree_ip_nodes,RF,edge+node[ip],flow,6,ce,none,0,0,std,DDoS,0.9999795144934959,24408,78043
+InSDN|tree_ip_nodes|RF|edge+node[ip]|flow|6|ce|none|0|0,RF edge+node[ip],raw,InSDN,tree_ip_nodes,RF,edge+node[ip],flow,6,ce,none,0,0,std,DoS,0.9993478665921373,10732,34314
+InSDN|tree_ip_nodes|RF|edge+node[ip]|flow|6|ce|none|0|0,RF edge+node[ip],raw,InSDN,tree_ip_nodes,RF,edge+node[ip],flow,6,ce,none,0,0,std,Normal,0.9999634916578437,13696,43791
+InSDN|tree_ip_nodes|RF|edge+node[ip]|flow|6|ce|none|0|0,RF edge+node[ip],raw,InSDN,tree_ip_nodes,RF,edge+node[ip],flow,6,ce,none,0,0,std,Probe,0.9982444088237539,19642,62802
+InSDN|tree_ip_nodes|RF|edge+node[ip]|flow|6|ce|none|0|0,RF edge+node[ip],raw,InSDN,tree_ip_nodes,RF,edge+node[ip],flow,6,ce,none,0,0,std,U2R,0.5,3,11
+InSDN|tree_ip_nodes|RF|edge+node[ip]|flow|6|ce|none|0|0,RF edge+node[ip],raw,InSDN,tree_ip_nodes,RF,edge+node[ip],flow,6,ce,none,0,0,std,Web-Attack,0.7733333333333334,39,123
+InSDN|tree_ip_nodes|RF|edge+node[ip]|flow|6|ce|none|0|0,RF edge+node[ip],cal,InSDN,tree_ip_nodes,RF,edge+node[ip],flow,6,ce,none,0,0,std,BFA,0.888030888030888,281,899
+InSDN|tree_ip_nodes|RF|edge+node[ip]|flow|6|ce|none|0|0,RF edge+node[ip],cal,InSDN,tree_ip_nodes,RF,edge+node[ip],flow,6,ce,none,0,0,std,BOTNET,1.0,33,105
+InSDN|tree_ip_nodes|RF|edge+node[ip]|flow|6|ce|none|0|0,RF edge+node[ip],cal,InSDN,tree_ip_nodes,RF,edge+node[ip],flow,6,ce,none,0,0,std,DDoS,0.9999795144934959,24408,78043
+InSDN|tree_ip_nodes|RF|edge+node[ip]|flow|6|ce|none|0|0,RF edge+node[ip],cal,InSDN,tree_ip_nodes,RF,edge+node[ip],flow,6,ce,none,0,0,std,DoS,0.9989758867889396,10732,34314
+InSDN|tree_ip_nodes|RF|edge+node[ip]|flow|6|ce|none|0|0,RF edge+node[ip],cal,InSDN,tree_ip_nodes,RF,edge+node[ip],flow,6,ce,none,0,0,std,Normal,1.0,13696,43791
+InSDN|tree_ip_nodes|RF|edge+node[ip]|flow|6|ce|none|0|0,RF edge+node[ip],cal,InSDN,tree_ip_nodes,RF,edge+node[ip],flow,6,ce,none,0,0,std,Probe,0.998422712933754,19642,62802
+InSDN|tree_ip_nodes|RF|edge+node[ip]|flow|6|ce|none|0|0,RF edge+node[ip],cal,InSDN,tree_ip_nodes,RF,edge+node[ip],flow,6,ce,none,0,0,std,U2R,0.5,3,11
+InSDN|tree_ip_nodes|RF|edge+node[ip]|flow|6|ce|none|0|0,RF edge+node[ip],cal,InSDN,tree_ip_nodes,RF,edge+node[ip],flow,6,ce,none,0,0,std,Web-Attack,0.7951807228915662,39,123
+InSDN|tree_ip_nodes|LGBM|edge+node[ip]|flow|7|ce|none|0|0,LGBM edge+node[ip],raw,InSDN,tree_ip_nodes,LGBM,edge+node[ip],flow,7,ce,none,0,0,std,BFA,0.892988929889299,281,899
+InSDN|tree_ip_nodes|LGBM|edge+node[ip]|flow|7|ce|none|0|0,LGBM edge+node[ip],raw,InSDN,tree_ip_nodes,LGBM,edge+node[ip],flow,7,ce,none,0,0,std,BOTNET,1.0,33,105
+InSDN|tree_ip_nodes|LGBM|edge+node[ip]|flow|7|ce|none|0|0,LGBM edge+node[ip],raw,InSDN,tree_ip_nodes,LGBM,edge+node[ip],flow,7,ce,none,0,0,std,DDoS,0.9999590315047729,24408,78043
+InSDN|tree_ip_nodes|LGBM|edge+node[ip]|flow|7|ce|none|0|0,LGBM edge+node[ip],raw,InSDN,tree_ip_nodes,LGBM,edge+node[ip],flow,7,ce,none,0,0,std,DoS,0.9995806737175605,10732,34314
+InSDN|tree_ip_nodes|LGBM|edge+node[ip]|flow|7|ce|none|0|0,LGBM edge+node[ip],raw,InSDN,tree_ip_nodes,LGBM,edge+node[ip],flow,7,ce,none,0,0,std,Normal,0.9999269806498722,13696,43791
+InSDN|tree_ip_nodes|LGBM|edge+node[ip]|flow|7|ce|none|0|0,LGBM edge+node[ip],raw,InSDN,tree_ip_nodes,LGBM,edge+node[ip],flow,7,ce,none,0,0,std,Probe,0.9989316239316239,19642,62802
+InSDN|tree_ip_nodes|LGBM|edge+node[ip]|flow|7|ce|none|0|0,LGBM edge+node[ip],raw,InSDN,tree_ip_nodes,LGBM,edge+node[ip],flow,7,ce,none,0,0,std,U2R,0.5,3,11
+InSDN|tree_ip_nodes|LGBM|edge+node[ip]|flow|7|ce|none|0|0,LGBM edge+node[ip],raw,InSDN,tree_ip_nodes,LGBM,edge+node[ip],flow,7,ce,none,0,0,std,Web-Attack,0.6301369863013699,39,123
+InSDN|tree_ip_nodes|LGBM|edge+node[ip]|flow|7|ce|none|0|0,LGBM edge+node[ip],cal,InSDN,tree_ip_nodes,LGBM,edge+node[ip],flow,7,ce,none,0,0,std,BFA,0.880701754385965,281,899
+InSDN|tree_ip_nodes|LGBM|edge+node[ip]|flow|7|ce|none|0|0,LGBM edge+node[ip],cal,InSDN,tree_ip_nodes,LGBM,edge+node[ip],flow,7,ce,none,0,0,std,BOTNET,1.0,33,105
+InSDN|tree_ip_nodes|LGBM|edge+node[ip]|flow|7|ce|none|0|0,LGBM edge+node[ip],cal,InSDN,tree_ip_nodes,LGBM,edge+node[ip],flow,7,ce,none,0,0,std,DDoS,0.9999795144934959,24408,78043
+InSDN|tree_ip_nodes|LGBM|edge+node[ip]|flow|7|ce|none|0|0,LGBM edge+node[ip],cal,InSDN,tree_ip_nodes,LGBM,edge+node[ip],flow,7,ce,none,0,0,std,DoS,0.9993941371114321,10732,34314
+InSDN|tree_ip_nodes|LGBM|edge+node[ip]|flow|7|ce|none|0|0,LGBM edge+node[ip],cal,InSDN,tree_ip_nodes,LGBM,edge+node[ip],flow,7,ce,none,0,0,std,Normal,0.9999634943233673,13696,43791
+InSDN|tree_ip_nodes|LGBM|edge+node[ip]|flow|7|ce|none|0|0,LGBM edge+node[ip],cal,InSDN,tree_ip_nodes,LGBM,edge+node[ip],flow,7,ce,none,0,0,std,Probe,0.9985243983106905,19642,62802
+InSDN|tree_ip_nodes|LGBM|edge+node[ip]|flow|7|ce|none|0|0,LGBM edge+node[ip],cal,InSDN,tree_ip_nodes,LGBM,edge+node[ip],flow,7,ce,none,0,0,std,U2R,0.5,3,11
+InSDN|tree_ip_nodes|LGBM|edge+node[ip]|flow|7|ce|none|0|0,LGBM edge+node[ip],cal,InSDN,tree_ip_nodes,LGBM,edge+node[ip],flow,7,ce,none,0,0,std,Web-Attack,0.5614035087719298,39,123
+InSDN|tree_ip_nodes|RF|edge+node[ip]|flow|7|ce|none|0|0,RF edge+node[ip],raw,InSDN,tree_ip_nodes,RF,edge+node[ip],flow,7,ce,none,0,0,std,BFA,0.8624535315985131,281,899
+InSDN|tree_ip_nodes|RF|edge+node[ip]|flow|7|ce|none|0|0,RF edge+node[ip],raw,InSDN,tree_ip_nodes,RF,edge+node[ip],flow,7,ce,none,0,0,std,BOTNET,1.0,33,105
+InSDN|tree_ip_nodes|RF|edge+node[ip]|flow|7|ce|none|0|0,RF edge+node[ip],raw,InSDN,tree_ip_nodes,RF,edge+node[ip],flow,7,ce,none,0,0,std,DDoS,1.0,24408,78043
+InSDN|tree_ip_nodes|RF|edge+node[ip]|flow|7|ce|none|0|0,RF edge+node[ip],raw,InSDN,tree_ip_nodes,RF,edge+node[ip],flow,7,ce,none,0,0,std,DoS,0.9994874900992405,10732,34314
+InSDN|tree_ip_nodes|RF|edge+node[ip]|flow|7|ce|none|0|0,RF edge+node[ip],raw,InSDN,tree_ip_nodes,RF,edge+node[ip],flow,7,ce,none,0,0,std,Normal,1.0,13696,43791
+InSDN|tree_ip_nodes|RF|edge+node[ip]|flow|7|ce|none|0|0,RF edge+node[ip],raw,InSDN,tree_ip_nodes,RF,edge+node[ip],flow,7,ce,none,0,0,std,Probe,0.9984481925258847,19642,62802
+InSDN|tree_ip_nodes|RF|edge+node[ip]|flow|7|ce|none|0|0,RF edge+node[ip],raw,InSDN,tree_ip_nodes,RF,edge+node[ip],flow,7,ce,none,0,0,std,U2R,0.5,3,11
+InSDN|tree_ip_nodes|RF|edge+node[ip]|flow|7|ce|none|0|0,RF edge+node[ip],raw,InSDN,tree_ip_nodes,RF,edge+node[ip],flow,7,ce,none,0,0,std,Web-Attack,0.7000000000000001,39,123
+InSDN|tree_ip_nodes|RF|edge+node[ip]|flow|7|ce|none|0|0,RF edge+node[ip],cal,InSDN,tree_ip_nodes,RF,edge+node[ip],flow,7,ce,none,0,0,std,BFA,0.8766603415559773,281,899
+InSDN|tree_ip_nodes|RF|edge+node[ip]|flow|7|ce|none|0|0,RF edge+node[ip],cal,InSDN,tree_ip_nodes,RF,edge+node[ip],flow,7,ce,none,0,0,std,BOTNET,1.0,33,105
+InSDN|tree_ip_nodes|RF|edge+node[ip]|flow|7|ce|none|0|0,RF edge+node[ip],cal,InSDN,tree_ip_nodes,RF,edge+node[ip],flow,7,ce,none,0,0,std,DDoS,1.0,24408,78043
+InSDN|tree_ip_nodes|RF|edge+node[ip]|flow|7|ce|none|0|0,RF edge+node[ip],cal,InSDN,tree_ip_nodes,RF,edge+node[ip],flow,7,ce,none,0,0,std,DoS,0.9993941371114321,10732,34314
+InSDN|tree_ip_nodes|RF|edge+node[ip]|flow|7|ce|none|0|0,RF edge+node[ip],cal,InSDN,tree_ip_nodes,RF,edge+node[ip],flow,7,ce,none,0,0,std,Normal,1.0,13696,43791
+InSDN|tree_ip_nodes|RF|edge+node[ip]|flow|7|ce|none|0|0,RF edge+node[ip],cal,InSDN,tree_ip_nodes,RF,edge+node[ip],flow,7,ce,none,0,0,std,Probe,0.9986011851776495,19642,62802
+InSDN|tree_ip_nodes|RF|edge+node[ip]|flow|7|ce|none|0|0,RF edge+node[ip],cal,InSDN,tree_ip_nodes,RF,edge+node[ip],flow,7,ce,none,0,0,std,U2R,0.6,3,11
+InSDN|tree_ip_nodes|RF|edge+node[ip]|flow|7|ce|none|0|0,RF edge+node[ip],cal,InSDN,tree_ip_nodes,RF,edge+node[ip],flow,7,ce,none,0,0,std,Web-Attack,0.7160493827160495,39,123
+InSDN|tree_ip_nodes|LGBM|edge+node[ip]|flow|8|ce|none|0|0,LGBM edge+node[ip],raw,InSDN,tree_ip_nodes,LGBM,edge+node[ip],flow,8,ce,none,0,0,std,BFA,0.8791208791208791,281,899
+InSDN|tree_ip_nodes|LGBM|edge+node[ip]|flow|8|ce|none|0|0,LGBM edge+node[ip],raw,InSDN,tree_ip_nodes,LGBM,edge+node[ip],flow,8,ce,none,0,0,std,BOTNET,1.0,33,105
+InSDN|tree_ip_nodes|LGBM|edge+node[ip]|flow|8|ce|none|0|0,LGBM edge+node[ip],raw,InSDN,tree_ip_nodes,LGBM,edge+node[ip],flow,8,ce,none,0,0,std,DDoS,0.9999795144934959,24408,78043
+InSDN|tree_ip_nodes|LGBM|edge+node[ip]|flow|8|ce|none|0|0,LGBM edge+node[ip],raw,InSDN,tree_ip_nodes,LGBM,edge+node[ip],flow,8,ce,none,0,0,std,DoS,0.9993944193413147,10732,34314
+InSDN|tree_ip_nodes|LGBM|edge+node[ip]|flow|8|ce|none|0|0,LGBM edge+node[ip],raw,InSDN,tree_ip_nodes,LGBM,edge+node[ip],flow,8,ce,none,0,0,std,Normal,0.9999634943233673,13696,43791
+InSDN|tree_ip_nodes|LGBM|edge+node[ip]|flow|8|ce|none|0|0,LGBM edge+node[ip],raw,InSDN,tree_ip_nodes,LGBM,edge+node[ip],flow,8,ce,none,0,0,std,Probe,0.9984225524119683,19642,62802
+InSDN|tree_ip_nodes|LGBM|edge+node[ip]|flow|8|ce|none|0|0,LGBM edge+node[ip],raw,InSDN,tree_ip_nodes,LGBM,edge+node[ip],flow,8,ce,none,0,0,std,U2R,0.8,3,11
+InSDN|tree_ip_nodes|LGBM|edge+node[ip]|flow|8|ce|none|0|0,LGBM edge+node[ip],raw,InSDN,tree_ip_nodes,LGBM,edge+node[ip],flow,8,ce,none,0,0,std,Web-Attack,0.6666666666666667,39,123
+InSDN|tree_ip_nodes|LGBM|edge+node[ip]|flow|8|ce|none|0|0,LGBM edge+node[ip],cal,InSDN,tree_ip_nodes,LGBM,edge+node[ip],flow,8,ce,none,0,0,std,BFA,0.8762278978388999,281,899
+InSDN|tree_ip_nodes|LGBM|edge+node[ip]|flow|8|ce|none|0|0,LGBM edge+node[ip],cal,InSDN,tree_ip_nodes,LGBM,edge+node[ip],flow,8,ce,none,0,0,std,BOTNET,1.0,33,105
+InSDN|tree_ip_nodes|LGBM|edge+node[ip]|flow|8|ce|none|0|0,LGBM edge+node[ip],cal,InSDN,tree_ip_nodes,LGBM,edge+node[ip],flow,8,ce,none,0,0,std,DDoS,0.9999590298262865,24408,78043
+InSDN|tree_ip_nodes|LGBM|edge+node[ip]|flow|8|ce|none|0|0,LGBM edge+node[ip],cal,InSDN,tree_ip_nodes,LGBM,edge+node[ip],flow,8,ce,none,0,0,std,DoS,0.9994408722393068,10732,34314
+InSDN|tree_ip_nodes|LGBM|edge+node[ip]|flow|8|ce|none|0|0,LGBM edge+node[ip],cal,InSDN,tree_ip_nodes,LGBM,edge+node[ip],flow,8,ce,none,0,0,std,Normal,0.9999634943233673,13696,43791
+InSDN|tree_ip_nodes|LGBM|edge+node[ip]|flow|8|ce|none|0|0,LGBM edge+node[ip],cal,InSDN,tree_ip_nodes,LGBM,edge+node[ip],flow,8,ce,none,0,0,std,Probe,0.9985247736290569,19642,62802
+InSDN|tree_ip_nodes|LGBM|edge+node[ip]|flow|8|ce|none|0|0,LGBM edge+node[ip],cal,InSDN,tree_ip_nodes,LGBM,edge+node[ip],flow,8,ce,none,0,0,std,U2R,0.8,3,11
+InSDN|tree_ip_nodes|LGBM|edge+node[ip]|flow|8|ce|none|0|0,LGBM edge+node[ip],cal,InSDN,tree_ip_nodes,LGBM,edge+node[ip],flow,8,ce,none,0,0,std,Web-Attack,0.7326732673267325,39,123
+InSDN|tree_ip_nodes|RF|edge+node[ip]|flow|8|ce|none|0|0,RF edge+node[ip],raw,InSDN,tree_ip_nodes,RF,edge+node[ip],flow,8,ce,none,0,0,std,BFA,0.8639705882352942,281,899
+InSDN|tree_ip_nodes|RF|edge+node[ip]|flow|8|ce|none|0|0,RF edge+node[ip],raw,InSDN,tree_ip_nodes,RF,edge+node[ip],flow,8,ce,none,0,0,std,BOTNET,1.0,33,105
+InSDN|tree_ip_nodes|RF|edge+node[ip]|flow|8|ce|none|0|0,RF edge+node[ip],raw,InSDN,tree_ip_nodes,RF,edge+node[ip],flow,8,ce,none,0,0,std,DDoS,0.9999795144934959,24408,78043
+InSDN|tree_ip_nodes|RF|edge+node[ip]|flow|8|ce|none|0|0,RF edge+node[ip],raw,InSDN,tree_ip_nodes,RF,edge+node[ip],flow,8,ce,none,0,0,std,DoS,0.9994409764278394,10732,34314
+InSDN|tree_ip_nodes|RF|edge+node[ip]|flow|8|ce|none|0|0,RF edge+node[ip],raw,InSDN,tree_ip_nodes,RF,edge+node[ip],flow,8,ce,none,0,0,std,Normal,0.9999634943233673,13696,43791
+InSDN|tree_ip_nodes|RF|edge+node[ip]|flow|8|ce|none|0|0,RF edge+node[ip],raw,InSDN,tree_ip_nodes,RF,edge+node[ip],flow,8,ce,none,0,0,std,Probe,0.9982953822668871,19642,62802
+InSDN|tree_ip_nodes|RF|edge+node[ip]|flow|8|ce|none|0|0,RF edge+node[ip],raw,InSDN,tree_ip_nodes,RF,edge+node[ip],flow,8,ce,none,0,0,std,U2R,0.6666666666666666,3,11
+InSDN|tree_ip_nodes|RF|edge+node[ip]|flow|8|ce|none|0|0,RF edge+node[ip],raw,InSDN,tree_ip_nodes,RF,edge+node[ip],flow,8,ce,none,0,0,std,Web-Attack,0.6301369863013699,39,123
+InSDN|tree_ip_nodes|RF|edge+node[ip]|flow|8|ce|none|0|0,RF edge+node[ip],cal,InSDN,tree_ip_nodes,RF,edge+node[ip],flow,8,ce,none,0,0,std,BFA,0.8670520231213873,281,899
+InSDN|tree_ip_nodes|RF|edge+node[ip]|flow|8|ce|none|0|0,RF edge+node[ip],cal,InSDN,tree_ip_nodes,RF,edge+node[ip],flow,8,ce,none,0,0,std,BOTNET,1.0,33,105
+InSDN|tree_ip_nodes|RF|edge+node[ip]|flow|8|ce|none|0|0,RF edge+node[ip],cal,InSDN,tree_ip_nodes,RF,edge+node[ip],flow,8,ce,none,0,0,std,DDoS,0.9999795144934959,24408,78043
+InSDN|tree_ip_nodes|RF|edge+node[ip]|flow|8|ce|none|0|0,RF edge+node[ip],cal,InSDN,tree_ip_nodes,RF,edge+node[ip],flow,8,ce,none,0,0,std,DoS,0.9994409764278394,10732,34314
+InSDN|tree_ip_nodes|RF|edge+node[ip]|flow|8|ce|none|0|0,RF edge+node[ip],cal,InSDN,tree_ip_nodes,RF,edge+node[ip],flow,8,ce,none,0,0,std,Normal,0.9999634943233673,13696,43791
+InSDN|tree_ip_nodes|RF|edge+node[ip]|flow|8|ce|none|0|0,RF edge+node[ip],cal,InSDN,tree_ip_nodes,RF,edge+node[ip],flow,8,ce,none,0,0,std,Probe,0.9984480346011958,19642,62802
+InSDN|tree_ip_nodes|RF|edge+node[ip]|flow|8|ce|none|0|0,RF edge+node[ip],cal,InSDN,tree_ip_nodes,RF,edge+node[ip],flow,8,ce,none,0,0,std,U2R,0.7499999999999999,3,11
+InSDN|tree_ip_nodes|RF|edge+node[ip]|flow|8|ce|none|0|0,RF edge+node[ip],cal,InSDN,tree_ip_nodes,RF,edge+node[ip],flow,8,ce,none,0,0,std,Web-Attack,0.7291666666666667,39,123
+InSDN|tree_ip_nodes|LGBM|edge+node[ip]|flow|9|ce|none|0|0,LGBM edge+node[ip],raw,InSDN,tree_ip_nodes,LGBM,edge+node[ip],flow,9,ce,none,0,0,std,BFA,0.9100917431192661,281,899
+InSDN|tree_ip_nodes|LGBM|edge+node[ip]|flow|9|ce|none|0|0,LGBM edge+node[ip],raw,InSDN,tree_ip_nodes,LGBM,edge+node[ip],flow,9,ce,none,0,0,std,BOTNET,1.0,33,105
+InSDN|tree_ip_nodes|LGBM|edge+node[ip]|flow|9|ce|none|0|0,LGBM edge+node[ip],raw,InSDN,tree_ip_nodes,LGBM,edge+node[ip],flow,9,ce,none,0,0,std,DDoS,0.9999385459983203,24408,78043
+InSDN|tree_ip_nodes|LGBM|edge+node[ip]|flow|9|ce|none|0|0,LGBM edge+node[ip],raw,InSDN,tree_ip_nodes,LGBM,edge+node[ip],flow,9,ce,none,0,0,std,DoS,0.9995807518516794,10732,34314
+InSDN|tree_ip_nodes|LGBM|edge+node[ip]|flow|9|ce|none|0|0,LGBM edge+node[ip],raw,InSDN,tree_ip_nodes,LGBM,edge+node[ip],flow,9,ce,none,0,0,std,Normal,0.9998539612997445,13696,43791
+InSDN|tree_ip_nodes|LGBM|edge+node[ip]|flow|9|ce|none|0|0,LGBM edge+node[ip],raw,InSDN,tree_ip_nodes,LGBM,edge+node[ip],flow,9,ce,none,0,0,std,Probe,0.9988296356604925,19642,62802
+InSDN|tree_ip_nodes|LGBM|edge+node[ip]|flow|9|ce|none|0|0,LGBM edge+node[ip],raw,InSDN,tree_ip_nodes,LGBM,edge+node[ip],flow,9,ce,none,0,0,std,U2R,0.8,3,11
+InSDN|tree_ip_nodes|LGBM|edge+node[ip]|flow|9|ce|none|0|0,LGBM edge+node[ip],raw,InSDN,tree_ip_nodes,LGBM,edge+node[ip],flow,9,ce,none,0,0,std,Web-Attack,0.8108108108108107,39,123
+InSDN|tree_ip_nodes|LGBM|edge+node[ip]|flow|9|ce|none|0|0,LGBM edge+node[ip],cal,InSDN,tree_ip_nodes,LGBM,edge+node[ip],flow,9,ce,none,0,0,std,BFA,0.9038461538461537,281,899
+InSDN|tree_ip_nodes|LGBM|edge+node[ip]|flow|9|ce|none|0|0,LGBM edge+node[ip],cal,InSDN,tree_ip_nodes,LGBM,edge+node[ip],flow,9,ce,none,0,0,std,BOTNET,1.0,33,105
+InSDN|tree_ip_nodes|LGBM|edge+node[ip]|flow|9|ce|none|0|0,LGBM edge+node[ip],cal,InSDN,tree_ip_nodes,LGBM,edge+node[ip],flow,9,ce,none,0,0,std,DDoS,0.9999590281476626,24408,78043
+InSDN|tree_ip_nodes|LGBM|edge+node[ip]|flow|9|ce|none|0|0,LGBM edge+node[ip],cal,InSDN,tree_ip_nodes,LGBM,edge+node[ip],flow,9,ce,none,0,0,std,DoS,0.9993941371114321,10732,34314
+InSDN|tree_ip_nodes|LGBM|edge+node[ip]|flow|9|ce|none|0|0,LGBM edge+node[ip],cal,InSDN,tree_ip_nodes,LGBM,edge+node[ip],flow,9,ce,none,0,0,std,Normal,0.9999269859813084,13696,43791
+InSDN|tree_ip_nodes|LGBM|edge+node[ip]|flow|9|ce|none|0|0,LGBM edge+node[ip],cal,InSDN,tree_ip_nodes,LGBM,edge+node[ip],flow,9,ce,none,0,0,std,Probe,0.9985252987541317,19642,62802
+InSDN|tree_ip_nodes|LGBM|edge+node[ip]|flow|9|ce|none|0|0,LGBM edge+node[ip],cal,InSDN,tree_ip_nodes,LGBM,edge+node[ip],flow,9,ce,none,0,0,std,U2R,0.8,3,11
+InSDN|tree_ip_nodes|LGBM|edge+node[ip]|flow|9|ce|none|0|0,LGBM edge+node[ip],cal,InSDN,tree_ip_nodes,LGBM,edge+node[ip],flow,9,ce,none,0,0,std,Web-Attack,0.8333333333333333,39,123
+InSDN|tree_ip_nodes|RF|edge+node[ip]|flow|9|ce|none|0|0,RF edge+node[ip],raw,InSDN,tree_ip_nodes,RF,edge+node[ip],flow,9,ce,none,0,0,std,BFA,0.8864468864468865,281,899
+InSDN|tree_ip_nodes|RF|edge+node[ip]|flow|9|ce|none|0|0,RF edge+node[ip],raw,InSDN,tree_ip_nodes,RF,edge+node[ip],flow,9,ce,none,0,0,std,BOTNET,1.0,33,105
+InSDN|tree_ip_nodes|RF|edge+node[ip]|flow|9|ce|none|0|0,RF edge+node[ip],raw,InSDN,tree_ip_nodes,RF,edge+node[ip],flow,9,ce,none,0,0,std,DDoS,0.9999795144934959,24408,78043
+InSDN|tree_ip_nodes|RF|edge+node[ip]|flow|9|ce|none|0|0,RF edge+node[ip],raw,InSDN,tree_ip_nodes,RF,edge+node[ip],flow,9,ce,none,0,0,std,DoS,0.999487585596497,10732,34314
+InSDN|tree_ip_nodes|RF|edge+node[ip]|flow|9|ce|none|0|0,RF edge+node[ip],raw,InSDN,tree_ip_nodes,RF,edge+node[ip],flow,9,ce,none,0,0,std,Normal,0.9999269859813084,13696,43791
+InSDN|tree_ip_nodes|RF|edge+node[ip]|flow|9|ce|none|0|0,RF edge+node[ip],raw,InSDN,tree_ip_nodes,RF,edge+node[ip],flow,9,ce,none,0,0,std,Probe,0.9984225524119683,19642,62802
+InSDN|tree_ip_nodes|RF|edge+node[ip]|flow|9|ce|none|0|0,RF edge+node[ip],raw,InSDN,tree_ip_nodes,RF,edge+node[ip],flow,9,ce,none,0,0,std,U2R,0.8,3,11
+InSDN|tree_ip_nodes|RF|edge+node[ip]|flow|9|ce|none|0|0,RF edge+node[ip],raw,InSDN,tree_ip_nodes,RF,edge+node[ip],flow,9,ce,none,0,0,std,Web-Attack,0.767123287671233,39,123
+InSDN|tree_ip_nodes|RF|edge+node[ip]|flow|9|ce|none|0|0,RF edge+node[ip],cal,InSDN,tree_ip_nodes,RF,edge+node[ip],flow,9,ce,none,0,0,std,BFA,0.8952380952380953,281,899
+InSDN|tree_ip_nodes|RF|edge+node[ip]|flow|9|ce|none|0|0,RF edge+node[ip],cal,InSDN,tree_ip_nodes,RF,edge+node[ip],flow,9,ce,none,0,0,std,BOTNET,1.0,33,105
+InSDN|tree_ip_nodes|RF|edge+node[ip]|flow|9|ce|none|0|0,RF edge+node[ip],cal,InSDN,tree_ip_nodes,RF,edge+node[ip],flow,9,ce,none,0,0,std,DDoS,0.9999180630095457,24408,78043
+InSDN|tree_ip_nodes|RF|edge+node[ip]|flow|9|ce|none|0|0,RF edge+node[ip],cal,InSDN,tree_ip_nodes,RF,edge+node[ip],flow,9,ce,none,0,0,std,DoS,0.9996738573358803,10732,34314
+InSDN|tree_ip_nodes|RF|edge+node[ip]|flow|9|ce|none|0|0,RF edge+node[ip],cal,InSDN,tree_ip_nodes,RF,edge+node[ip],flow,9,ce,none,0,0,std,Normal,0.9999634943233673,13696,43791
+InSDN|tree_ip_nodes|RF|edge+node[ip]|flow|9|ce|none|0|0,RF edge+node[ip],cal,InSDN,tree_ip_nodes,RF,edge+node[ip],flow,9,ce,none,0,0,std,Probe,0.9986773832536373,19642,62802
+InSDN|tree_ip_nodes|RF|edge+node[ip]|flow|9|ce|none|0|0,RF edge+node[ip],cal,InSDN,tree_ip_nodes,RF,edge+node[ip],flow,9,ce,none,0,0,std,U2R,1.0,3,11
+InSDN|tree_ip_nodes|RF|edge+node[ip]|flow|9|ce|none|0|0,RF edge+node[ip],cal,InSDN,tree_ip_nodes,RF,edge+node[ip],flow,9,ce,none,0,0,std,Web-Attack,0.7901234567901233,39,123

@@ -1,13 +1,13 @@
-# D-Hierarchical: Hierarchical Graph Neural Network for Multiclass SDN Intrusion Detection
+# D-Hierarchical: A Hierarchical Graph Neural Network for Multiclass Intrusion Detection in Software-Defined Networks
 
 Official PyTorch / PyTorch Geometric implementation and reproducible evaluation pipeline for **D-Hierarchical** under a strictly inductive (`split-before-graph`) multi-seed protocol.
 
 ## Overview
 
 - **Architecture (`DHier`):**
-  - `GCTLayerResNorm` (×2): Edge-conditioned Graph Convolutional Transformer layers with residual connections and Layer Normalization.
+  - `GCTLayerResNorm` (×2): Gated Convolutional Temporal (GCT) layers with residual connections and Layer Normalization.
   - `SubnetAggregation`: Hierarchical `/24` IPv4 subnet pooling and broadcast MLP module.
-  - `EdgeAwareLSTMResNorm`: Recurrent neighborhood aggregation over incident flows with residual LayerNorm stabilization.
+  - `EdgeAwareLSTMResNorm`: Messages of incoming flows are summed and passed through one LSTM step, with a residual connection and LayerNorm. Flow order plays no role.
 - **Inductive Protocol (`build_cell`):**
   - Stratified train/validation/test partitioning (`64% / 16% / 20%`) is performed **prior** to graph construction.
   - Feature preprocessing (signed `log1p` + `StandardScaler`) and weighted node feature aggregations are fitted **strictly on training flows**.
@@ -20,10 +20,13 @@ Official PyTorch / PyTorch Geometric implementation and reproducible evaluation 
 
 ## Repository Structure
 
-- `dhierarchical_evaluation.ipynb`: Self-contained Jupyter / Kaggle notebook reproducing all experiments.
-- `dhierarchical_evaluation.py`: Standalone Python script version of the pipeline.
-- `requirements.txt`: Required Python packages.
-- `results/`: Pre-computed multi-seed CSV outputs (`v2_summary.csv`, `v2_runs.csv`, `v2_perclass.csv`, `v2_tests.csv`).
+- `dhierarchical_evaluation.ipynb` / `.py`: original evaluation pipeline (three datasets).
+- `v2_summary.csv`, `v2_runs.csv`, `v2_perclass.csv`, `v2_tests.csv`: results of the original run.
+  The rows named `D-Hier ESKI(sizintili)` ("old, leaky") are a diagnostic check with node keys that contain the class label. They are not a valid result and are not used in the paper.
+- `requirements.txt`: required Python packages of the original pipeline.
+- `revision/`: code, unit tests, package versions and results of the experiments added in the revision. See `revision/README.md`.
+
+Trained InSDN checkpoints (D-Hierarchical with and without SubnetAggregation, both node keys, seeds 0-4) are in `revision/checkpoints/`.
 
 ## Datasets
 

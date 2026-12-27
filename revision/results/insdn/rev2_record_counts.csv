@@ -1,0 +1,27 @@
+item,name,value,note
+file,Normal_data.csv,68424,data lines 68424
+file,OVS.csv,138722,data lines 138722
+file,metasploitable-2.csv,136743,data lines 136743
+total_parsed,,343889,
+removed_by_class_filter,,0,classes with < 10 flows
+used,,343889,
+label_before_filter,DDoS,121942,
+label_before_filter,Probe,98129,
+label_before_filter,Normal,68424,
+label_before_filter,DoS,53616,
+label_before_filter,BFA,1405,
+label_before_filter,Web-Attack,192,
+label_before_filter,BOTNET,164,
+label_before_filter,U2R,17,
+class_used,BFA,1405,
+class_used,BOTNET,164,
+class_used,DDoS,121942,
+class_used,DoS,53616,
+class_used,Normal,68424,
+class_used,Probe,98129,
+class_used,U2R,17,
+class_used,Web-Attack,192,
+distinct_values,switch,1,feature
+distinct_values,Pairflow,1,feature
+distinct_values,port_no,29695,feature
+distinct_values,packetins,2,feature

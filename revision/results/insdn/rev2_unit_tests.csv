@@ -1,0 +1,7 @@
+test,passed,detail
+GCT: attention weights sum to 1 over the outgoing edges of each source node,True,"sums per node [1.0, 0.0, 0.0, 1.0]"
+GCT: messages (x_dst + e) are written to the SOURCE node; nodes 1 and 2 (no outgoing edge) get none,True,
+"EdgeLSTM: messages tanh(x_src + e) are summed at the DESTINATION node, then one LSTM step + residual + LayerNorm",True,
+EdgeLSTM: nodes 0 and 3 (no incoming edge) receive a zero aggregated message,True,
+EdgeLSTM: the LSTM sees a sequence of length 1 (equals one LSTMCell step from a zero state),True,"messages are summed first, so edge order cannot change the result"
+Full model: permuting the edge order only permutes the flow logits,True,max |diff| = 0.0e+00

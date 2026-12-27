@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+type: software
+title: "D-Hierarchical: A Hierarchical Graph Neural Network for Multiclass Intrusion Detection in Software-Defined Networks (code and results)"
+version: "2.0"
+date-released: 2026-12-27
+license: MIT
+repository-code: "https://github.com/damladilarafidan/D-Hierarchical-SDN-IDS"
+authors:
+  - family-names: "Fidan"
+    given-names: "Damla Dilara"
+    affiliation: "Karadeniz Technical University"
+  - family-names: "Yıldırım"
+    given-names: "Merve"
+    affiliation: "Karadeniz Technical University"
+  - family-names: "Ekinci"
+    given-names: "Murat"
+    affiliation: "Karadeniz Technical University"
